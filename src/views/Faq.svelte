@@ -20,7 +20,7 @@
 <div class="faq">
   <aside>
     <Jarvis mood="pensativo" size={110} />
-    <Bubble side="top" text={items.length ? 'Estas son las dudas que más suelen salir. Toca una para ver la respuesta.' : 'Todavía no tengo dudas preparadas aquí. Cuando Arturo me pase el temario, las añadiré.'} />
+    <Bubble adapt side="top" text={items.length ? 'Estas son las dudas que más suelen salir. Toca una para ver la respuesta.' : 'Todavía no tengo dudas preparadas aquí. Cuando Arturo me pase el temario, las añadiré.'} />
     <p class="tip">¿Tu duda no está? Apúntala en el folio y se la pasamos a JARVIS para la próxima sesión.</p>
   </aside>
   <div class="list">
@@ -48,5 +48,16 @@
   .sign { width: 22px; height: 22px; border: 2px solid var(--ink); display: grid; place-items: center; flex: none; }
   .open .sign { background: var(--accent); color: #fff; }
   .a { padding: 2px 18px 14px 50px; animation: pop-in 0.2s; }
-  @media (max-width: 860px) { .faq { grid-template-columns: 1fr; } }
+  @media (max-width: 860px) {
+    .faq { grid-template-columns: 1fr; padding: 16px; gap: 14px; }
+    aside { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 10px 22px; }
+    aside :global(.face) { width: 84px; height: auto; }
+    .tip { grid-column: 1 / -1; margin: 0; }
+  }
+  @media (max-width: 640px) {
+    .faq { padding: 10px; }
+    aside :global(.face) { width: 62px; }
+    .q { font-size: 16px; padding: 10px 12px; }
+    .a { padding: 2px 14px 12px 14px; }
+  }
 </style>

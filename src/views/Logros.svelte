@@ -53,5 +53,12 @@
   .badge { border: var(--border); background: #fff; padding: 12px; text-align: center; display: flex; flex-direction: column; gap: 4px; border-radius: 10px; animation: pop-in 0.3s; }
   .badge .ic { font-size: 34px; }
   .badge small { font-size: 12px; opacity: 0.7; }
+  @media (max-width: 640px) {
+    .logros { padding: 14px; }
+    .top { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .stats div { flex: 1 1 30%; padding: 6px 10px; }
+    .stats b { font-size: 18px; }
+    .grid { grid-template-columns: repeat(2, 1fr); }
+  }
   .locked { filter: grayscale(1); opacity: 0.45; border-style: dashed; }
 </style>

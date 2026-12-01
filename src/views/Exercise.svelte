@@ -192,4 +192,16 @@
   .chip { border: 2px solid var(--ink); background: var(--paper); border-radius: 999px; padding: 3px 12px; cursor: pointer; font-family: var(--font-pixel); }
   .chip.sel { background: var(--accent); color: #fff; }
   .actions { display: flex; justify-content: flex-end; }
+  @media (max-width: 640px) {
+    .prompt { font-size: 18px; }
+    .num { flex-wrap: wrap; font-size: 18px; }
+    .num input { flex: 1; min-width: 120px; width: auto; }
+    .fill { font-size: 17px; line-height: 2.3; }
+    .opt { padding: 10px 12px; font-size: 16px; }
+    .row .l { min-width: 100%; }
+    select { width: 100%; }
+    .order li > span:first-child { width: 100%; display: block; }
+    .mv { float: none; display: flex; justify-content: flex-end; margin-top: 6px; }
+    .actions .btn { width: 100%; padding: 12px; }
+  }
 </style>

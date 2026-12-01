@@ -57,6 +57,12 @@
   .content { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 24px 28px 26px; text-align: center; }
   .content :global(.bubble) { font-size: 20px; }
   .extra { margin: 0; }
+  @media (max-width: 640px) {
+    .content { padding: 16px 16px 20px; gap: 14px; }
+    .content :global(.face) { width: 96px; height: auto; }
+    .content :global(.bubble) { font-size: 17px; }
+    .content .btn { width: 100%; padding: 12px; }
+  }
   .sparks { position: absolute; left: 50%; top: 50%; pointer-events: none; }
   .sparks i { position: absolute; width: 10px; height: 10px; border: 2px solid var(--ink); animation: spark 0.9s ease-out forwards; opacity: 0; }
   @keyframes spark {

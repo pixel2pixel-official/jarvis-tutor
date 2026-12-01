@@ -26,6 +26,15 @@
     else track({ type: 'lesson_done', subject: subject.id, topic: topic.id });
   });
 
+  // Deslizar el dedo sobre la pizarra para pasar de paso (móvil y tablet)
+  let sx = 0, sy = 0;
+  function swipeStart(e: PointerEvent) { sx = e.clientX; sy = e.clientY; }
+  function swipeEnd(e: PointerEvent) {
+    if (e.pointerType === 'mouse') return;
+    const dx = e.clientX - sx, dy = e.clientY - sy;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) go(dx < 0 ? 1 : -1);
+  }
+
   function go(d: number) {
     const n = i + d;
     if (n < 0 || n > total) return;
@@ -38,7 +47,7 @@
 <svelte:window onkeydown={(e) => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); }} />
 
 <div class="lesson">
-  <div class="board">
+  <div class="board" onpointerdown={swipeStart} onpointerup={swipeEnd} role="region" aria-label="Pizarra">
     <div class="chalk-top pixel">
       <span>{topic.unit} · {topic.title}</span>
       <span>{end ? '✓' : `${i + 1} / ${total}`}</span>
@@ -75,29 +84,39 @@
     </div>
   </div>
 
-  <aside class="side">
+  <div class="tutor">
     <Jarvis mood={end ? 'riendo' : (step.mood ?? 'contento')} size={120} />
-    <Bubble text={end ? '¡Lo has hecho genial! ¿Practicamos?' : (step.say ?? (i === 0 ? topic.intro : 'Lee con calma. Cuando lo tengas, pulsa **Siguiente**.'))} side="top" />
-    <div class="nav">
-      <button class="btn" disabled={i === 0} onclick={() => go(-1)}>← Atrás</button>
-      <button class="btn primary" disabled={end} onclick={() => go(1)}>Siguiente →</button>
-    </div>
-    {#if topic.demo}
-      <p class="demo">Tema de ejemplo: la explicación es general y puede variar respecto a tu libro.</p>
-    {:else if topic.source}
-      <p class="demo">📖 {topic.source}</p>
-    {/if}
-  </aside>
+    <Bubble adapt text={end ? '¡Lo has hecho genial! ¿Practicamos?' : (step.say ?? (i === 0 ? topic.intro : 'Lee con calma. Cuando lo tengas, pulsa **Siguiente**.'))} side="top" />
+  </div>
+  <div class="nav">
+    <button class="btn" disabled={i === 0} onclick={() => go(-1)}>← Atrás</button>
+    <button class="btn primary" disabled={end} onclick={() => go(1)}>Siguiente →</button>
+  </div>
+  {#if topic.demo}
+    <p class="demo">Tema de ejemplo: la explicación es general y puede variar respecto a tu libro.</p>
+  {:else if topic.source}
+    <p class="demo">📖 {topic.source}</p>
+  {/if}
 </div>
 
 <style>
-  .lesson { display: grid; grid-template-columns: 1fr 260px; gap: 22px; padding: 22px; min-height: 520px; }
+  .lesson {
+    display: grid; grid-template-columns: 1fr 260px; grid-template-rows: auto auto 1fr;
+    grid-template-areas: 'board tutor' 'board nav' 'board demo';
+    gap: 18px 22px; padding: 22px; min-height: 520px;
+  }
+  .board { grid-area: board; touch-action: pan-y; }
+  .tutor { grid-area: tutor; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+  .tutor :global(.bubble) { width: 100%; }
+  .nav { grid-area: nav; align-self: start; }
+  .demo { grid-area: demo; align-self: start; }
   .board {
     background: var(--ink); color: var(--paper); border-radius: 10px; padding: 22px 28px 16px;
     border: 6px solid #3a342d; box-shadow: inset 0 0 0 2px #00000055, var(--shadow);
     display: flex; flex-direction: column; overflow: hidden; position: relative;
     background-image: radial-gradient(#ffffff08 1px, transparent 1px); background-size: 6px 6px;
   }
+  .chalk-top span:last-child { white-space: nowrap; }
   .chalk-top { display: flex; justify-content: space-between; color: var(--accent); font-size: 15px; border-bottom: 2px dashed #ffffff33; padding-bottom: 8px; }
   .slide { flex: 1; animation: slide 0.35s cubic-bezier(0.2, 0.9, 0.3, 1); padding-top: 10px; }
   @keyframes slide { from { transform: translateX(calc(var(--dir) * 40px)); opacity: 0; } }
@@ -121,10 +140,32 @@
   .d { width: 14px; height: 14px; border: 2px solid var(--paper); background: transparent; padding: 0; cursor: pointer; transition: all 0.2s; }
   .d.seen { background: #ffffff55; }
   .d.on { background: var(--accent); border-color: var(--accent); transform: scale(1.3) rotate(45deg); }
-  .side { display: flex; flex-direction: column; align-items: center; gap: 18px; }
-  .side :global(.bubble) { width: 100%; }
   .nav { display: flex; gap: 10px; width: 100%; }
   .nav .btn { flex: 1; white-space: nowrap; padding: 8px 10px; }
   .demo { font-size: 13px; opacity: 0.7; text-align: center; margin: 0; }
-  @media (max-width: 860px) { .lesson { grid-template-columns: 1fr; } }
+  .content :global(.board-line) { overflow-x: auto; overflow-y: hidden; }
+  @media (max-width: 860px) {
+    .lesson { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: 'tutor' 'board' 'nav' 'demo'; gap: 14px; padding: 16px; min-height: 0; }
+    .tutor { flex-direction: row; align-items: center; gap: 22px; }
+    .tutor :global(.face) { width: 84px; height: auto; flex: none; }
+    .tutor :global(.bubble) { flex: 1; }
+    .nav { position: sticky; bottom: 0; z-index: 3; background: var(--paper); padding: 10px 0; margin: -10px 0; border-top: 2px dashed #1b191733; }
+    .nav .btn { padding: 12px 10px; font-size: 17px; }
+  }
+  @media (max-width: 640px) {
+    .lesson { padding: 10px 10px 0; gap: 10px; }
+    .tutor { gap: 18px; }
+    .tutor :global(.face) { width: 62px; }
+    .board { padding: 14px 14px 10px; border-width: 4px; }
+    .chalk-top { font-size: 12px; gap: 8px; }
+    .chalk-top span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    h2 { font-size: 21px; margin: 6px 0 10px; }
+    .content { font-size: 16.5px; line-height: 1.55; }
+    .content :global(.board-line) { font-size: 19px; }
+    .content :global(ul) { padding-left: 20px; }
+    .endbtns .btn { flex: 1 1 100%; }
+    .dots { gap: 6px; }
+    .d { width: 12px; height: 12px; }
+    .demo { padding-bottom: 12px; }
+  }
 </style>

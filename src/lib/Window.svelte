@@ -73,7 +73,7 @@
   .win {
     position: relative;
     width: min(var(--w), calc(100vw - 24px));
-    max-height: calc(100dvh - 70px);
+    max-height: min(calc(100dvh - 70px), 100%);
     display: flex;
     flex-direction: column;
     background: var(--paper);
@@ -131,4 +131,11 @@
   .body { overflow: auto; flex: 1; min-height: 0; }
   .win.board .body { background: var(--ink); color: var(--paper); }
   .win.popup { box-shadow: 10px 10px 0 var(--ink); }
+  @media (max-width: 640px) {
+    .win { width: calc(100vw - 22px); box-shadow: 5px 5px 0 var(--ink); }
+    .titlebar { height: 36px; gap: 6px; padding: 0 8px; }
+    h2 { font-size: 16px; max-width: 78%; }
+    .stripes { height: 14px; }
+    .info { font-size: 12px; padding: 3px 10px; }
+  }
 </style>

@@ -116,3 +116,11 @@ input:focus { box-shadow: 0 0 0 3px var(--accent); }
 
 /* KaTeX dentro de la pizarra */
 .katex { font-size: 1.1em; }
+
+/* Táctil: sin zoom por doble toque en botones y sin destello gris al tocar */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+button, a, input, select, label { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+@media (max-width: 640px) {
+  html, body { font-size: 16px; }
+  .btn { font-size: 15px; }
+}

@@ -1,5 +1,6 @@
 <script lang="ts">
   import { clock, fmtTime, fmtDuration } from './clock.svelte';
+  const fmtShort = (t: number) => { const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = t % 60; return (h ? `${h}:${String(m).padStart(2, '0')}` : `${m}`) + `:${String(s).padStart(2, '0')}`; };
   import { SUBJECTS } from '../content/subjects';
   import { isMuted, setMuted, sfx } from './sound';
 
@@ -48,7 +49,7 @@
   <div class="right pixel">
     {#if streakDays > 0}<span class="streak" title="Días seguidos estudiando">🔥 {streakDays}</span>{/if}
     <span class="timer" class:paused={!clock.active} title="Tiempo estudiando en esta sesión (se pausa si no estás en la web)">
-      ⏱ {fmtDuration(clock.session)}{#if !clock.active} · pausa{/if}
+      ⏱ <span class="long">{fmtDuration(clock.session)}</span><span class="short">{fmtShort(clock.session)}</span>{#if !clock.active}<span class="long"> · pausa</span>{/if}
     </span>
     <span class="time">{fmtTime(clock.now)}</span>
   </div>
@@ -83,5 +84,21 @@
   .right { display: flex; gap: 18px; align-items: center; font-size: 17px; }
   .timer.paused { opacity: 0.5; }
   .streak { animation: bob 2s infinite; }
-  @media (max-width: 700px) { .item { padding: 0 6px; } .right { gap: 8px; font-size: 14px; } }
+  .short { display: none; }
+  .right span { white-space: nowrap; }
+  @media (max-width: 700px) {
+    .menubar { font-size: 16px; padding: 0 4px; height: 38px; }
+    .item, .logo { padding: 0 7px; }
+    .right { gap: 10px; font-size: 14px; }
+    .menu { top: 36px; }
+  }
+  @media (max-width: 520px) {
+    .menubar { font-size: 15px; }
+    .item, .logo { padding: 0 6px; }
+    .right { gap: 8px; font-size: 13px; }
+    .long { display: none; }
+    .short { display: inline; }
+    .menu { position: fixed; top: 38px; left: 6px !important; right: 6px; min-width: 0; }
+    .menu button { padding: 10px 16px; }
+  }
 </style>

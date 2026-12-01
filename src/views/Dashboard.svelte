@@ -316,4 +316,17 @@
   .feed li { display: flex; gap: 14px; font-size: 15px; border-bottom: 1px dotted #1b191730; padding-bottom: 4px; }
   .feed time { font-family: var(--font-pixel); white-space: nowrap; opacity: 0.7; min-width: 150px; }
   @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) {
+    .topbar { font-size: 15px; padding: 8px 10px; }
+    .ranges { flex-wrap: wrap; }
+    .grid { padding: 10px; gap: 12px; }
+    .kpis { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .kpi b { font-size: 22px; }
+    .card { padding: 12px; box-shadow: 4px 4px 0 var(--ink); }
+    h3 { font-size: 16px; }
+    .chart { height: 220px; }
+    .chart.tall { height: 280px; }
+    .feed li { flex-direction: column; gap: 0; }
+    .feed time { min-width: 0; font-size: 12px; }
+  }
 </style>

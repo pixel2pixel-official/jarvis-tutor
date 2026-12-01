@@ -97,7 +97,7 @@
 <div class="practice">
   <aside class="tutor">
     <Jarvis {mood} size={110} />
-    <Bubble text={say} side="top" />
+    <Bubble adapt text={say} side="top" />
   </aside>
 
   <div class="main">
@@ -207,5 +207,26 @@
   .score { font-size: 64px; color: var(--accent); }
   .score small { font-size: 28px; color: var(--ink); }
   .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
-  @media (max-width: 860px) { .practice { grid-template-columns: 1fr; } .tutor { position: static; flex-direction: row; } }
+  @media (max-width: 860px) {
+    .practice { grid-template-columns: 1fr; gap: 14px; padding: 16px; }
+    .tutor { position: static; flex-direction: row; gap: 22px; }
+    .tutor :global(.face) { width: 84px; height: auto; }
+    .tutor :global(.bubble) { flex: 1; }
+  }
+  @media (max-width: 640px) {
+    .practice { padding: 10px; gap: 12px; }
+    .tutor { gap: 18px; }
+    .tutor :global(.face) { width: 62px; }
+    .card { padding: 14px; border-radius: 10px; box-shadow: 4px 4px 0 var(--ink); }
+    .progress { gap: 4px; flex-wrap: wrap; }
+    .dot { width: 15px; height: 15px; }
+    .hintbtn { position: static; margin-top: 12px; }
+    .fprompt { font-size: 18px; }
+    .board { padding: 12px 14px; font-size: 16.5px; overflow-x: auto; }
+    .nav { flex-wrap: wrap; }
+    .nav .pixel { order: -1; width: 100%; text-align: center; font-size: 14px; }
+    .nav .btn { flex: 1; }
+    .score { font-size: 52px; }
+    .row .btn { flex: 1 1 100%; }
+  }
 </style>

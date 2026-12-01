@@ -50,7 +50,7 @@
 </script>
 
 <div class="test">
-  <aside><Jarvis {mood} size={110} /><Bubble text={say} side="top" /></aside>
+  <aside><Jarvis {mood} size={110} /><Bubble adapt text={say} side="top" /></aside>
   <div class="main">
     {#if !done}
       <div class="bar"><div class="fill" style="width:{(i / qs.length) * 100}%"></div><span class="pixel">{i + 1}/{qs.length}</span></div>
@@ -106,5 +106,20 @@
   .row { display: flex; justify-content: flex-end; gap: 10px; margin-top: 12px; }
   .grade { font-size: 72px; color: var(--accent); }
   .grade small { font-size: 28px; color: var(--ink); }
-  @media (max-width: 860px) { .test { grid-template-columns: 1fr; } aside { flex-direction: row; } }
+  @media (max-width: 860px) {
+    .test { grid-template-columns: 1fr; gap: 14px; padding: 16px; }
+    aside { flex-direction: row; gap: 22px; }
+    aside :global(.face) { width: 84px; height: auto; }
+    aside :global(.bubble) { flex: 1; }
+  }
+  @media (max-width: 640px) {
+    .test { padding: 10px; gap: 12px; }
+    aside { gap: 18px; }
+    aside :global(.face) { width: 62px; }
+    .card { padding: 14px; box-shadow: 4px 4px 0 var(--ink); }
+    .q { font-size: 18px; }
+    .opt { font-size: 16px; padding: 10px 12px; }
+    .row .btn { width: 100%; padding: 12px; }
+    .grade { font-size: 56px; }
+  }
 </style>

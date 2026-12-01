@@ -2,7 +2,7 @@
   import { mdInline } from './render';
   import { sfx } from './sound';
 
-  let { text = '', side = 'left', speed = 18 }: { text?: string; side?: 'left' | 'top'; speed?: number } = $props();
+  let { text = '', side = 'left', speed = 18, adapt = false }: { text?: string; side?: 'left' | 'top'; speed?: number; adapt?: boolean } = $props();
 
   let box: HTMLDivElement;
   let typing = $state(false);
@@ -49,7 +49,7 @@
 </script>
 
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
-<div class="bubble {side}" onclick={() => skip()} title={typing ? 'Clic para leerlo entero' : ''}>
+<div class="bubble {side}" class:adapt onclick={() => skip()} title={typing ? 'Clic para leerlo entero' : ''}>
   <div class="txt" bind:this={box}></div>
 </div>
 
@@ -79,4 +79,12 @@
   }
   .bubble.top::after { top: -15px; left: 42px; border-width: 9px; border-bottom: 11px solid #fff; }
   .txt :global(strong) { color: var(--accent-ink); }
+  /* En pantallas estrechas JARVIS se pone al lado: la flecha pasa a la izquierda */
+  @media (max-width: 860px) {
+    .bubble.top.adapt::before { top: 18px; left: -22px; border: 11px solid transparent; border-right: 14px solid var(--ink); }
+    .bubble.top.adapt::after { top: 20px; left: -15px; border: 9px solid transparent; border-right: 11px solid #fff; }
+  }
+  @media (max-width: 640px) {
+    .bubble { font-size: 15px; padding: 10px 14px; border-radius: 14px; box-shadow: 4px 4px 0 var(--ink); }
+  }
 </style>

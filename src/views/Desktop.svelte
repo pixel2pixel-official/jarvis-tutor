@@ -341,11 +341,48 @@
   .toast span { font-size: 34px; animation: wiggle 0.6s 2; }
   .toast div { display: flex; flex-direction: column; }
   .toast small { color: var(--claude); }
+  /* ── Tablet vertical y móvil: los iconos pasan a un dock inferior ── */
   @media (max-width: 900px) {
-    .icons { position: static; flex-direction: row; flex-wrap: wrap; justify-content: center; padding: 10px; background: #00000010; }
-    .desktop { flex-direction: column; overflow: auto; }
-    .stage { padding: 12px; }
-    .hero { flex-direction: column; gap: 22px; }
-    .hero :global(.bubble.left::before), .hero :global(.bubble.left::after) { display: none; }
+    .desktop { flex-direction: column; }
+    .stage { order: 1; flex: 1; min-height: 0; padding: 14px; }
+    .icons {
+      order: 2; position: static; flex-direction: row; justify-content: safe center; gap: 4px;
+      padding: 6px 10px calc(6px + env(safe-area-inset-bottom)); overflow-x: auto; overflow-y: hidden;
+      background: var(--paper); border-top: var(--border); flex: none;
+    }
+    .dicon { width: 74px; flex: none; padding: 2px; }
+    .dicon svg { width: 40px; height: 40px; box-shadow: 2px 2px 0 var(--ink); border-width: 2px; }
+    .dicon span:not(.emoji) { font-size: 12px; padding: 0 4px; border-width: 1px; }
+    .emoji { font-size: 26px; width: 40px; height: 40px; border-width: 2px; box-shadow: 2px 2px 0 var(--ink); }
+    .dicon:hover { transform: translateY(-4px) scale(1.08); }
+    .toast { bottom: 100px; }
+    .peek { margin-top: 6vh; }
+  }
+
+  /* ── Móvil ── */
+  @media (max-width: 640px) {
+    .stage { padding: 8px 8px 10px; }
+    .home, .subject { padding: 16px 14px 20px; }
+    .hero { gap: 14px; margin-bottom: 18px; }
+    .home .hero { flex-direction: column; }
+    .home .hero :global(.face) { width: 104px; height: auto; }
+    .home .hero :global(.bubble.left::before), .home .hero :global(.bubble.left::after) { display: none; }
+    .subject .hero :global(.face) { width: 72px; height: auto; }
+    .hero :global(.bubble) { font-size: 16px; }
+    .choices { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .choice { flex-direction: column; text-align: center; gap: 6px; padding: 12px 8px; font-size: 15px; box-shadow: 4px 4px 0 var(--ink); }
+    .choice span { font-size: 26px; }
+    .choice:last-child { grid-column: 1 / -1; flex-direction: row; justify-content: center; }
+    .subjects { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .subj { padding: 12px 8px; }
+    .topic { padding: 10px 12px; }
+    .tmain b { font-size: 17px; }
+    .tacts { width: 100%; }
+    .tacts .btn { flex: 1 1 auto; }
+    .icons { justify-content: space-between; gap: 0; padding-left: 4px; padding-right: 4px; }
+    .dicon { width: auto; flex: 1 1 0; min-width: 46px; }
+    .dicon svg, .emoji { width: 36px; height: 36px; }
+    .emoji { font-size: 22px; }
+    .dicon span:not(.emoji) { font-size: 10px; padding: 0 2px; }
   }
 </style>
