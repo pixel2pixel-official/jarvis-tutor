@@ -1,5 +1,6 @@
 <script lang="ts">
   import Desktop from './views/Desktop.svelte';
+  import PrintView from './views/PrintView.svelte';
   import 'katex/dist/katex.min.css';
 
   let hash = $state(location.hash);
@@ -15,3 +16,5 @@
 {:else}
   <Desktop />
 {/if}
+
+<PrintView />

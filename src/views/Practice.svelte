@@ -8,6 +8,7 @@
   import { md } from '../lib/render';
   import { sfx } from '../lib/sound';
   import { track } from '../lib/track';
+  import PrintButtons from '../lib/PrintButtons.svelte';
 
   let { topic, subject, ondone, ontest }: {
     topic: Topic; subject: Subject; ondone: () => void; ontest: () => void;
@@ -170,6 +171,7 @@
           <button class="btn primary" onclick={ontest}>Hacer el test del tema →</button>
           <button class="btn" onclick={ondone}>Volver al tema</button>
         </div>
+        <div class="printrow"><PrintButtons {topic} /></div>
       </div>
     {/if}
   </div>
@@ -206,6 +208,7 @@
   .end h3 { margin: 0; font-weight: 400; }
   .score { font-size: 64px; color: var(--accent); }
   .score small { font-size: 28px; color: var(--ink); }
+  .printrow { margin-top: 14px; padding-top: 12px; border-top: 2px dotted #1b191740; }
   .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
   @media (max-width: 860px) {
     .practice { grid-template-columns: 1fr; gap: 14px; padding: 16px; }

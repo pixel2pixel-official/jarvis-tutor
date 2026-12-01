@@ -124,3 +124,9 @@ button, a, input, select, label { touch-action: manipulation; -webkit-tap-highli
   html, body { font-size: 16px; }
   .btn { font-size: 15px; }
 }
+
+/* Impresión: solo se imprime la hoja preparada (PrintView), nunca el escritorio */
+@media print {
+  html, body, #app { height: auto !important; overflow: visible !important; background: #fff !important; }
+  .screen, .dash { display: none !important; }
+}

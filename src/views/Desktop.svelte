@@ -19,6 +19,7 @@
   import { checkNewBadges, type Badge } from '../lib/progress';
   import { shuffle } from '../lib/answer';
   import { CREDITS } from '../lib/credits';
+  import PrintButtons from '../lib/PrintButtons.svelte';
 
   const NAME = (import.meta.env.VITE_ALUMNA as string | undefined)?.trim() ?? '';
 
@@ -249,6 +250,7 @@
                           {#if t.exercises.length}<button class="btn small" onclick={() => goTopic(t, 'practice')}>✏️ Practicar</button>{/if}
                           {#if t.test.length}<button class="btn small" onclick={() => goTopic(t, 'test')}>📝 Test</button>{/if}
                           {#if t.faq.length}<button class="btn small" onclick={() => goTopic(t, 'faq')}>❓ Dudas</button>{/if}
+                          <PrintButtons topic={t} />
                         </div>
                       {/if}
                     </div>

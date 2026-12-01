@@ -6,6 +6,7 @@
   import { md } from '../lib/render';
   import { sfx } from '../lib/sound';
   import { track } from '../lib/track';
+  import PrintButtons from '../lib/PrintButtons.svelte';
 
   let { topic, subject, onpractice, ontest, onfaq }: {
     topic: Topic; subject: Subject; onpractice: () => void; ontest: () => void; onfaq: () => void;
@@ -92,6 +93,7 @@
     <button class="btn" disabled={i === 0} onclick={() => go(-1)}>← Atrás</button>
     <button class="btn primary" disabled={end} onclick={() => go(1)}>Siguiente →</button>
   </div>
+  <div class="print"><PrintButtons {topic} /></div>
   {#if topic.demo}
     <p class="demo">Tema de ejemplo: la explicación es general y puede variar respecto a tu libro.</p>
   {:else if topic.source}
@@ -101,8 +103,8 @@
 
 <style>
   .lesson {
-    display: grid; grid-template-columns: 1fr 260px; grid-template-rows: auto auto 1fr;
-    grid-template-areas: 'board tutor' 'board nav' 'board demo';
+    display: grid; grid-template-columns: 1fr 260px; grid-template-rows: auto auto auto 1fr;
+    grid-template-areas: 'board tutor' 'board nav' 'board print' 'board demo';
     gap: 18px 22px; padding: 22px; min-height: 520px;
   }
   .board { grid-area: board; touch-action: pan-y; }
@@ -110,6 +112,7 @@
   .tutor :global(.bubble) { width: 100%; }
   .nav { grid-area: nav; align-self: start; }
   .demo { grid-area: demo; align-self: start; }
+  .print { grid-area: print; display: flex; justify-content: center; }
   .board {
     background: var(--ink); color: var(--paper); border-radius: 10px; padding: 22px 28px 16px;
     border: 6px solid #3a342d; box-shadow: inset 0 0 0 2px #00000055, var(--shadow);
@@ -145,7 +148,7 @@
   .demo { font-size: 13px; opacity: 0.7; text-align: center; margin: 0; }
   .content :global(.board-line) { overflow-x: auto; overflow-y: hidden; }
   @media (max-width: 860px) {
-    .lesson { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: 'tutor' 'board' 'nav' 'demo'; gap: 14px; padding: 16px; min-height: 0; }
+    .lesson { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: 'tutor' 'board' 'nav' 'print' 'demo'; gap: 14px; padding: 16px; min-height: 0; }
     .tutor { flex-direction: row; align-items: center; gap: 22px; }
     .tutor :global(.face) { width: 84px; height: auto; flex: none; }
     .tutor :global(.bubble) { flex: 1; }
