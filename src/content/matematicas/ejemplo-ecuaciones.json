@@ -1,0 +1,312 @@
+{
+ "id": "mates-demo-ecuaciones",
+ "subject": "matematicas",
+ "unit": "Tema de ejemplo",
+ "title": "Ecuaciones de primer grado",
+ "order": 99,
+ "demo": true,
+ "intro": "¡Vamos con las **ecuaciones**! Es un **tema de ejemplo** para que veas cómo funciona la pizarra; cuando me pases tu libro, lo adaptaré a cómo lo explicáis en clase.",
+ "steps": [
+  {
+   "title": "¿Qué es una ecuación?",
+   "mood": "contento",
+   "body": "Una **ecuación** es una igualdad con un número escondido que no conocemos: la **incógnita**, que solemos llamar $x$.\n= $x + 3 = 7$\nImagina una **balanza** en equilibrio: a la izquierda hay una caja misteriosa ($x$) y 3 cubitos; a la derecha, 7 cubitos.\n> **Resolver** la ecuación es descubrir qué número es $x$ para que la balanza siga equilibrada.",
+   "svg": "<svg viewBox=\"0 0 400 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16\" >\n<rect x=\"190\" y=\"60\" width=\"20\" height=\"90\" fill=\"#fbf7ef\"/><rect x=\"140\" y=\"145\" width=\"120\" height=\"14\" fill=\"#fbf7ef\"/>\n<rect x=\"40\" y=\"52\" width=\"320\" height=\"10\" fill=\"#d97757\"/>\n<rect x=\"50\" y=\"22\" width=\"40\" height=\"30\" fill=\"#5b5bd6\" stroke=\"#fbf7ef\" stroke-width=\"3\"/><text x=\"70\" y=\"43\" fill=\"#fff\" font-size=\"18\" text-anchor=\"middle\">x</text>\n<rect x=\"95\" y=\"27\" width=\"25\" height=\"25\" fill=\"#fbf7ef\"/><rect x=\"125\" y=\"27\" width=\"25\" height=\"25\" fill=\"#fbf7ef\"/><rect x=\"155\" y=\"27\" width=\"25\" height=\"25\" fill=\"#fbf7ef\"/>\n<g fill=\"#fbf7ef\"><rect x=\"230\" y=\"27\" width=\"25\" height=\"25\"/><rect x=\"260\" y=\"27\" width=\"25\" height=\"25\"/><rect x=\"290\" y=\"27\" width=\"25\" height=\"25\"/><rect x=\"320\" y=\"27\" width=\"25\" height=\"25\"/><rect x=\"245\" y=\"0\" width=\"25\" height=\"25\"/><rect x=\"275\" y=\"0\" width=\"25\" height=\"25\"/><rect x=\"305\" y=\"0\" width=\"25\" height=\"25\"/></g>\n<text x=\"110\" y=\"95\" fill=\"#fbf7ef\" font-size=\"20\" text-anchor=\"middle\">x + 3</text><text x=\"290\" y=\"95\" fill=\"#fbf7ef\" font-size=\"20\" text-anchor=\"middle\">7</text>\n<text x=\"200\" y=\"45\" fill=\"#ffd88a\" font-size=\"26\" text-anchor=\"middle\">=</text></svg>",
+   "say": "Piensa en la balanza: ¿cuántos cubitos hay dentro de la caja $x$?"
+  },
+  {
+   "title": "Partes de una ecuación",
+   "mood": "pensativo",
+   "body": "= $\\underbrace{3x + 2}_{\\text{1.er miembro}} = \\underbrace{x + 10}_{\\text{2.º miembro}}$\n- **Miembros**: lo que hay a cada lado del signo $=$.\n- **Términos**: cada sumando ($3x$, $2$, $x$, $10$).\n- **Incógnita**: la letra ($x$).\n- **Solución**: el valor de $x$ que hace que la igualdad sea cierta.",
+   "say": "Fíjate en los nombres: **miembros**, **términos**, **incógnita** y **solución**."
+  },
+  {
+   "title": "Comprobar una solución",
+   "mood": "decidido",
+   "body": "Para saber si un número es solución, lo **sustituimos** en lugar de $x$:\n= $x + 3 = 7 \\;\\rightarrow\\; 4 + 3 = 7$ ✓\nSale lo mismo a los dos lados, así que $x = 4$ **es la solución**.\n> Truco de examen: **comprueba siempre** tu resultado al final. Si no cuadra, ¡hay un error escondido!",
+   "say": "Comprobar es tu superpoder: así nunca entregas un resultado mal."
+  },
+  {
+   "title": "Regla de la suma (trasposición)",
+   "mood": "contento",
+   "body": "Si **sumamos o restamos** lo mismo en los dos miembros, la igualdad no cambia. En la práctica:\n> Lo que está **sumando** pasa al otro miembro **restando**, y lo que está **restando** pasa **sumando**.\n= $x + 3 = 7$\n= $x = 7 - 3$\n= $x = 4$",
+   "say": "El $+3$ cruza el igual y se convierte en $-3$. ¡Como un espejo!"
+  },
+  {
+   "title": "Regla del producto",
+   "mood": "contento",
+   "body": "Si **multiplicamos o dividimos** los dos miembros por el mismo número (distinto de 0), la igualdad no cambia:\n> Lo que está **multiplicando** pasa al otro miembro **dividiendo**, y lo que está **dividiendo** pasa **multiplicando**.\n= $3x = 15 \\;\\rightarrow\\; x = \\dfrac{15}{3} = 5$\n= $\\dfrac{x}{2} = 6 \\;\\rightarrow\\; x = 6 \\cdot 2 = 12$",
+   "say": "Ojo: el número que multiplica a la $x$ pasa **dividiendo**, sin cambiar de signo."
+  },
+  {
+   "title": "Las x a un lado, los números al otro",
+   "mood": "decidido",
+   "body": "Cuando hay $x$ en los dos miembros, las juntamos en uno y los números en el otro:\n= $5x + 3 = 2x + 18$\n= $5x - 2x = 18 - 3$\n= $3x = 15$\n= $x = 5$\nComprobamos: $5\\cdot5+3 = 28$ y $2\\cdot5+18 = 28$ ✓",
+   "say": "Primero agrupamos, luego operamos y al final despejamos."
+  },
+  {
+   "title": "Ecuaciones con paréntesis",
+   "mood": "pensativo",
+   "body": "Primero **quitamos los paréntesis** multiplicando (propiedad distributiva):\n= $4(x - 2) = 20$\n= $4x - 8 = 20$\n= $4x = 28$\n= $x = 7$\n> Cuidado con el signo $-$ delante de un paréntesis: cambia el signo de **todo** lo de dentro: $-(x - 3) = -x + 3$.",
+   "say": "El signo menos delante de un paréntesis es el error más típico. ¡Vigílalo!"
+  },
+  {
+   "title": "Ecuaciones con denominadores",
+   "mood": "decidido",
+   "body": "Multiplicamos **todos los términos** por el **m.c.m.** de los denominadores para quitarlos:\n= $\\dfrac{x}{2} + \\dfrac{x}{3} = 10$\nm.c.m.$(2,3) = 6$, multiplicamos todo por 6:\n= $3x + 2x = 60$\n= $5x = 60 \\;\\rightarrow\\; x = 12$",
+   "say": "¡Todos los términos! También el 10, que se convierte en 60."
+  },
+  {
+   "title": "Resumen: los 5 pasos",
+   "mood": "riendo",
+   "body": "- **1.** Quitar paréntesis.\n- **2.** Quitar denominadores (m.c.m.).\n- **3.** Agrupar: las $x$ a un lado y los números al otro.\n- **4.** Operar (reducir términos semejantes).\n- **5.** Despejar la $x$ y **comprobar**.\n> Ahora coge **folio y lápiz** ✏️: vamos a practicar con 10 ecuaciones.",
+   "say": "¡Ya lo tienes! Cinco pasos y a por ellas."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "numeric",
+   "level": 1,
+   "label": "x =",
+   "prompt": "Resuelve: $x + 5 = 12$",
+   "answer": 7,
+   "hint": "El $+5$ pasa al otro miembro **restando**.",
+   "solution": [
+    "= $x + 5 = 12$",
+    "= $x = 12 - 5$",
+    "= $x = 7$",
+    "Comprobación: $7 + 5 = 12$ ✓"
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "numeric",
+   "level": 1,
+   "label": "x =",
+   "prompt": "Resuelve: $3x = 24$",
+   "answer": 8,
+   "hint": "El 3 está **multiplicando** a la $x$: pasa al otro lado **dividiendo**.",
+   "solution": [
+    "= $3x = 24$",
+    "= $x = \\dfrac{24}{3}$",
+    "= $x = 8$",
+    "Comprobación: $3 \\cdot 8 = 24$ ✓"
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "numeric",
+   "level": 1,
+   "label": "x =",
+   "prompt": "Resuelve: $2x - 7 = 11$",
+   "answer": 9,
+   "hint": "Primero pasa el $-7$ (que pasará **sumando**) y después el 2 (que pasará **dividiendo**).",
+   "solution": [
+    "= $2x - 7 = 11$",
+    "= $2x = 11 + 7$",
+    "= $2x = 18$",
+    "= $x = \\dfrac{18}{2} = 9$",
+    "Comprobación: $2\\cdot 9 - 7 = 11$ ✓"
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "numeric",
+   "level": 2,
+   "label": "x =",
+   "prompt": "Resuelve: $6x - 4 = 3x + 11$",
+   "answer": 5,
+   "hint": "Agrupa: las $x$ a la izquierda ($6x - 3x$) y los números a la derecha ($11 + 4$).",
+   "solution": [
+    "= $6x - 4 = 3x + 11$",
+    "= $6x - 3x = 11 + 4$",
+    "= $3x = 15$",
+    "= $x = 5$",
+    "Comprobación: $30 - 4 = 26$ y $15 + 11 = 26$ ✓"
+   ]
+  },
+  {
+   "id": "e5",
+   "type": "numeric",
+   "level": 2,
+   "label": "x =",
+   "prompt": "Resuelve: $4(x - 2) = 20$",
+   "answer": 7,
+   "hint": "Quita el paréntesis multiplicando: $4 \\cdot x$ y $4 \\cdot (-2)$.",
+   "solution": [
+    "= $4(x - 2) = 20$",
+    "= $4x - 8 = 20$",
+    "= $4x = 28$",
+    "= $x = 7$",
+    "Comprobación: $4\\cdot(7-2) = 4\\cdot5 = 20$ ✓"
+   ]
+  },
+  {
+   "id": "e6",
+   "type": "numeric",
+   "level": 2,
+   "label": "x =",
+   "prompt": "Resuelve: $3(x + 1) - 2x = 9$",
+   "answer": 6,
+   "hint": "Quita el paréntesis: $3x + 3$. Después junta $3x - 2x$.",
+   "why": "Al quitar el paréntesis, el 3 multiplica a **los dos** términos: $3x$ y $3$.",
+   "solution": [
+    "= $3(x + 1) - 2x = 9$",
+    "= $3x + 3 - 2x = 9$",
+    "= $x + 3 = 9$",
+    "= $x = 6$",
+    "Comprobación: $3\\cdot7 - 12 = 21 - 12 = 9$ ✓"
+   ]
+  },
+  {
+   "id": "e7",
+   "type": "numeric",
+   "level": 1,
+   "label": "x =",
+   "prompt": "Resuelve: $\\dfrac{x}{3} = 5$",
+   "answer": 15,
+   "hint": "El 3 está **dividiendo**: pasa al otro lado **multiplicando**.",
+   "solution": [
+    "= $\\dfrac{x}{3} = 5$",
+    "= $x = 5 \\cdot 3$",
+    "= $x = 15$",
+    "Comprobación: $15 : 3 = 5$ ✓"
+   ]
+  },
+  {
+   "id": "e8",
+   "type": "numeric",
+   "level": 3,
+   "label": "x =",
+   "prompt": "Resuelve: $\\dfrac{x}{2} + \\dfrac{x}{3} = 10$",
+   "answer": 12,
+   "hint": "El m.c.m. de 2 y 3 es 6. Multiplica **todos** los términos por 6 (¡también el 10!).",
+   "why": "Al multiplicar por el m.c.m. hay que hacerlo en **todos** los términos de los dos miembros.",
+   "solution": [
+    "= $\\dfrac{x}{2} + \\dfrac{x}{3} = 10$",
+    "m.c.m.$(2,3) = 6$ → multiplicamos todo por 6",
+    "= $3x + 2x = 60$",
+    "= $5x = 60$",
+    "= $x = 12$",
+    "Comprobación: $6 + 4 = 10$ ✓"
+   ]
+  },
+  {
+   "id": "e9",
+   "type": "numeric",
+   "level": 3,
+   "label": "x =",
+   "prompt": "Resuelve: $\\dfrac{x + 1}{4} = \\dfrac{x - 2}{3}$",
+   "answer": 11,
+   "hint": "Multiplica en cruz: $3(x + 1) = 4(x - 2)$.",
+   "solution": [
+    "= $\\dfrac{x + 1}{4} = \\dfrac{x - 2}{3}$",
+    "= $3(x + 1) = 4(x - 2)$",
+    "= $3x + 3 = 4x - 8$",
+    "= $3 + 8 = 4x - 3x$",
+    "= $x = 11$",
+    "Comprobación: $\\dfrac{12}{4} = 3$ y $\\dfrac{9}{3} = 3$ ✓"
+   ]
+  },
+  {
+   "id": "e10",
+   "type": "numeric",
+   "level": 3,
+   "label": "El número es",
+   "prompt": "Pienso un número, le sumo 8 y el resultado lo multiplico por 2. Obtengo 30. ¿Qué número he pensado?",
+   "answer": 7,
+   "hint": "Llama $x$ al número. «Le sumo 8 y lo multiplico por 2» se escribe $2(x + 8)$.",
+   "solution": [
+    "Llamamos $x$ al número pensado.",
+    "= $2(x + 8) = 30$",
+    "= $2x + 16 = 30$",
+    "= $2x = 14$",
+    "= $x = 7$",
+    "Comprobación: $(7 + 8)\\cdot 2 = 30$ ✓"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "En la ecuación $5x - 3 = 12$, ¿cuál es la incógnita?",
+   "options": [
+    "$x$",
+    "$5$",
+    "$12$",
+    "$-3$"
+   ],
+   "answer": 0,
+   "why": "La incógnita es la letra cuyo valor desconocemos: $x$."
+  },
+  {
+   "q": "¿Es $x = 2$ solución de $3x + 1 = 7$?",
+   "options": [
+    "Sí, porque $3\\cdot2+1 = 7$",
+    "No, porque $3\\cdot2+1 = 6$",
+    "No, la solución es $x = 3$",
+    "Solo si $x$ es negativo"
+   ],
+   "answer": 0,
+   "why": "Sustituimos: $3\\cdot 2 + 1 = 6 + 1 = 7$. Sale igual en los dos miembros ✓."
+  },
+  {
+   "q": "En $x - 9 = 4$, el $-9$ pasa al otro miembro…",
+   "options": [
+    "sumando",
+    "restando",
+    "multiplicando",
+    "dividiendo"
+   ],
+   "answer": 0,
+   "why": "Lo que está **restando** pasa **sumando**: $x = 4 + 9 = 13$."
+  },
+  {
+   "q": "Al quitar el paréntesis en $-(x - 5)$ queda…",
+   "options": [
+    "$-x + 5$",
+    "$-x - 5$",
+    "$x - 5$",
+    "$x + 5$"
+   ],
+   "answer": 0,
+   "why": "El signo $-$ delante del paréntesis cambia el signo de todos los términos de dentro."
+  },
+  {
+   "q": "Para quitar los denominadores de $\\dfrac{x}{4} + \\dfrac{x}{6} = 5$ multiplicamos todo por…",
+   "options": [
+    "12",
+    "24",
+    "10",
+    "4"
+   ],
+   "answer": 0,
+   "why": "El m.c.m. de 4 y 6 es 12 (24 también serviría, pero no es el **mínimo**)."
+  },
+  {
+   "q": "La solución de $7x = 0$ es…",
+   "options": [
+    "$x = 0$",
+    "$x = 7$",
+    "$x = -7$",
+    "No tiene solución"
+   ],
+   "answer": 0,
+   "why": "$x = 0 : 7 = 0$."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Qué hago si me sale la $x$ negativa, por ejemplo $-x = 5$?",
+   "a": "Multiplica los dos miembros por $-1$ (o pasa el $-1$ dividiendo): $x = -5$. Las soluciones negativas son totalmente normales."
+  },
+  {
+   "q": "¿Puedo dejar el resultado en fracción?",
+   "a": "¡Sí! Si $3x = 2$, la solución es $x = \\dfrac{2}{3}$. Simplifica la fracción si se puede. Aquí puedes escribirla como **2/3**."
+  },
+  {
+   "q": "¿Por qué cambia el signo al pasar un número al otro lado?",
+   "a": "En realidad hacemos lo mismo en los dos miembros. En $x + 3 = 7$ restamos 3 a ambos lados: $x + 3 - 3 = 7 - 3$. A la izquierda el $+3$ y el $-3$ se anulan, por eso parece que «pasa restando»."
+  }
+ ]
+}
