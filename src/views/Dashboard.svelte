@@ -6,6 +6,7 @@
   import { supabase, hasBackend, streak } from '../lib/track';
   import { SUBJECTS, subjectById } from '../content/subjects';
   import { topicById } from '../content';
+  import { CREDITS } from '../lib/credits';
 
   Chart.register(...registerables);
   Chart.defaults.font.family = "'M PLUS Rounded 1c', system-ui, sans-serif";
@@ -210,6 +211,7 @@
           {#if err}<p class="err">{err}</p>{/if}
           <button class="btn primary" disabled={loading}>{loading ? 'Entrando…' : 'Entrar'}</button>
           <a href="#/" class="small">← Volver al escritorio</a>
+          <p class="cred pixel">{CREDITS.author} · by <a href={CREDITS.url} target="_blank" rel="noopener">{CREDITS.by}</a> · {CREDITS.version}</p>
         </form>
       </Window>
     </div>
@@ -285,6 +287,8 @@
   .login input { width: 100%; }
   .err { color: var(--ko); margin: 0; }
   .small { font-size: 14px; color: var(--ink); }
+  .cred { font-size: 12px; opacity: 0.7; margin: 6px 0 0; }
+  .cred a { color: var(--claude); }
   .topbar { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; background: var(--paper); border-bottom: var(--border); padding: 8px 16px; font-size: 18px; }
   .ranges { display: flex; gap: 4px; }
   .ranges button { font-family: var(--font-pixel); background: var(--paper); border: 2px solid var(--ink); padding: 2px 10px; cursor: pointer; }

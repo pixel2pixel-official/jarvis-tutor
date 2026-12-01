@@ -2,6 +2,7 @@
   import { clock, fmtTime, fmtDuration } from './clock.svelte';
   const fmtShort = (t: number) => { const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = t % 60; return (h ? `${h}:${String(m).padStart(2, '0')}` : `${m}`) + `:${String(s).padStart(2, '0')}`; };
   import { SUBJECTS } from '../content/subjects';
+  import { CREDITS } from './credits';
   import { isMuted, setMuted, sfx } from './sound';
 
   let { onsubject, onhome, onreview, onlogros, streakDays = 0 }: {
@@ -31,6 +32,12 @@
         <button onclick={() => pick(onlogros)}>🎖️ Mis logros</button>
         <hr />
         <div class="about">J.A.R.V.I.S. · ジャーヴィス<br /><small>Tu tutor de 2.º de ESO</small></div>
+        <hr />
+        <div class="credits">
+          {CREDITS.author}<br />
+          by <a href={CREDITS.url} target="_blank" rel="noopener">{CREDITS.by}</a><br />
+          <span class="ver">{CREDITS.version}</span>
+        </div>
       </div>
     {:else if open === 'asig'}
       <div class="menu" style="left:48px">
@@ -81,6 +88,9 @@
   .menu hr { border: 0; border-top: 2px dotted var(--ink); margin: 4px 0; }
   .about { padding: 6px 16px; font-size: 15px; color: var(--claude); }
   .about small { color: var(--ink); }
+  .credits { padding: 4px 16px 8px; font-size: 13px; line-height: 1.5; }
+  .credits a { color: var(--claude); }
+  .ver { display: inline-block; margin-top: 2px; border: 2px solid var(--ink); padding: 0 6px; font-size: 12px; }
   .right { display: flex; gap: 18px; align-items: center; font-size: 17px; }
   .timer.paused { opacity: 0.5; }
   .streak { animation: bob 2s infinite; }

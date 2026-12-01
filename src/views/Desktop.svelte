@@ -18,6 +18,7 @@
   import { track, localStats, streak, remoteDays } from '../lib/track';
   import { checkNewBadges, type Badge } from '../lib/progress';
   import { shuffle } from '../lib/answer';
+  import { CREDITS } from '../lib/credits';
 
   const NAME = (import.meta.env.VITE_ALUMNA as string | undefined)?.trim() ?? '';
 
@@ -220,6 +221,9 @@
                   </div>
                   <button class="btn small back" onclick={() => { sfx.back(); pickSubject = false; mode = null; }}>← Volver</button>
                 {/if}
+                <footer class="credits pixel">
+                  {CREDITS.author} · by <a href={CREDITS.url} target="_blank" rel="noopener">{CREDITS.by}</a> · {CREDITS.version}
+                </footer>
               </div>
 
             {:else if view === 'subject' && subject}
@@ -323,6 +327,8 @@
   .subj:hover { transform: rotate(-2deg) scale(1.04); }
   .subj:active { transform: scale(0.95); }
   .back { margin-top: 18px; }
+  .credits { margin-top: 22px; padding-top: 10px; border-top: 2px dotted #1b191740; font-size: 12px; text-align: center; opacity: 0.75; }
+  .credits a { color: var(--claude); }
   .topics { display: grid; gap: 12px; }
   .topic { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; background: #fff; border: var(--border); border-radius: 12px; padding: 12px 16px; box-shadow: 4px 4px 0 var(--ink); animation: pop-in 0.3s var(--d) backwards; }
   .tmain { display: flex; gap: 14px; align-items: center; background: none; border: 0; cursor: pointer; text-align: left; padding: 0; }
