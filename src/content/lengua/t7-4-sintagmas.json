@@ -1,0 +1,444 @@
+{
+ "id": "lengua-t7-4-sintagmas",
+ "subject": "lengua",
+ "unit": "Tema 7 · 4",
+ "order": 74,
+ "title": "Los sintagmas: categorías, núcleo y tipos",
+ "source": "Explicación general de 2.º ESO (no tenemos estas páginas del libro: puede variar un poco)",
+ "intro": "Bloque 4: **los sintagmas**. Aprenderemos a identificar las **categorías**, encontrar el **núcleo** y decir **qué tipo de sintagma** es. Esta explicación es general de 2.º de ESO: si en clase lo dais un poco distinto, ¡hazle caso a tu profe!",
+ "steps": [
+  {
+   "title": "¿Qué es un sintagma?",
+   "mood": "contento",
+   "say": "Un sintagma es como un equipo: hay un capitán (el **núcleo**) y sus compañeros. ⚽",
+   "body": "Un **sintagma** es una palabra o un **grupo de palabras** que funcionan juntas alrededor de una palabra principal: el **núcleo**.\n= _esta casita_ → núcleo: **casita**\n= _muy contenta_ → núcleo: **contenta**\n> Recuerda: con **palabras** formamos **sintagmas**, y con sintagmas formamos **oraciones**."
+  },
+  {
+   "title": "Paso 1: identificar las categorías",
+   "mood": "pensativo",
+   "say": "Antes de buscar el sintagma, hay que saber qué es cada palabra. ¡Como pasar lista! 📋",
+   "body": "Las **categorías** son las **clases de palabras**: sustantivo, adjetivo, determinante, pronombre, verbo, adverbio, preposición, conjunción e interjección.\nEjemplo: _Mi hermana pequeña come muy despacio._\n- _Mi_ → **determinante** (posesivo)\n- _hermana_ → **sustantivo**\n- _pequeña_ → **adjetivo**\n- _come_ → **verbo**\n- _muy_ → **adverbio**\n- _despacio_ → **adverbio**"
+  },
+  {
+   "title": "Paso 2: el núcleo",
+   "mood": "decidido",
+   "say": "Prueba del núcleo: si lo quitas, el grupo se queda cojo. 🦵",
+   "body": "El **núcleo** es la palabra **más importante** del sintagma; las demás lo acompañan o lo complementan. ¡Es **obligatorio**!\n= _las perfumadas **flores**_ → núcleo: **flores**\n= _**lleno** de agua_ → núcleo: **lleno**\n= _bastante **lejos**_ → núcleo: **lejos**\n> Truco: si quitas el núcleo, el grupo pierde el sentido (_las perfumadas…_ ¿qué?). Si quitas las demás palabras, el núcleo se sostiene solo (_flores_)."
+  },
+  {
+   "title": "Paso 3: el tipo de sintagma según su núcleo",
+   "mood": "contento",
+   "svg": "<svg viewBox=\"0 0 560 190\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\">\n<g fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"><rect x=\"8\" y=\"10\" width=\"102\" height=\"170\" rx=\"6\"/><rect x=\"118\" y=\"10\" width=\"102\" height=\"170\" rx=\"6\"/><rect x=\"228\" y=\"10\" width=\"102\" height=\"170\" rx=\"6\"/><rect x=\"338\" y=\"10\" width=\"102\" height=\"170\" rx=\"6\"/><rect x=\"448\" y=\"10\" width=\"104\" height=\"170\" rx=\"6\"/></g>\n<g fill=\"#e0587a\"><rect x=\"8\" y=\"10\" width=\"102\" height=\"40\" rx=\"6\"/><rect x=\"118\" y=\"10\" width=\"102\" height=\"40\" rx=\"6\"/><rect x=\"228\" y=\"10\" width=\"102\" height=\"40\" rx=\"6\"/><rect x=\"338\" y=\"10\" width=\"102\" height=\"40\" rx=\"6\"/><rect x=\"448\" y=\"10\" width=\"104\" height=\"40\" rx=\"6\"/></g>\n<g fill=\"#fff\" font-size=\"18\" text-anchor=\"middle\"><text x=\"59\" y=\"38\">SN</text><text x=\"169\" y=\"38\">SAdj</text><text x=\"279\" y=\"38\">SAdv</text><text x=\"389\" y=\"38\">SV</text><text x=\"500\" y=\"38\">SPrep</text></g>\n<g fill=\"#ffd88a\" font-size=\"12\" text-anchor=\"middle\"><text x=\"59\" y=\"72\">núcleo:</text><text x=\"59\" y=\"88\">sustantivo</text><text x=\"59\" y=\"102\">o pronombre</text><text x=\"169\" y=\"72\">núcleo:</text><text x=\"169\" y=\"88\">adjetivo</text><text x=\"279\" y=\"72\">núcleo:</text><text x=\"279\" y=\"88\">adverbio</text><text x=\"389\" y=\"72\">núcleo:</text><text x=\"389\" y=\"88\">verbo</text><text x=\"500\" y=\"72\">preposición</text><text x=\"500\" y=\"88\">+ término</text></g>\n<g fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\"><text x=\"59\" y=\"140\">las flores</text><text x=\"59\" y=\"158\">ella</text><text x=\"169\" y=\"140\">muy alto</text><text x=\"169\" y=\"158\">lleno de agua</text><text x=\"279\" y=\"140\">bastante</text><text x=\"279\" y=\"158\">lejos</text><text x=\"389\" y=\"140\">come</text><text x=\"389\" y=\"158\">despacio</text><text x=\"500\" y=\"140\">de papel</text><text x=\"500\" y=\"158\">con mis amigos</text></g></svg>",
+   "say": "El sintagma se apellida como su núcleo: si el núcleo es un **adjetivo**, el sintagma es **adjetival**.",
+   "body": "El **tipo de sintagma** depende de la **categoría de su núcleo**:\n- **SN** (sintagma nominal) → núcleo: **sustantivo o pronombre**: _las flores perfumadas_, _ella_.\n- **SAdj** (sintagma adjetival) → núcleo: **adjetivo**: _muy alto_, _lleno de agua_.\n- **SAdv** (sintagma adverbial) → núcleo: **adverbio**: _bastante lejos_, _muy temprano_.\n- **SV** (sintagma verbal) → núcleo: **verbo**: _come muy despacio_.\n- **SPrep** (sintagma preposicional) → **preposición + término** (normalmente un SN): _de papel_, _con mis amigos_."
+  },
+  {
+   "title": "El sintagma preposicional",
+   "mood": "pensativo",
+   "say": "El SPrep es un poco especial: siempre empieza por una **preposición**.",
+   "body": "El **SPrep** está formado por una **preposición** seguida de su **término** (casi siempre un SN):\n= **con** _mis amigos_ → preposición: _con_ · término: _mis amigos_\n= **de** _papel_ → preposición: _de_ · término: _papel_\n> Tu libro dice que la preposición es el **núcleo del SPrep** (pág. 161). En otros libros la llaman **enlace**. ¡Es lo mismo!"
+  },
+  {
+   "title": "Sintagmas dentro de sintagmas",
+   "mood": "sorprendido",
+   "svg": "<svg viewBox=\"0 0 560 200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\">\n<g font-size=\"20\" fill=\"#fbf7ef\" text-anchor=\"middle\"><text x=\"40\" y=\"40\">Mi</text><text x=\"125\" y=\"40\">hermana</text><text x=\"225\" y=\"40\">pequeña</text><text x=\"320\" y=\"40\">come</text><text x=\"400\" y=\"40\">muy</text><text x=\"490\" y=\"40\">despacio.</text></g>\n<g font-size=\"12\" fill=\"#ffd88a\" text-anchor=\"middle\"><text x=\"40\" y=\"60\">Det</text><text x=\"125\" y=\"60\">Sust (N)</text><text x=\"225\" y=\"60\">Adj</text><text x=\"320\" y=\"60\">V (N)</text><text x=\"400\" y=\"60\">Adv</text><text x=\"490\" y=\"60\">Adv (N)</text></g>\n<g stroke=\"#e0587a\" stroke-width=\"2\" fill=\"none\"><path d=\"M375 76 H530\"/><path d=\"M15 116 H260\"/><path d=\"M290 116 H530\"/></g>\n<g font-size=\"13\" fill=\"#e0587a\" text-anchor=\"middle\"><text x=\"452\" y=\"96\">SAdv</text></g>\n<g font-size=\"15\" fill=\"#fbf7ef\" text-anchor=\"middle\"><text x=\"137\" y=\"138\">SN Sujeto</text><text x=\"410\" y=\"138\">SV Predicado</text></g>\n<path d=\"M15 156 H530\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"272\" y=\"182\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">Oración</text></svg>",
+   "say": "¡Sintagmas dentro de sintagmas, como muñecas rusas! 🪆",
+   "body": "Los sintagmas pueden llevar **otros sintagmas dentro**:\n- _Casa **de papel**_ → SN con un SPrep dentro (_de papel_).\n- _Mi hermana pequeña **come muy despacio**_ → el SV lleva dentro un SAdv (_muy despacio_).\n> Y la **oración** está formada por un **SN Sujeto** + un **SV Predicado**: _[Mi hermana pequeña] [come muy despacio]._"
+  },
+  {
+   "title": "Cómo analizarlo paso a paso",
+   "mood": "decidido",
+   "say": "Tres pasos, siempre en el mismo orden. ¡Como una receta! 👩‍🍳",
+   "body": "Ante un sintagma, sigue estos **tres pasos**:\n- **1.** Escribe la **categoría** de cada palabra.\n- **2.** Busca el **núcleo** (la palabra imprescindible).\n- **3.** Di el **tipo de sintagma** según la categoría del núcleo.\nEjemplo: _muy contenta con su regalo_\n= muy (adv) · **contenta (adj → núcleo)** · con su regalo (SPrep)\n= → es un **SAdj**"
+  },
+  {
+   "title": "Resumen",
+   "mood": "riendo",
+   "say": "¡Bloque 4 terminado! Ya tienes todo el Tema 7. ¡A practicar! 💪",
+   "body": "- **Sintagma**: palabra o grupo de palabras alrededor de un **núcleo**.\n- **Núcleo**: palabra imprescindible del sintagma.\n- **SN** → sustantivo o pronombre · **SAdj** → adjetivo · **SAdv** → adverbio · **SV** → verbo · **SPrep** → preposición + término.\n- Pasos: **categorías → núcleo → tipo de sintagma**."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l74-e1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Identifica la **categoría** de cada palabra de _Mi hermana pequeña come muy despacio_.",
+   "groups": [
+    {
+     "name": "Determinante",
+     "items": [
+      "Mi"
+     ]
+    },
+    {
+     "name": "Sustantivo",
+     "items": [
+      "hermana"
+     ]
+    },
+    {
+     "name": "Adjetivo",
+     "items": [
+      "pequeña"
+     ]
+    },
+    {
+     "name": "Verbo",
+     "items": [
+      "come"
+     ]
+    },
+    {
+     "name": "Adverbio",
+     "items": [
+      "muy",
+      "despacio"
+     ]
+    }
+   ],
+   "hint": "¿Cuál es el nombre? ¿Cuál dice cómo es? ¿Cuál es la acción? _Muy_ y _despacio_ dicen **cómo** come.",
+   "solution": [
+    "_Mi_ → determinante posesivo",
+    "_hermana_ → sustantivo",
+    "_pequeña_ → adjetivo",
+    "_come_ → verbo",
+    "_muy_, _despacio_ → adverbios"
+   ]
+  },
+  {
+   "id": "l74-e2",
+   "type": "choice",
+   "level": 1,
+   "prompt": "¿Cuál es el **núcleo** de _las perfumadas flores_?",
+   "options": [
+    "flores",
+    "las",
+    "perfumadas",
+    "No tiene núcleo"
+   ],
+   "answer": 0,
+   "hint": "Quita palabras: ¿cuál se sostiene sola y es imprescindible?",
+   "solution": [
+    "_las_ → determinante; _perfumadas_ → adjetivo; _flores_ → sustantivo.",
+    "La palabra imprescindible es **flores** → es un **SN** ✓"
+   ]
+  },
+  {
+   "id": "l74-e3",
+   "type": "choice",
+   "level": 2,
+   "prompt": "En _muy contenta con su regalo_, el núcleo es…",
+   "options": [
+    "contenta (por eso es un SAdj)",
+    "regalo (por eso es un SN)",
+    "con (por eso es un SPrep)",
+    "muy (por eso es un SAdv)"
+   ],
+   "answer": 0,
+   "hint": "_muy_ intensifica a otra palabra y _con su regalo_ la complementa. ¿A cuál?",
+   "why": "_Con su regalo_ es un SPrep que va **dentro** del SAdj: complementa a _contenta_.",
+   "solution": [
+    "_muy_ (adv) intensifica a _contenta_.",
+    "_con su regalo_ (SPrep) complementa a _contenta_.",
+    "Núcleo: **contenta** (adjetivo) → **SAdj** ✓"
+   ]
+  },
+  {
+   "id": "l74-e4",
+   "type": "classify",
+   "level": 2,
+   "prompt": "Clasifica cada sintagma según su **núcleo**.",
+   "groups": [
+    {
+     "name": "SN",
+     "items": [
+      "nuestros hermanos",
+      "el águila majestuosa"
+     ]
+    },
+    {
+     "name": "SAdj",
+     "items": [
+      "muy contenta",
+      "lleno de agua"
+     ]
+    },
+    {
+     "name": "SAdv",
+     "items": [
+      "bastante lejos",
+      "muy temprano"
+     ]
+    },
+    {
+     "name": "SV",
+     "items": [
+      "corre por el parque",
+      "pertenecen a una misma familia"
+     ]
+    },
+    {
+     "name": "SPrep",
+     "items": [
+      "de papel",
+      "con mis amigos"
+     ]
+    }
+   ],
+   "hint": "Busca el núcleo de cada uno y mira su categoría. ¿Empieza por preposición? Entonces es SPrep.",
+   "solution": [
+    "**SN**: _hermanos_, _águila_ (sustantivos).",
+    "**SAdj**: _contenta_, _lleno_ (adjetivos).",
+    "**SAdv**: _lejos_, _temprano_ (adverbios).",
+    "**SV**: _corre_, _pertenecen_ (verbos).",
+    "**SPrep**: _de…_, _con…_ (preposición + término)."
+   ]
+  },
+  {
+   "id": "l74-e5",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa el análisis del SPrep.",
+   "text": "En _con mis amigos_, la preposición es ___ y el término es ___.",
+   "answers": [
+    [
+     "con"
+    ],
+    [
+     "mis amigos"
+    ]
+   ],
+   "hint": "La preposición está en la lista (_a, ante, bajo, cabe, con…_). El término es todo lo que va detrás.",
+   "solution": [
+    "Preposición: **con**.",
+    "Término: **mis amigos** (un SN)."
+   ]
+  },
+  {
+   "id": "l74-e6",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada **núcleo** con el tipo de sintagma que forma.",
+   "pairs": [
+    [
+     "sustantivo o pronombre",
+     "SN"
+    ],
+    [
+     "adjetivo",
+     "SAdj"
+    ],
+    [
+     "adverbio",
+     "SAdv"
+    ],
+    [
+     "verbo",
+     "SV"
+    ],
+    [
+     "preposición + término",
+     "SPrep"
+    ]
+   ],
+   "hint": "El sintagma se llama como la categoría de su núcleo.",
+   "solution": [
+    "sustantivo/pronombre → **SN**",
+    "adjetivo → **SAdj**",
+    "adverbio → **SAdv**",
+    "verbo → **SV**",
+    "preposición + término → **SPrep**"
+   ]
+  },
+  {
+   "id": "l74-e7",
+   "type": "choice",
+   "level": 2,
+   "prompt": "_Ella_ (en _Ella canta muy bien_) es…",
+   "options": [
+    "un SN, porque su núcleo es un pronombre",
+    "un SAdj, porque dice cómo es",
+    "un SV, porque es el sujeto",
+    "un SPrep"
+   ],
+   "answer": 0,
+   "hint": "Un sintagma puede tener **una sola palabra**. ¿Qué clase de palabra es _ella_?",
+   "solution": [
+    "_Ella_ es un **pronombre personal**.",
+    "Los pronombres son núcleo del **SN** ✓ (aquí, SN Sujeto)."
+   ]
+  },
+  {
+   "id": "l74-e8",
+   "type": "choice",
+   "level": 1,
+   "prompt": "¿Qué tipo de sintagma es _demasiado tarde_?",
+   "options": [
+    "SAdv",
+    "SAdj",
+    "SN",
+    "SV"
+   ],
+   "answer": 0,
+   "hint": "_Tarde_ aquí dice **cuándo**: es un adverbio. _Demasiado_ lo intensifica.",
+   "solution": [
+    "_demasiado_ (adv) intensifica a _tarde_.",
+    "Núcleo: _tarde_ → **adverbio** → **SAdv** ✓"
+   ]
+  },
+  {
+   "id": "l74-e9",
+   "type": "choice",
+   "level": 3,
+   "prompt": "En _Mi hermana pequeña come muy despacio_, el **SN Sujeto** es…",
+   "options": [
+    "mi hermana pequeña",
+    "muy despacio",
+    "come muy despacio",
+    "pequeña"
+   ],
+   "answer": 0,
+   "hint": "Pon el verbo en plural: _comen_. ¿Qué otras palabras tienen que cambiar?",
+   "solution": [
+    "_Mis hermanas pequeñas **comen** muy despacio_ → cambia _mi hermana pequeña_.",
+    "SN Sujeto: **mi hermana pequeña** (núcleo: _hermana_).",
+    "SV Predicado: _come muy despacio_ (núcleo: _come_)."
+   ]
+  },
+  {
+   "id": "l74-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 6,
+   "prompt": "✍️ En tu folio, escribe **un ejemplo de cada tipo de sintagma** (SN, SAdj, SAdv, SV y SPrep) y **rodea su núcleo**.",
+   "checklist": [
+    "Hay **cinco** sintagmas, uno de cada tipo.",
+    "En el SN el núcleo es un **sustantivo o pronombre**.",
+    "En el SAdj el núcleo es un **adjetivo**, y en el SAdv, un **adverbio**.",
+    "El SV tiene un **verbo** como núcleo.",
+    "El SPrep empieza por una **preposición** de la lista."
+   ],
+   "model": [
+    "SN: _el **perro** negro_",
+    "SAdj: _muy **cansada**_",
+    "SAdv: _bastante **cerca**_",
+    "SV: _**juega** en el patio_",
+    "SPrep: _**sin** azúcar_"
+   ],
+   "hint": "Empieza por el núcleo y añádele una o dos palabras: _perro_ → _el perro negro_.",
+   "solution": [
+    "SN: _el **perro** negro_",
+    "SAdj: _muy **cansada**_",
+    "SAdv: _bastante **cerca**_",
+    "SV: _**juega** en el patio_",
+    "SPrep: _**sin** azúcar_"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "Un **sintagma** es…",
+   "options": [
+    "una palabra o grupo de palabras que funcionan alrededor de un núcleo",
+    "siempre una oración completa",
+    "una palabra sin significado",
+    "un signo de puntuación"
+   ],
+   "answer": 0,
+   "why": "Puede tener una o varias palabras, pero siempre gira en torno a un **núcleo**."
+  },
+  {
+   "q": "El **núcleo** de un sintagma es…",
+   "options": [
+    "la palabra más importante e imprescindible",
+    "siempre la primera palabra",
+    "siempre un determinante",
+    "la última palabra"
+   ],
+   "answer": 0,
+   "why": "Es la palabra principal; si la quitas, el sintagma pierde el sentido."
+  },
+  {
+   "q": "Si el núcleo es un **adjetivo**, el sintagma es…",
+   "options": [
+    "SAdj",
+    "SN",
+    "SAdv",
+    "SV"
+   ],
+   "answer": 0,
+   "why": "El sintagma toma el nombre de la categoría de su núcleo: **adjetivo → SAdj**."
+  },
+  {
+   "q": "_Bastante lejos_ es un…",
+   "options": [
+    "SAdv",
+    "SAdj",
+    "SPrep",
+    "SN"
+   ],
+   "answer": 0,
+   "why": "Núcleo: _lejos_ (adverbio)."
+  },
+  {
+   "q": "_Con mis amigos_ es un…",
+   "options": [
+    "SPrep",
+    "SN",
+    "SV",
+    "SAdj"
+   ],
+   "answer": 0,
+   "why": "Empieza por la preposición _con_ + término (_mis amigos_)."
+  },
+  {
+   "q": "_Las cumbres rocosas_ es un SN porque su núcleo, _cumbres_, es…",
+   "options": [
+    "un sustantivo",
+    "un adjetivo",
+    "un verbo",
+    "un determinante"
+   ],
+   "answer": 0,
+   "why": "_Cumbres_ es un sustantivo; _las_ es determinante y _rocosas_, adjetivo."
+  },
+  {
+   "q": "El núcleo del **SV** es siempre…",
+   "options": [
+    "un verbo",
+    "un sustantivo",
+    "un adverbio",
+    "una preposición"
+   ],
+   "answer": 0,
+   "why": "Sintagma **verbal** → núcleo **verbo**."
+  },
+  {
+   "q": "Una **oración** está formada por…",
+   "options": [
+    "un SN Sujeto y un SV Predicado",
+    "dos SAdj",
+    "un SPrep y un SAdv",
+    "solo un SN"
+   ],
+   "answer": 0,
+   "why": "Oración = **SN Sujeto + SV Predicado**."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Un sintagma puede tener una sola palabra?",
+   "a": "¡Sí! _Ella_ es un SN y _corre_ puede ser un SV. Lo importante es que tenga **núcleo**."
+  },
+  {
+   "q": "¿Cómo sé si _tarde_ o _alto_ son adjetivos o adverbios?",
+   "a": "Mira a quién acompañan: si complementan a un **sustantivo** y concuerdan con él, son adjetivos (_un chico alto_). Si complementan a un **verbo**, son adverbios (_llegó tarde_, _habla alto_)."
+  },
+  {
+   "q": "¿La preposición es el núcleo del SPrep?",
+   "a": "En tu libro (pág. 161) se dice que las preposiciones forman el **núcleo del SPrep**. En otros libros se llama **enlace**, y lo que va detrás, **término**. Usa la forma de tu profe."
+  }
+ ]
+}

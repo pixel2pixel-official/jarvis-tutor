@@ -1,0 +1,451 @@
+{
+ "id": "lengua-t7-2-modalidad",
+ "subject": "lengua",
+ "unit": "Tema 7 · 2",
+ "order": 72,
+ "title": "Clases de oraciones según la modalidad",
+ "source": "Vicens Vives · Comunidad en Red · pág. 160",
+ "intro": "Bloque 2: las **clases de oraciones según la actitud del hablante** (la **modalidad**). Está en la página 160 de tu libro.",
+ "steps": [
+  {
+   "title": "¿Qué es la modalidad?",
+   "mood": "pensativo",
+   "svg": "<svg viewBox=\"0 0 540 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\">\n<g fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"><rect x=\"10\" y=\"20\" width=\"160\" height=\"56\" rx=\"6\"/><rect x=\"190\" y=\"20\" width=\"160\" height=\"56\" rx=\"6\"/><rect x=\"370\" y=\"20\" width=\"160\" height=\"56\" rx=\"6\"/><rect x=\"10\" y=\"96\" width=\"160\" height=\"56\" rx=\"6\"/><rect x=\"190\" y=\"96\" width=\"160\" height=\"56\" rx=\"6\"/><rect x=\"370\" y=\"96\" width=\"160\" height=\"56\" rx=\"6\"/></g>\n<g fill=\"#e0587a\" font-size=\"26\" text-anchor=\"middle\"><text x=\"40\" y=\"58\">.</text><text x=\"222\" y=\"58\">¿?</text><text x=\"402\" y=\"58\">¡!</text><text x=\"42\" y=\"134\">~</text><text x=\"222\" y=\"134\">★</text><text x=\"402\" y=\"134\">➜</text></g>\n<g fill=\"#fbf7ef\" font-size=\"14\"><text x=\"62\" y=\"54\">Declarativa</text><text x=\"244\" y=\"54\">Interrogativa</text><text x=\"424\" y=\"54\">Exclamativa</text><text x=\"62\" y=\"130\">Dubitativa</text><text x=\"244\" y=\"130\">Desiderativa</text><text x=\"424\" y=\"130\">Exhortativa</text></g>\n<g fill=\"#ffd88a\" font-size=\"11\"><text x=\"62\" y=\"70\">afirma o niega</text><text x=\"244\" y=\"70\">pregunta</text><text x=\"424\" y=\"70\">emoción</text><text x=\"62\" y=\"146\">duda</text><text x=\"244\" y=\"146\">deseo</text><text x=\"424\" y=\"146\">orden o consejo</text></g></svg>",
+   "say": "Seis modalidades, seis intenciones. Fíjate en los signos: ¡son grandes pistas! 🔍",
+   "body": "Cuando hablamos, tenemos una **intención**: afirmar o negar algo, preguntar, plantear una duda, dar una orden, manifestar un deseo…\n> La **modalidad** es el modo que adoptan los enunciados para recoger la **actitud del hablante**.\nHay **seis** clases de oraciones según la modalidad: **declarativas, interrogativas, exclamativas, dubitativas, desiderativas y exhortativas**."
+  },
+  {
+   "title": "Declarativas",
+   "mood": "contento",
+   "say": "Son las más normales: cuentan algo, sí o no. Suelen acabar en **punto**.",
+   "body": "Las **declarativas** informan de un hecho de manera **afirmativa** o **negativa**:\n= _Mañana iré a verte._ (afirmativa)\n= _No estudiaré esta tarde._ (negativa)\n> Pista: no llevan signos de interrogación ni de exclamación y suelen terminar en **punto**."
+  },
+  {
+   "title": "Interrogativas",
+   "mood": "confundido",
+   "say": "¿Ves los signos **¿ ?**? Pues ya sabes cuál es. 😉",
+   "body": "Las **interrogativas** son aquellas en las que se **formula una pregunta**:\n= _¿Quieres el bocadillo de jamón o de queso?_\n> Pista: van entre signos de interrogación **¿ ?** (¡recuerda el de apertura!)."
+  },
+  {
+   "title": "Exclamativas",
+   "mood": "sorprendido",
+   "say": "¡Qué emoción! ¡Esta es la mía! 🤩",
+   "body": "Las **exclamativas** comunican sentimientos de **sorpresa o emoción**:\n= _¡A mi gato le encanta dormir la siesta sobre el ordenador!_\n> Pista: van entre signos de exclamación **¡ !**"
+  },
+  {
+   "title": "Dubitativas",
+   "mood": "pensativo",
+   "say": "Quizá… tal vez… a lo mejor… Si dudas, es **dubitativa**. 🤔",
+   "body": "Las **dubitativas** expresan una **duda**:\n= _Puede que hoy nos den los resultados._\n> Pistas: palabras como _quizá(s)_, _tal vez_, _a lo mejor_, _puede que_, _posiblemente_."
+  },
+  {
+   "title": "Desiderativas",
+   "mood": "guinando",
+   "say": "Ojalá te salga genial el examen. ⭐ (¿Ves? Eso es una desiderativa.)",
+   "body": "Las **desiderativas** manifiestan un **deseo**, con el verbo en **subjuntivo**:\n= _Que tenga buen viaje._\n= _Ojalá apruebe el examen._\n> Pistas: _ojalá_, _que…_ y el verbo en **subjuntivo** (_tenga, apruebe, venga_)."
+  },
+  {
+   "title": "Exhortativas",
+   "mood": "decidido",
+   "say": "Haz los ejercicios. 😄 (Exhortativa: ¡te acabo de dar una orden!)",
+   "body": "Las **exhortativas** se utilizan para **dar una orden**, **un consejo** o **prohibir** algo:\n= _Deberías apagar el móvil por la noche al dormir._ (consejo)\n= _Cierra la puerta._ (orden)\n= _No corras por el pasillo._ (prohibición)\n> También se llaman **imperativas** (así aparece en algún ejercicio del libro)."
+  },
+  {
+   "title": "Una oración, seis modalidades",
+   "mood": "riendo",
+   "say": "Cambiando un poco la oración, cambia la intención. ¡Es como un disfraz! 🎭",
+   "body": "Mira cómo cambia la misma idea:\n- **Declarativa**: _Ana viene a la fiesta._\n- **Interrogativa**: _¿Viene Ana a la fiesta?_\n- **Exclamativa**: _¡Ana viene a la fiesta!_\n- **Dubitativa**: _Quizá Ana venga a la fiesta._\n- **Desiderativa**: _Ojalá Ana venga a la fiesta._\n- **Exhortativa**: _Ana, ven a la fiesta._"
+  },
+  {
+   "title": "Resumen",
+   "mood": "riendo",
+   "say": "¡Bloque 2 listo! A practicar. 💪",
+   "body": "- **Modalidad**: modo en que el enunciado recoge la **actitud del hablante**.\n- **Declarativa**: afirma o niega.\n- **Interrogativa**: pregunta **¿ ?**\n- **Exclamativa**: sorpresa o emoción **¡ !**\n- **Dubitativa**: duda (_quizá, tal vez, puede que_).\n- **Desiderativa**: deseo, verbo en **subjuntivo** (_ojalá_).\n- **Exhortativa** (o imperativa): orden, consejo o prohibición."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l72-e1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Clasifica cada oración según su **modalidad**.",
+   "groups": [
+    {
+     "name": "Declarativa",
+     "items": [
+      "Mañana iré a verte.",
+      "No estudiaré esta tarde."
+     ]
+    },
+    {
+     "name": "Interrogativa",
+     "items": [
+      "¿Qué clase de gente vive por aquí?"
+     ]
+    },
+    {
+     "name": "Exclamativa",
+     "items": [
+      "¡Ah, no podrás evitarlo!"
+     ]
+    },
+    {
+     "name": "Dubitativa",
+     "items": [
+      "Puede que hoy nos den los resultados."
+     ]
+    },
+    {
+     "name": "Desiderativa",
+     "items": [
+      "Ojalá apruebe el examen."
+     ]
+    },
+    {
+     "name": "Exhortativa",
+     "items": [
+      "Visita al que te plazca.",
+      "Apaga el móvil por la noche."
+     ]
+    }
+   ],
+   "hint": "Mira los **signos** (¿? ¡!) y las palabras pista: _puede que_ → duda, _ojalá_ → deseo, verbo en imperativo (_visita, apaga_) → orden o consejo.",
+   "solution": [
+    "**Declarativas**: _Mañana iré a verte._ · _No estudiaré esta tarde._",
+    "**Interrogativa**: _¿Qué clase de gente vive por aquí?_",
+    "**Exclamativa**: _¡Ah, no podrás evitarlo!_",
+    "**Dubitativa**: _Puede que hoy nos den los resultados._",
+    "**Desiderativa**: _Ojalá apruebe el examen._",
+    "**Exhortativas**: _Visita al que te plazca._ · _Apaga el móvil por la noche._"
+   ]
+  },
+  {
+   "id": "l72-e2",
+   "type": "choice",
+   "level": 1,
+   "prompt": "_Quizá llueva mañana_ es una oración…",
+   "options": [
+    "dubitativa",
+    "desiderativa",
+    "declarativa",
+    "exhortativa"
+   ],
+   "answer": 0,
+   "hint": "¿Qué expresa la palabra _quizá_?",
+   "solution": [
+    "_Quizá_ expresa **duda**.",
+    "Por tanto, es **dubitativa** ✓"
+   ]
+  },
+  {
+   "id": "l72-e3",
+   "type": "choice",
+   "level": 1,
+   "prompt": "_Que tengas un buen día_ es una oración…",
+   "options": [
+    "desiderativa",
+    "exhortativa",
+    "interrogativa",
+    "dubitativa"
+   ],
+   "answer": 0,
+   "hint": "¿Es una orden o es algo que deseamos? Fíjate en el verbo en subjuntivo (_tengas_).",
+   "why": "No es una orden: es un **deseo** con verbo en subjuntivo.",
+   "solution": [
+    "Expresa un **deseo** para la otra persona.",
+    "El verbo _tengas_ está en **subjuntivo**.",
+    "Es **desiderativa** ✓"
+   ]
+  },
+  {
+   "id": "l72-e4",
+   "type": "choice",
+   "level": 2,
+   "prompt": "_Deberías apagar el móvil por la noche al dormir_ es una oración…",
+   "options": [
+    "exhortativa",
+    "declarativa",
+    "dubitativa",
+    "desiderativa"
+   ],
+   "answer": 0,
+   "hint": "¿Qué hace quien dice esto: informa, duda o **aconseja**?",
+   "why": "Aunque no lleva imperativo, da un **consejo**: es exhortativa.",
+   "solution": [
+    "La oración da un **consejo**.",
+    "Las oraciones que dan órdenes, consejos o prohibiciones son **exhortativas** ✓"
+   ]
+  },
+  {
+   "id": "l72-e5",
+   "type": "match",
+   "level": 2,
+   "prompt": "Une cada **pista** con su modalidad.",
+   "pairs": [
+    [
+     "Signos ¿ ?",
+     "Interrogativa"
+    ],
+    [
+     "Signos ¡ !",
+     "Exclamativa"
+    ],
+    [
+     "_quizá, tal vez, puede que_",
+     "Dubitativa"
+    ],
+    [
+     "_ojalá_ + subjuntivo",
+     "Desiderativa"
+    ],
+    [
+     "Verbo en imperativo (_cierra, ven_)",
+     "Exhortativa"
+    ],
+    [
+     "Afirma o niega, termina en punto",
+     "Declarativa"
+    ]
+   ],
+   "hint": "Repasa el paso de cada modalidad: ¿qué pista tenía cada una?",
+   "solution": [
+    "¿ ? → **Interrogativa**",
+    "¡ ! → **Exclamativa**",
+    "quizá, tal vez → **Dubitativa**",
+    "ojalá + subjuntivo → **Desiderativa**",
+    "imperativo → **Exhortativa**",
+    "afirma o niega → **Declarativa**"
+   ]
+  },
+  {
+   "id": "l72-e6",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Convierte _¿Qué clase de gente vive por aquí?_ en otras modalidades. Escribe la palabra que falta al principio.",
+   "text": "Dubitativa: ___ viva gente simpática por aquí. · Desiderativa: ___ viva gente simpática por aquí.",
+   "answers": [
+    [
+     "quizá",
+     "quizás",
+     "tal vez",
+     "puede que"
+    ],
+    [
+     "ojalá",
+     "ojalá que",
+     "que"
+    ]
+   ],
+   "hint": "Para la duda: _quizá_ o _tal vez_. Para el deseo: _ojalá_ (¡con tilde!).",
+   "solution": [
+    "Dubitativa: _**Quizá** viva gente simpática por aquí._ (también _Tal vez_ o _Puede que_)",
+    "Desiderativa: _**Ojalá** viva gente simpática por aquí._"
+   ]
+  },
+  {
+   "id": "l72-e7",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Estas oraciones son **declarativas**. ¿Son afirmativas o negativas?",
+   "groups": [
+    {
+     "name": "Afirmativa",
+     "items": [
+      "Mañana iré a verte.",
+      "El examen es el lunes.",
+      "Me gusta el chocolate."
+     ]
+    },
+    {
+     "name": "Negativa",
+     "items": [
+      "No estudiaré esta tarde.",
+      "Nunca he visto un lobo.",
+      "Tampoco vino Luis."
+     ]
+    }
+   ],
+   "hint": "Las negativas llevan palabras como _no_, _nunca_, _tampoco_, _nadie_…",
+   "solution": [
+    "**Afirmativas**: informan de algo que sí ocurre.",
+    "**Negativas**: llevan _no_, _nunca_ o _tampoco_."
+   ]
+  },
+  {
+   "id": "l72-e8",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa.",
+   "text": "Las oraciones desiderativas llevan el verbo en modo ___. Las exhortativas también se llaman ___.",
+   "answers": [
+    [
+     "subjuntivo"
+    ],
+    [
+     "imperativas"
+    ]
+   ],
+   "hint": "Piensa en _Que tenga buen viaje_ (¿qué modo es _tenga_?) y en el otro nombre de las exhortativas.",
+   "solution": [
+    "Desiderativas → verbo en **subjuntivo** (_tenga, apruebe_).",
+    "Exhortativas → también se llaman **imperativas**."
+   ]
+  },
+  {
+   "id": "l72-e9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "¿Qué oración es **exclamativa**?",
+   "options": [
+    "¡Qué bien canta tu hermana!",
+    "¿Canta bien tu hermana?",
+    "Canta otra canción, por favor.",
+    "Tal vez cante mañana."
+   ],
+   "answer": 0,
+   "hint": "Busca la que expresa emoción con signos **¡ !**",
+   "solution": [
+    "_¿Canta bien…?_ → interrogativa.",
+    "_Canta otra canción…_ → exhortativa.",
+    "_Tal vez cante…_ → dubitativa.",
+    "_¡Qué bien canta tu hermana!_ → **exclamativa** ✓"
+   ]
+  },
+  {
+   "id": "l72-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 6,
+   "prompt": "✍️ En tu folio, transforma _Mañana vamos de excursión_ en las **seis modalidades**.",
+   "checklist": [
+    "Hay **seis** oraciones, una por modalidad.",
+    "La interrogativa lleva **¿ ?** y la exclamativa **¡ !**",
+    "La dubitativa lleva _quizá_, _tal vez_ o _puede que_.",
+    "La desiderativa lleva _ojalá_ y el verbo en **subjuntivo** (_vayamos_).",
+    "La exhortativa da una orden o consejo (_Vamos…_ / _Id…_)."
+   ],
+   "model": [
+    "Declarativa: Mañana vamos de excursión.",
+    "Interrogativa: ¿Mañana vamos de excursión?",
+    "Exclamativa: ¡Mañana vamos de excursión!",
+    "Dubitativa: Quizá mañana vayamos de excursión.",
+    "Desiderativa: Ojalá mañana vayamos de excursión.",
+    "Exhortativa: Preparad las mochilas, que mañana vamos de excursión."
+   ],
+   "hint": "Ojo con la dubitativa y la desiderativa: el verbo cambia a subjuntivo → _vayamos_.",
+   "solution": [
+    "_Mañana vamos de excursión._ (declarativa)",
+    "_¿Mañana vamos de excursión?_ (interrogativa)",
+    "_¡Mañana vamos de excursión!_ (exclamativa)",
+    "_Quizá mañana vayamos de excursión._ (dubitativa)",
+    "_Ojalá mañana vayamos de excursión._ (desiderativa)",
+    "_Preparad las mochilas, que mañana vamos de excursión._ (exhortativa)"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "La **modalidad** es…",
+   "options": [
+    "el modo que adoptan los enunciados para recoger la actitud del hablante",
+    "el número de verbos de una oración",
+    "la clase de palabra del núcleo",
+    "el tono de voz al hablar"
+   ],
+   "answer": 0,
+   "why": "Es la definición del libro: el modo que adoptan los enunciados para recoger la **actitud del hablante**."
+  },
+  {
+   "q": "_¿Quieres el bocadillo de jamón o de queso?_ es…",
+   "options": [
+    "interrogativa",
+    "exclamativa",
+    "dubitativa",
+    "declarativa"
+   ],
+   "answer": 0,
+   "why": "Formula una pregunta, con signos **¿ ?**"
+  },
+  {
+   "q": "_Puede que hoy nos den los resultados_ es…",
+   "options": [
+    "dubitativa",
+    "desiderativa",
+    "exhortativa",
+    "interrogativa"
+   ],
+   "answer": 0,
+   "why": "_Puede que_ expresa **duda**."
+  },
+  {
+   "q": "Las oraciones **desiderativas** expresan…",
+   "options": [
+    "un deseo, con el verbo en subjuntivo",
+    "una orden",
+    "una pregunta",
+    "una sorpresa"
+   ],
+   "answer": 0,
+   "why": "Manifiestan un **deseo**: _Que tenga buen viaje_."
+  },
+  {
+   "q": "Las oraciones **exhortativas** sirven para…",
+   "options": [
+    "dar una orden, un consejo o prohibir algo",
+    "expresar una duda",
+    "contar un hecho",
+    "expresar sorpresa"
+   ],
+   "answer": 0,
+   "why": "Ejemplo: _Deberías apagar el móvil por la noche._"
+  },
+  {
+   "q": "_No estudiaré esta tarde_ es una oración…",
+   "options": [
+    "declarativa negativa",
+    "exhortativa",
+    "dubitativa",
+    "desiderativa"
+   ],
+   "answer": 0,
+   "why": "Informa de un hecho de forma **negativa**."
+  },
+  {
+   "q": "_¡A mi gato le encanta dormir sobre el ordenador!_ es…",
+   "options": [
+    "exclamativa",
+    "declarativa",
+    "interrogativa",
+    "desiderativa"
+   ],
+   "answer": 0,
+   "why": "Expresa emoción, con signos **¡ !**"
+  },
+  {
+   "q": "¿Qué palabra suele aparecer en las oraciones **dubitativas**?",
+   "options": [
+    "quizá",
+    "ojalá",
+    "porque",
+    "¡olé!"
+   ],
+   "answer": 0,
+   "why": "_Quizá_ (o _tal vez_, _puede que_) expresa duda. _Ojalá_ es de las desiderativas."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Exhortativa e imperativa es lo mismo?",
+   "a": "Sí. Tu libro las llama **exhortativas**, pero en algún ejercicio aparece **imperativa**. Son las que dan órdenes, consejos o prohíben."
+  },
+  {
+   "q": "¿_Ojalá_ siempre va con subjuntivo?",
+   "a": "Sí: _Ojalá **venga**_, nunca _Ojalá viene_. Por eso las desiderativas llevan el verbo en **subjuntivo**."
+  },
+  {
+   "q": "_Deberías estudiar_ no tiene imperativo… ¿por qué es exhortativa?",
+   "a": "Porque lo importante es la **intención**: da un **consejo**. Las exhortativas pueden llevar imperativo (_Estudia_), _deberías_, _tienes que_, _no + subjuntivo_ (_No corras_)…"
+  }
+ ]
+}

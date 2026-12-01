@@ -1,0 +1,454 @@
+{
+ "id": "lengua-t7-3-preposiciones",
+ "subject": "lengua",
+ "unit": "Tema 7 · 3",
+ "order": 73,
+ "title": "Las preposiciones y las conjunciones",
+ "source": "Vicens Vives · Comunidad en Red · pág. 161",
+ "intro": "Bloque 3: **preposiciones y conjunciones**, las palabras que hacen de «pegamento» en la lengua (página 161 de tu libro).",
+ "steps": [
+  {
+   "title": "Palabras que unen",
+   "mood": "contento",
+   "say": "Son pequeñas, pero sin ellas las palabras irían cada una por su lado. 🧩",
+   "body": "Las **preposiciones** y las **conjunciones** son **palabras invariables** (no cambian de género ni de número) que **relacionan** entre sí tanto palabras como oraciones.\n> **Invariable** = siempre se escribe igual: _con_ nunca será _cona_ ni _cons_."
+  },
+  {
+   "title": "Las preposiciones",
+   "mood": "pensativo",
+   "svg": "<svg viewBox=\"0 0 520 160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\">\n<text x=\"140\" y=\"50\" fill=\"#fbf7ef\" font-size=\"26\" text-anchor=\"middle\">Casa</text>\n<rect x=\"210\" y=\"18\" width=\"190\" height=\"46\" rx=\"6\" fill=\"#e0587a\" stroke=\"#fbf7ef\" stroke-width=\"2\"/>\n<text x=\"305\" y=\"50\" fill=\"#fff\" font-size=\"26\" text-anchor=\"middle\">de papel</text>\n<line x1=\"230\" y1=\"76\" x2=\"380\" y2=\"76\" stroke=\"#ffd88a\" stroke-width=\"2\"/>\n<text x=\"305\" y=\"98\" fill=\"#ffd88a\" font-size=\"15\" text-anchor=\"middle\">CN (SPrep)</text>\n<line x1=\"90\" y1=\"114\" x2=\"400\" y2=\"114\" stroke=\"#fbf7ef\" stroke-width=\"2\"/>\n<text x=\"245\" y=\"138\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">SN</text>\n<text x=\"226\" y=\"30\" fill=\"#ffd88a\" font-size=\"11\">prep.</text></svg>",
+   "say": "La preposición _de_ engancha _papel_ con _casa_: ya no es cualquier casa, ¡es de papel!",
+   "body": "Las **preposiciones** son palabras invariables que forman el **núcleo del SPrep** (sintagma preposicional) y establecen una relación de **subordinación** de unas palabras con otras.\n= _Casa **de papel**._\nEn este ejemplo, _de papel_ es un **SPrep** que complementa a _casa_: es su complemento del nombre (**CN**)."
+  },
+  {
+   "title": "La lista de preposiciones",
+   "mood": "decidido",
+   "say": "Truco: recítala con ritmo, como si fuera una canción de rap. 🎤",
+   "body": "Las **preposiciones simples** están formadas por una sola palabra:\n= **a, ante, bajo, cabe, con, contra, de, desde, durante, en, entre, hacia, hasta, mediante, para, por, según, sin, so, sobre, tras, versus, vía**\n> _Cabe_ (= junto a) y _so_ (= bajo) casi no se usan hoy, pero entran en la lista. _Versus_ y _vía_ son de las últimas en añadirse."
+  },
+  {
+   "title": "Locuciones preposicionales",
+   "mood": "guinando",
+   "say": "Varias palabras haciendo el trabajo de una sola. ¡Trabajo en equipo! 🤝",
+   "body": "Las **locuciones preposicionales** son grupos de **dos o más palabras** que hacen la función de una preposición: _a favor de, en orden a, de acuerdo con, junto con…_\nEquivalen a una preposición simple:\n- _por encima de_ = **sobre**\n- _a través de_ = **por**\n- _en compañía de_ = **con**\n- _a causa de_ = **por**\n- _rumbo a_ = **hacia**"
+  },
+  {
+   "title": "Las conjunciones",
+   "mood": "contento",
+   "say": "La _y_ es la conjunción más famosa del mundo. ¡Seguro que la usas mil veces al día!",
+   "body": "Las **conjunciones** son palabras invariables que **unen sintagmas y oraciones**:\n= _**Teo** y **María** son muy amigos._ → une dos **SN**\n= _**Juan leyó los apuntes** y **María tomó notas**._ → une dos **oraciones**\nPor su forma pueden ser:\n- **Simples**: una sola palabra: _y, ni, o, pero, sino, que, si, conque, salvo…_\n- **Locuciones conjuntivas**: formas fijas de varias palabras que equivalen a una conjunción: _ya que, sin embargo_."
+  },
+  {
+   "title": "Coordinantes y subordinantes",
+   "mood": "pensativo",
+   "say": "Recuerda la regla de la _e_ y la _u_: ¡es pregunta típica de examen! 📝",
+   "body": "Hay **dos tipos** de conjunciones:\n# Coordinantes\n- **Copulativas** (suman): _y, e, ni_.\n- **Adversativas** (oponen): _pero_ (y también _sino_).\n- **Disyuntivas** (eligen): _o, u_.\n# Subordinantes\n- **Causales** (causa): _porque_.\n- **Concesivas** (obstáculo): _aunque_.\n- **Condicionales** (condición): _si_.\n> Usamos **e** en lugar de _y_ delante de palabras que empiezan por _i-_ o _hi-_ (_padres e hijos_), y **u** en lugar de _o_ delante de _o-_ u _ho-_ (_siete u ocho_)."
+  },
+  {
+   "title": "¿Preposición o conjunción?",
+   "mood": "decidido",
+   "say": "Si dudas, pregúntate: ¿introduce algo o une dos cosas iguales?",
+   "body": "Un truco para distinguirlas:\n- La **preposición** va delante de una palabra o grupo (su **término**) y lo **subordina** a otro elemento: _casa **de** papel_, _voy **hacia** el parque_.\n- La **conjunción** **une** dos elementos que suelen ser del mismo nivel: dos sintagmas (_pan **o** galletas_) o dos oraciones (_llamé, **pero** nadie contestó_)."
+  },
+  {
+   "title": "Resumen",
+   "mood": "riendo",
+   "say": "¡Bloque 3 completado! A practicar. 💪",
+   "body": "- Preposiciones y conjunciones son **invariables** y **relacionan** palabras u oraciones.\n- **Preposiciones**: núcleo del **SPrep**; establecen **subordinación**. Simples (_a, ante, bajo…_) y **locuciones preposicionales** (_a través de_).\n- **Conjunciones**: **unen** sintagmas u oraciones. Simples (_y, pero, si_) y **locuciones conjuntivas** (_ya que, sin embargo_).\n- **Coordinantes**: copulativas, adversativas, disyuntivas. **Subordinantes**: causales, concesivas, condicionales."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l73-e1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "¿**Preposición** o **conjunción**?",
+   "groups": [
+    {
+     "name": "Preposición",
+     "items": [
+      "hacia",
+      "según",
+      "durante",
+      "tras"
+     ]
+    },
+    {
+     "name": "Conjunción",
+     "items": [
+      "pero",
+      "aunque",
+      "ni",
+      "porque"
+     ]
+    }
+   ],
+   "hint": "Repasa la lista de preposiciones: _a, ante, bajo, cabe, con, contra, de, desde, durante…_",
+   "solution": [
+    "**Preposiciones**: _hacia, según, durante, tras_ (están en la lista).",
+    "**Conjunciones**: _pero_ (adversativa), _aunque_ (concesiva), _ni_ (copulativa), _porque_ (causal)."
+   ]
+  },
+  {
+   "id": "l73-e2",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa el comienzo de _La metamorfosis_ con las **preposiciones** que faltan.",
+   "text": "Cuando Gregor Samsa despertó una mañana, ___ agitados sueños, se halló ___ su cama convertido ___ un monstruoso insecto.",
+   "answers": [
+    [
+     "tras"
+    ],
+    [
+     "en"
+    ],
+    [
+     "en"
+    ]
+   ],
+   "hint": "La primera significa «después de» y tiene 4 letras. Las otras dos son la misma preposición.",
+   "solution": [
+    "_despertó **tras** agitados sueños_ (tras = después de)",
+    "_se halló **en** su cama_",
+    "_convertido **en** un monstruoso insecto_"
+   ]
+  },
+  {
+   "id": "l73-e3",
+   "type": "match",
+   "level": 2,
+   "prompt": "Une cada **locución preposicional** con la preposición simple que la sustituye.",
+   "pairs": [
+    [
+     "en compañía de",
+     "con"
+    ],
+    [
+     "por encima de",
+     "sobre"
+    ],
+    [
+     "rumbo a",
+     "hacia"
+    ],
+    [
+     "a causa de",
+     "por"
+    ],
+    [
+     "debajo de",
+     "bajo"
+    ],
+    [
+     "delante de",
+     "ante"
+    ]
+   ],
+   "hint": "Prueba a cambiarla en una oración: _Vino en compañía de su hermano_ → _Vino ___ su hermano_.",
+   "solution": [
+    "_en compañía de_ → **con**",
+    "_por encima de_ → **sobre**",
+    "_rumbo a_ → **hacia**",
+    "_a causa de_ → **por**",
+    "_debajo de_ → **bajo**",
+    "_delante de_ → **ante**"
+   ]
+  },
+  {
+   "id": "l73-e4",
+   "type": "classify",
+   "level": 2,
+   "prompt": "Clasifica las **conjunciones coordinantes**.",
+   "groups": [
+    {
+     "name": "Copulativa",
+     "items": [
+      "y",
+      "e",
+      "ni"
+     ]
+    },
+    {
+     "name": "Adversativa",
+     "items": [
+      "pero",
+      "sino"
+     ]
+    },
+    {
+     "name": "Disyuntiva",
+     "items": [
+      "o",
+      "u"
+     ]
+    }
+   ],
+   "hint": "Copulativas = **suman**. Adversativas = **oponen**. Disyuntivas = **eligen** entre opciones.",
+   "solution": [
+    "**Copulativas** (suman): _y, e, ni_.",
+    "**Adversativas** (oponen): _pero, sino_.",
+    "**Disyuntivas** (eligen): _o, u_."
+   ]
+  },
+  {
+   "id": "l73-e5",
+   "type": "classify",
+   "level": 2,
+   "prompt": "Clasifica las conjunciones **subordinantes** subrayadas.",
+   "groups": [
+    {
+     "name": "Causal",
+     "items": [
+      "No fui **porque** estaba enferma.",
+      "Me quedo en casa, **ya que** llueve."
+     ]
+    },
+    {
+     "name": "Concesiva",
+     "items": [
+      "Saldré **aunque** llueva.",
+      "**Aunque** estoy cansada, lo termino."
+     ]
+    },
+    {
+     "name": "Condicional",
+     "items": [
+      "**Si** estudias, aprobarás.",
+      "Te llamo **si** llego pronto."
+     ]
+    }
+   ],
+   "hint": "Causal = da la **causa** (¿por qué?). Concesiva = un **obstáculo** que no impide la acción. Condicional = una **condición** (_si_).",
+   "solution": [
+    "**Causales**: _porque_, _ya que_ (dicen el motivo).",
+    "**Concesivas**: _aunque_ (obstáculo que no lo impide).",
+    "**Condicionales**: _si_ (condición)."
+   ]
+  },
+  {
+   "id": "l73-e6",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Escribe **y/e** u **o/u** según corresponda.",
+   "text": "padres ___ hijos · siete ___ ocho · Ana ___ Isabel · mujeres ___ hombres",
+   "answers": [
+    [
+     "e"
+    ],
+    [
+     "u"
+    ],
+    [
+     "e"
+    ],
+    [
+     "u"
+    ]
+   ],
+   "hint": "Delante de _i-/hi-_ → **e**. Delante de _o-/ho-_ → **u**. (En _mujeres ? hombres_ se trata de elegir.)",
+   "why": "La regla evita que se junten dos sonidos iguales: _y Isabel_ → _e Isabel_; _o ocho_ → _u ocho_.",
+   "solution": [
+    "_padres **e** hijos_ (hijos empieza por _hi-_)",
+    "_siete **u** ocho_ (ocho empieza por _o-_)",
+    "_Ana **e** Isabel_ (empieza por _i-_)",
+    "_mujeres **u** hombres_ (hombres empieza por _ho-_)"
+   ]
+  },
+  {
+   "id": "l73-e7",
+   "type": "choice",
+   "level": 2,
+   "prompt": "En _casa de papel_, ¿qué es _de papel_?",
+   "options": [
+    "Un SPrep que complementa a _casa_ (CN)",
+    "Una conjunción copulativa",
+    "Un SN sujeto",
+    "Una locución conjuntiva"
+   ],
+   "answer": 0,
+   "hint": "Empieza por una preposición (_de_) y dice cómo es la casa.",
+   "solution": [
+    "_de_ es una **preposición** → forma un **SPrep**: _de papel_.",
+    "Ese SPrep complementa al nombre _casa_ → **CN** ✓"
+   ]
+  },
+  {
+   "id": "l73-e8",
+   "type": "choice",
+   "level": 2,
+   "prompt": "¿Cuál es una **locución conjuntiva**?",
+   "options": [
+    "sin embargo",
+    "a favor de",
+    "¡madre mía!",
+    "pero"
+   ],
+   "answer": 0,
+   "hint": "Busca la que tiene **varias palabras** y funciona como una **conjunción**.",
+   "why": "_A favor de_ es una locución **preposicional**; _¡madre mía!_ es una locución **interjectiva**; _pero_ es una conjunción **simple**.",
+   "solution": [
+    "_sin embargo_ → varias palabras que funcionan como conjunción: **locución conjuntiva** ✓",
+    "_a favor de_ → locución preposicional.",
+    "_¡madre mía!_ → locución interjectiva.",
+    "_pero_ → conjunción simple."
+   ]
+  },
+  {
+   "id": "l73-e9",
+   "type": "classify",
+   "level": 3,
+   "prompt": "¿Qué **une** la conjunción en cada caso?",
+   "groups": [
+    {
+     "name": "Une sintagmas",
+     "items": [
+      "Teo y María son muy amigos.",
+      "Quiero pan o galletas.",
+      "Ni Ana ni Luis vinieron."
+     ]
+    },
+    {
+     "name": "Une oraciones",
+     "items": [
+      "Juan leyó los apuntes y María tomó notas.",
+      "Llamé, pero nadie contestó.",
+      "Estudia mucho o suspenderás."
+     ]
+    }
+   ],
+   "hint": "Si a cada lado de la conjunción hay un **verbo**, une **oraciones**.",
+   "solution": [
+    "**Sintagmas**: _Teo_ + _María_ · _pan_ + _galletas_ · _Ana_ + _Luis_.",
+    "**Oraciones**: _leyó…_ + _tomó…_ · _llamé_ + _contestó_ · _estudia…_ + _suspenderás_."
+   ]
+  },
+  {
+   "id": "l73-e10",
+   "type": "write",
+   "level": 3,
+   "folio": true,
+   "lines": 7,
+   "prompt": "✍️ En tu folio, escribe un texto breve **recomendando un libro o una película**. Debe tener al menos **tres preposiciones**, **dos locuciones preposicionales** y **tres conjunciones**. Subraya cada una con un color.",
+   "checklist": [
+    "El texto recomienda un libro o una película.",
+    "Hay al menos **tres preposiciones** (de la lista) subrayadas.",
+    "Hay al menos **dos locuciones preposicionales** (_a través de, en compañía de…_).",
+    "Hay al menos **tres conjunciones** (_y, pero, porque, aunque…_).",
+    "Empieza con mayúscula, tiene puntos y está bien escrito."
+   ],
+   "model": [
+    "Te recomiendo _Wonder_. Es la historia **de** un niño **con** una cara diferente **que** empieza el colegio. Lo vemos **a través de** los ojos **de** sus amigos **y** **de** su familia. Al principio sufre, **pero** **gracias a** su valentía todo cambia. Tienes que verla **porque** te hará reír **y** llorar."
+   ],
+   "hint": "Primero escribe el texto y después repásalo buscando cada tipo de palabra con un color distinto.",
+   "solution": [
+    "Ejemplo: _Te recomiendo **Wonder**…_",
+    "Preposiciones: _de, con, de, de_. Locuciones preposicionales: _a través de, gracias a_.",
+    "Conjunciones: _que, y, pero, porque, y_."
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "Las preposiciones y las conjunciones son palabras…",
+   "options": [
+    "invariables que relacionan palabras u oraciones",
+    "variables que cambian de género",
+    "que siempre son el núcleo del SN",
+    "que expresan sentimientos"
+   ],
+   "answer": 0,
+   "why": "Son **invariables** y sirven para **relacionar** palabras y oraciones."
+  },
+  {
+   "q": "¿Cuál de estas palabras **es una preposición**?",
+   "options": [
+    "mediante",
+    "aunque",
+    "pero",
+    "también"
+   ],
+   "answer": 0,
+   "why": "_Mediante_ está en la lista de preposiciones. _Aunque_ y _pero_ son conjunciones; _también_ es un adverbio."
+  },
+  {
+   "q": "_A través de_ es…",
+   "options": [
+    "una locución preposicional",
+    "una locución conjuntiva",
+    "una conjunción simple",
+    "una interjección"
+   ],
+   "answer": 0,
+   "why": "Son varias palabras que equivalen a la preposición _por_."
+  },
+  {
+   "q": "_Ya que_ es…",
+   "options": [
+    "una locución conjuntiva",
+    "una locución preposicional",
+    "una preposición simple",
+    "un adverbio"
+   ],
+   "answer": 0,
+   "why": "Son varias palabras que funcionan como una **conjunción** (causal)."
+  },
+  {
+   "q": "La conjunción _pero_ es…",
+   "options": [
+    "coordinante adversativa",
+    "coordinante copulativa",
+    "subordinante causal",
+    "coordinante disyuntiva"
+   ],
+   "answer": 0,
+   "why": "_Pero_ **opone** dos ideas: es **adversativa**."
+  },
+  {
+   "q": "La conjunción _si_ (_Si llueve, no salgo_) es…",
+   "options": [
+    "subordinante condicional",
+    "subordinante concesiva",
+    "coordinante copulativa",
+    "una preposición"
+   ],
+   "answer": 0,
+   "why": "Introduce una **condición**: es condicional."
+  },
+  {
+   "q": "¿Qué forma es correcta?",
+   "options": [
+    "agujas e hilo",
+    "agujas y hilo",
+    "siete o ocho",
+    "Ana y Inés"
+   ],
+   "answer": 0,
+   "why": "Delante de _hi-_ se usa **e**: _agujas e hilo_. Lo correcto sería _siete u ocho_ y _Ana e Inés_."
+  },
+  {
+   "q": "En _Teo y María son muy amigos_, la conjunción _y_ une…",
+   "options": [
+    "dos sintagmas nominales",
+    "dos oraciones",
+    "un verbo y un adjetivo",
+    "dos preposiciones"
+   ],
+   "answer": 0,
+   "why": "Une _Teo_ y _María_: dos **SN**."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Por qué _sino_ es adversativa si no está en el recuadro del libro?",
+   "a": "El recuadro pone solo _pero_ como ejemplo, pero _sino_ también **opone** ideas: _No es azul, **sino** verde_. Las dos son adversativas."
+  },
+  {
+   "q": "¿Tengo que aprenderme la lista de preposiciones de memoria?",
+   "a": "Sí, es muy útil para el examen. Truco: dila en voz alta varias veces con ritmo, de cuatro en cuatro: _a, ante, bajo, cabe_ / _con, contra, de, desde_…"
+  },
+  {
+   "q": "¿_Que_ es preposición o conjunción?",
+   "a": "Es **conjunción** (_Dice **que** vendrá_). ¡Ojo! A veces es pronombre relativo (_el libro **que** leí_), pero eso lo verás más adelante."
+  }
+ ]
+}

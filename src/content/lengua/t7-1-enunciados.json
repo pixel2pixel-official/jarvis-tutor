@@ -1,0 +1,462 @@
+{
+ "id": "lengua-t7-1-enunciados",
+ "subject": "lengua",
+ "unit": "Tema 7 · 1",
+ "order": 71,
+ "title": "Los enunciados: frases y oraciones",
+ "source": "Vicens Vives · Comunidad en Red · págs. 158-159",
+ "intro": "¡Empezamos el **Tema 7: De la palabra a la oración**! Primero veremos los **enunciados**: qué son y de qué tipos hay (págs. 158 y 159 de tu libro).",
+ "steps": [
+  {
+   "title": "Las piezas de la lengua",
+   "mood": "contento",
+   "svg": "<svg viewBox=\"0 0 520 210\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\" font-size=\"15\">\n<g fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\">\n<rect x=\"10\" y=\"150\" width=\"90\" height=\"44\"/><rect x=\"112\" y=\"118\" width=\"90\" height=\"76\"/><rect x=\"214\" y=\"86\" width=\"90\" height=\"108\"/><rect x=\"316\" y=\"54\" width=\"90\" height=\"140\"/><rect x=\"418\" y=\"22\" width=\"90\" height=\"172\"/></g>\n<g fill=\"#e0587a\"><rect x=\"10\" y=\"150\" width=\"90\" height=\"10\"/><rect x=\"112\" y=\"118\" width=\"90\" height=\"10\"/><rect x=\"214\" y=\"86\" width=\"90\" height=\"10\"/><rect x=\"316\" y=\"54\" width=\"90\" height=\"10\"/><rect x=\"418\" y=\"22\" width=\"90\" height=\"10\"/></g>\n<g fill=\"#fbf7ef\" text-anchor=\"middle\"><text x=\"55\" y=\"180\">morfema</text><text x=\"157\" y=\"150\">palabra</text><text x=\"259\" y=\"118\">sintagma</text><text x=\"361\" y=\"86\">oración</text><text x=\"463\" y=\"54\">texto</text></g>\n<g fill=\"#ffd88a\" text-anchor=\"middle\" font-size=\"12\"><text x=\"55\" y=\"206\">cas- -ita</text><text x=\"157\" y=\"174\">casita</text><text x=\"259\" y=\"142\">esta casita</text><text x=\"361\" y=\"110\">Esta casita</text><text x=\"361\" y=\"126\">tiene dos plantas.</text><text x=\"463\" y=\"78\">cuentos,</text><text x=\"463\" y=\"94\">noticias…</text></g></svg>",
+   "say": "Piensa en piezas de LEGO: con piezas pequeñas construimos cosas cada vez más grandes. 🧱",
+   "body": "La lengua es un **sistema articulado de signos**: unimos unidades pequeñas para formar otras más grandes.\n- Con **morfemas** formamos **palabras**: _cas-ita_.\n- Con **palabras** formamos **sintagmas**: _esta casita_.\n- Con **sintagmas** formamos **frases y oraciones**: _Esta casita tiene dos plantas._\n- Con **frases y oraciones** formamos **textos** orales y escritos.\n> Recuerda: hay **nueve clases de palabras**: nombres, adjetivos, determinantes, pronombres, verbos, adverbios, preposiciones, conjunciones e interjecciones."
+  },
+  {
+   "title": "¿Qué es un enunciado?",
+   "mood": "pensativo",
+   "say": "La clave es que el mensaje **se entienda completo**, aunque sea cortito.",
+   "body": "Un **enunciado** es una **palabra**, un **sintagma** o una **oración** que expresa una **idea completa**.\n- _¡Hola!_ → una sola palabra, y se entiende.\n- _Prohibido el paso._ → no tiene verbo, y se entiende.\n- _Mañana iremos al cine._ → una oración completa.\n> Hay **dos clases de enunciados**: las **frases** y las **oraciones**."
+  },
+  {
+   "title": "La frase",
+   "mood": "decidido",
+   "say": "Truco rápido: **busca un verbo**. ¿No hay? Entonces es una **frase**.",
+   "body": "La **frase** **no tiene verbo**, pero mantiene todas las características de un enunciado:\n- **Sentido completo**.\n- **Entonación independiente**.\n- **Final marcado** (punto, signos de exclamación o de interrogación).\n= _¡Buenos días!_ · _Prohibido el paso._ · _¡Qué frío!_\n> Si encuentras un **verbo conjugado**, ya no es una frase: es una **oración**."
+  },
+  {
+   "title": "Clases de frases (I): etiquetas y frases hechas",
+   "mood": "contento",
+   "say": "Las etiquetas están por todas partes: mira a tu alrededor y seguro que ves alguna. 👀",
+   "body": "Hay distintas clases de frases:\n- **Etiquetas**: palabras o frases que se colocan en un objeto o en una mercancía para reconocerlos; también identifican una profesión: _Renfe_, _café colombiano_, _director_.\n- **Frases hechas**: refranes y frases que **siempre se dicen igual**: _Perro ladrador, poco mordedor._ · _De tal palo, tal astilla._\n> Las frases hechas no se pueden cambiar: nadie dice _De tal madera, tal trocito_. 😄"
+  },
+  {
+   "title": "Clases de frases (II): las interjecciones",
+   "mood": "sorprendido",
+   "say": "¡Anda! ¡Madre mía! ¡Olé! Las interjecciones son puro sentimiento. 🎭",
+   "body": "Las **interjecciones** son enunciados que comunican **sentimientos, impresiones, saludos, órdenes**… Suelen ir entre signos de exclamación o de interrogación. Pueden ser:\n- **Propias**: palabras que **solo** se usan como interjecciones: _¡Olé!_, _¡Ay!_, _¡Eh!_, _¡Bah!_\n- **Impropias**: sustantivos, adjetivos, verbos o adverbios **usados como** interjección: _¡Cielos!_, _¡Genial!_, _¡Anda!_, _¡Fuera!_\n- **Locuciones interjectivas**: **grupos de palabras** que funcionan como interjecciones: _¡Madre mía!_, _¡Qué barbaridad!_"
+  },
+  {
+   "title": "Ojo: las onomatopeyas",
+   "mood": "guinando",
+   "say": "¡Achís! Eso es una onomatopeya… y también un estornudo. 🤧",
+   "body": "Las **onomatopeyas** son palabras que **imitan un sonido** del mundo físico o que emiten las personas y los animales: _zas_, _achís_, _guau_, _tictac_.\n> Se diferencian de las interjecciones en que **no** son actos de habla: con ellas no ordenamos, aconsejamos, agradecemos ni insultamos. Solo imitan un sonido."
+  },
+  {
+   "title": "La oración: sujeto y predicado",
+   "mood": "decidido",
+   "svg": "<svg viewBox=\"0 0 520 150\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\">\n<rect x=\"20\" y=\"20\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#e0587a\" stroke=\"#fbf7ef\" stroke-width=\"2\"/>\n<rect x=\"210\" y=\"20\" width=\"290\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n<text x=\"105\" y=\"56\" fill=\"#fff\" font-size=\"22\" text-anchor=\"middle\">El niño</text>\n<text x=\"355\" y=\"56\" fill=\"#fbf7ef\" font-size=\"22\" text-anchor=\"middle\">cogió el balón.</text>\n<text x=\"105\" y=\"104\" fill=\"#ffd88a\" font-size=\"15\" text-anchor=\"middle\">SN Sujeto</text>\n<text x=\"355\" y=\"104\" fill=\"#ffd88a\" font-size=\"15\" text-anchor=\"middle\">SV Predicado</text>\n<text x=\"260\" y=\"138\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Los niños → cogieron: si cambia el sujeto, cambia el verbo</text></svg>",
+   "say": "Prueba de oro: pon el verbo en plural. Lo que cambia con él es el **sujeto**.",
+   "body": "Una **oración** está formada por un **sintagma nominal sujeto** (SN Sujeto) y un **sintagma verbal predicado** (SV Predicado).\n- **Sujeto**: es el sintagma nominal con el que **concuerda** el predicado. Si el sujeto cambia de número, el verbo también: _El niño cogió el balón_ → _Los niños cogieron el balón_.\n- **Predicado**: es el sintagma verbal, que tiene como **núcleo un verbo**: _Ese chico **es** muy alto._ · _Me **gusta** comer paella._"
+  },
+  {
+   "title": "Sujeto expreso y sujeto tácito",
+   "mood": "pensativo",
+   "say": "El verbo es un chivato: su terminación nos dice quién hace la acción. 🕵️",
+   "body": "El sujeto puede aparecer de dos formas:\n- **Expreso**: el sujeto **está** en la oración: _**María** vendrá mañana._\n- **Tácito**: el sujeto **no aparece**, pero lo deducimos por la **terminación del verbo** (desinencia). Se representa con el signo **[Ø]**:\n= _[Ø: yo] Llegué tarde al cine._\n= _[Ø: tú] Dame la mano._\n> Mira la terminación: _llegu**é**_ → yo · _llega**ste**_ → tú · _llega**mos**_ → nosotros."
+  },
+  {
+   "title": "Oraciones simples y compuestas",
+   "mood": "decidido",
+   "say": "Cuenta los verbos conjugados: uno → simple; más de uno → compuesta.",
+   "body": "Según el número de verbos (predicados) que tengan, las oraciones pueden ser:\n- **Simples**: tienen **un solo predicado**: _Mañana **iremos** al cine._\n- **Compuestas**: tienen **más de un predicado**: _Ayer me **dijeron** que los resultados se **sabrían** el miércoles próximo._ · _**Dime** cómo **llegar** al metro._\n> Para distinguir las oraciones en un texto, fíjate en el espacio que va **de punto a punto**."
+  },
+  {
+   "title": "Resumen",
+   "mood": "riendo",
+   "say": "¡Bloque 1 completado! Ahora, a practicar. 💪",
+   "body": "- **Enunciado**: palabra, sintagma u oración con **idea completa**.\n- **Frase**: enunciado **sin verbo**. Clases: **etiquetas**, **frases hechas** e **interjecciones** (propias, impropias y locuciones interjectivas).\n- **Onomatopeya**: imita un sonido; no es un acto de habla.\n- **Oración**: **SN Sujeto + SV Predicado**.\n- **Sujeto**: concuerda con el verbo. Puede ser **expreso** o **tácito [Ø]**.\n- **Simples** (un predicado) y **compuestas** (más de uno)."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l71-e1",
+   "type": "choice",
+   "level": 1,
+   "prompt": "¿Cuál de estos enunciados es una **frase** (no tiene verbo)?",
+   "options": [
+    "¡Qué día tan bonito!",
+    "Hoy hace sol.",
+    "¿Vienes al parque?",
+    "Me encanta el chocolate."
+   ],
+   "answer": 0,
+   "hint": "Busca el **verbo** en cada opción. La frase es la única que no tiene ninguno.",
+   "solution": [
+    "_Hoy **hace** sol._ → tiene verbo: oración.",
+    "_¿**Vienes** al parque?_ → tiene verbo: oración.",
+    "_Me **encanta** el chocolate._ → tiene verbo: oración.",
+    "_¡Qué día tan bonito!_ → **no tiene verbo**: es una **frase** ✓"
+   ]
+  },
+  {
+   "id": "l71-e2",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Clasifica cada enunciado: ¿**frase** u **oración**?",
+   "groups": [
+    {
+     "name": "Frase",
+     "items": [
+      "¡Buenas noches!",
+      "Prohibido el paso.",
+      "¡Madre mía!",
+      "Café colombiano"
+     ]
+    },
+    {
+     "name": "Oración",
+     "items": [
+      "Mi hermano juega al fútbol.",
+      "¿Vienes mañana?",
+      "Llueve mucho.",
+      "Dame el libro."
+     ]
+    }
+   ],
+   "hint": "Si tiene un **verbo conjugado** (_juega, vienes, llueve, da_), es una **oración**.",
+   "why": "La **frase** no tiene verbo; la **oración** sí lo tiene.",
+   "solution": [
+    "**Frases** (sin verbo): _¡Buenas noches!_, _Prohibido el paso._, _¡Madre mía!_, _Café colombiano_.",
+    "**Oraciones** (con verbo): _juega_, _vienes_, _llueve_, _dame_."
+   ]
+  },
+  {
+   "id": "l71-e3",
+   "type": "classify",
+   "level": 2,
+   "prompt": "Clasifica estas **interjecciones**.",
+   "groups": [
+    {
+     "name": "Propia",
+     "items": [
+      "¡Olé!",
+      "¡Ay!",
+      "¡Bah!"
+     ]
+    },
+    {
+     "name": "Impropia",
+     "items": [
+      "¡Genial!",
+      "¡Cielos!",
+      "¡Fuera!"
+     ]
+    },
+    {
+     "name": "Locución",
+     "items": [
+      "¡Madre mía!",
+      "¡Qué barbaridad!",
+      "¡Ni hablar!"
+     ]
+    }
+   ],
+   "hint": "**Propia**: solo sirve como interjección. **Impropia**: es otra palabra (_genial_ es un adjetivo). **Locución**: son varias palabras.",
+   "why": "_¡Genial!_ es un adjetivo, _¡Cielos!_ un sustantivo y _¡Fuera!_ un adverbio usados como interjección: por eso son **impropias**.",
+   "solution": [
+    "**Propias**: _¡Olé!_, _¡Ay!_, _¡Bah!_ (solo se usan como interjecciones).",
+    "**Impropias**: _¡Genial!_ (adjetivo), _¡Cielos!_ (sustantivo), _¡Fuera!_ (adverbio).",
+    "**Locuciones interjectivas**: _¡Madre mía!_, _¡Qué barbaridad!_, _¡Ni hablar!_ (varias palabras)."
+   ]
+  },
+  {
+   "id": "l71-e4",
+   "type": "classify",
+   "level": 2,
+   "prompt": "¿Qué **clase de frase** es cada una?",
+   "groups": [
+    {
+     "name": "Etiqueta",
+     "items": [
+      "Renfe",
+      "Director",
+      "Salida de emergencia"
+     ]
+    },
+    {
+     "name": "Frase hecha",
+     "items": [
+      "De tal palo, tal astilla.",
+      "En abril, aguas mil.",
+      "Zapatero, a tus zapatos."
+     ]
+    },
+    {
+     "name": "Interjección",
+     "items": [
+      "¡Vaya!",
+      "¡Eh!",
+      "¡Suerte!"
+     ]
+    }
+   ],
+   "hint": "Las **etiquetas** identifican cosas o profesiones; las **frases hechas** son refranes; las **interjecciones** expresan sentimientos y van entre ¡!",
+   "solution": [
+    "**Etiquetas**: _Renfe_, _Director_, _Salida de emergencia_.",
+    "**Frases hechas** (refranes): _De tal palo, tal astilla._, _En abril, aguas mil._, _Zapatero, a tus zapatos._",
+    "**Interjecciones**: _¡Vaya!_, _¡Eh!_, _¡Suerte!_"
+   ]
+  },
+  {
+   "id": "l71-e5",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa la definición.",
+   "text": "Un enunciado es una palabra, sintagma u oración que expresa una ___ completa. Hay dos clases de enunciados: las ___ y las ___.",
+   "answers": [
+    [
+     "idea"
+    ],
+    [
+     "frases",
+     "oraciones"
+    ],
+    [
+     "oraciones",
+     "frases"
+    ]
+   ],
+   "hint": "Mira el paso 2 de la explicación: ¿qué expresa un enunciado? ¿Cuáles son sus dos clases?",
+   "solution": [
+    "Un enunciado expresa una **idea** completa.",
+    "Sus dos clases son las **frases** y las **oraciones**."
+   ]
+  },
+  {
+   "id": "l71-e6",
+   "type": "choice",
+   "level": 2,
+   "prompt": "¿Cuál es el **sujeto** de _Me encanta esa canción_?",
+   "options": [
+    "esa canción",
+    "me",
+    "[Ø: yo]",
+    "encanta"
+   ],
+   "answer": 0,
+   "hint": "Pon el verbo en plural: _Me encantan…_ ¿Qué otra palabra tiene que cambiar?",
+   "why": "Aunque _me_ va delante, **no es el sujeto**: el verbo concuerda con _esa canción_.",
+   "solution": [
+    "Cambiamos el número del verbo: _Me encant**an** **esas canciones**_.",
+    "La parte que cambia con el verbo es _esa canción_.",
+    "Sujeto: **esa canción** (va detrás del verbo, ¡pero es el sujeto!) ✓"
+   ]
+  },
+  {
+   "id": "l71-e7",
+   "type": "classify",
+   "level": 2,
+   "prompt": "¿El sujeto es **expreso** o **tácito**?",
+   "groups": [
+    {
+     "name": "Expreso",
+     "items": [
+      "Nosotros ya hemos comido.",
+      "Vino pronto Juan.",
+      "No le gusta el arroz con leche."
+     ]
+    },
+    {
+     "name": "Tácito",
+     "items": [
+      "Seguiré tu recomendación.",
+      "Enseguida subo a casa.",
+      "Mañana iremos al cine."
+     ]
+    }
+   ],
+   "hint": "Busca con qué palabras **concuerda** el verbo. Si no aparecen escritas, el sujeto es **tácito**.",
+   "why": "En _No le gusta el arroz con leche_ el sujeto es **el arroz con leche** (expreso): _No le gustan los arroces_.",
+   "solution": [
+    "**Expresos**: _Nosotros_ (hemos comido), _Juan_ (vino), _el arroz con leche_ (gusta).",
+    "**Tácitos**: [Ø: yo] seguiré, [Ø: yo] subo, [Ø: nosotros] iremos."
+   ]
+  },
+  {
+   "id": "l71-e8",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Escribe el **sujeto tácito** que esconde cada verbo.",
+   "text": "[Ø: ___] Llegaste tarde. · [Ø: ___] Comimos paella. · [Ø: ___] Estudio mucho.",
+   "answers": [
+    [
+     "tú"
+    ],
+    [
+     "nosotros",
+     "nosotras"
+    ],
+    [
+     "yo"
+    ]
+   ],
+   "hint": "Fíjate en la terminación del verbo: _-aste_, _-imos_, _-o_. ¡Y cuidado con la tilde de _tú_!",
+   "solution": [
+    "_Lleg**aste**_ → **tú** (con tilde: es pronombre).",
+    "_Com**imos**_ → **nosotros/nosotras**.",
+    "_Estudi**o**_ → **yo**."
+   ]
+  },
+  {
+   "id": "l71-e9",
+   "type": "classify",
+   "level": 3,
+   "prompt": "¿Oración **simple** o **compuesta**? (Cuenta los verbos.)",
+   "groups": [
+    {
+     "name": "Simple",
+     "items": [
+      "Tú estás loca.",
+      "Mañana iremos al cine.",
+      "Los dos están locos."
+     ]
+    },
+    {
+     "name": "Compuesta",
+     "items": [
+      "¿Cómo sabes que estoy loca?",
+      "Tú sabes que un perro gruñe cuando está enfadado.",
+      "Dime cómo llegar al metro."
+     ]
+    }
+   ],
+   "hint": "Busca **todos** los verbos: si hay más de uno, es **compuesta**.",
+   "solution": [
+    "**Simples** (un verbo): _estás_ · _iremos_ · _están_.",
+    "**Compuestas**: _sabes_ + _estoy_ · _sabes_ + _gruñe_ + _está_ · _di(me)_ + _llegar_."
+   ]
+  },
+  {
+   "id": "l71-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 4,
+   "prompt": "✍️ Escribe en tu folio: **una oración con sujeto tácito**, **otra con sujeto expreso** y **una frase** (sin verbo).",
+   "checklist": [
+    "La 1.ª oración **no dice** el sujeto, pero se deduce por el verbo.",
+    "En la 2.ª el sujeto **aparece escrito** y concuerda con el verbo.",
+    "La frase **no tiene ningún verbo** y tiene sentido completo.",
+    "Empiezan con **mayúscula** y terminan con su signo (. ! ?)."
+   ],
+   "model": [
+    "[Ø: yo] Mañana estudiaré lengua.",
+    "Mi gata duerme en el sofá.",
+    "¡Qué sueño!"
+   ],
+   "hint": "Para el sujeto tácito, usa un verbo en 1.ª persona (_estudiaré_) sin escribir _yo_.",
+   "solution": [
+    "Sujeto tácito: _[Ø: yo] Mañana estudiaré lengua._",
+    "Sujeto expreso: _**Mi gata** duerme en el sofá._",
+    "Frase: _¡Qué sueño!_ (sin verbo)."
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "Un **enunciado** es…",
+   "options": [
+    "una palabra, sintagma u oración que expresa una idea completa",
+    "siempre una oración con sujeto y predicado",
+    "un grupo de letras sin significado",
+    "solo una palabra suelta"
+   ],
+   "answer": 0,
+   "why": "Un enunciado puede ser una palabra, un sintagma o una oración, siempre que exprese una **idea completa**."
+  },
+  {
+   "q": "La **frase** se diferencia de la oración en que…",
+   "options": [
+    "no tiene verbo",
+    "no tiene sentido completo",
+    "siempre es una pregunta",
+    "tiene dos verbos"
+   ],
+   "answer": 0,
+   "why": "La frase **no tiene verbo**, pero sí sentido completo, entonación independiente y final marcado."
+  },
+  {
+   "q": "_¡Genial!_ es una interjección…",
+   "options": [
+    "impropia",
+    "propia",
+    "locución interjectiva",
+    "onomatopeya"
+   ],
+   "answer": 0,
+   "why": "_Genial_ es un **adjetivo** usado como interjección: por eso es **impropia**."
+  },
+  {
+   "q": "_Zas_, _achís_ y _guau_ son…",
+   "options": [
+    "onomatopeyas",
+    "interjecciones propias",
+    "etiquetas",
+    "frases hechas"
+   ],
+   "answer": 0,
+   "why": "Imitan sonidos: son **onomatopeyas**, que no son actos de habla."
+  },
+  {
+   "q": "_Perro ladrador, poco mordedor_ es…",
+   "options": [
+    "una frase hecha",
+    "una etiqueta",
+    "una oración compuesta",
+    "una interjección"
+   ],
+   "answer": 0,
+   "why": "Es un **refrán**: una frase hecha que siempre se dice igual."
+  },
+  {
+   "q": "En _[Ø: tú] Dame la mano_, el sujeto es…",
+   "options": [
+    "tácito",
+    "expreso",
+    "la mano",
+    "no tiene sujeto"
+   ],
+   "answer": 0,
+   "why": "No aparece escrito, pero lo deducimos por el verbo: **tácito** (tú)."
+  },
+  {
+   "q": "El **sujeto** es el sintagma nominal que…",
+   "options": [
+    "concuerda con el verbo",
+    "va siempre al principio",
+    "siempre es una persona",
+    "nunca puede faltar"
+   ],
+   "answer": 0,
+   "why": "El sujeto **concuerda** con el verbo. Puede ir detrás (_Vino Juan_) o no aparecer (tácito)."
+  },
+  {
+   "q": "_Ayer me dijeron que los resultados se sabrían el miércoles_ es una oración…",
+   "options": [
+    "compuesta, porque tiene dos verbos",
+    "simple, porque tiene un sujeto",
+    "simple, porque solo tiene un punto",
+    "una frase"
+   ],
+   "answer": 0,
+   "why": "Tiene dos predicados (_dijeron_ y _sabrían_): es **compuesta**."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Una sola palabra puede ser un enunciado?",
+   "a": "¡Sí! _¡Hola!_ o _¡Socorro!_ expresan una idea completa, así que son enunciados (en concreto, **frases**)."
+  },
+  {
+   "q": "¿Cómo distingo una interjección de una onomatopeya?",
+   "a": "La **interjección** expresa un sentimiento o una orden (_¡Ay!_ = me duele). La **onomatopeya** solo **imita un sonido** (_tictac_, _guau_)."
+  },
+  {
+   "q": "¿Cómo encuentro el sujeto si no está al principio?",
+   "a": "Cambia el verbo de número: _Vino pronto Juan_ → _Vinieron pronto **Juan y Ana**_. Lo que cambia con el verbo es el sujeto."
+  }
+ ]
+}

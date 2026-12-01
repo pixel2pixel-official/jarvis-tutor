@@ -41,7 +41,9 @@
     const folio = !!e?.folio || subject.kind === 'mates';
     phase = folio ? 'folio' : 'answer';
     mood = 'decidido';
-    say = folio
+    say = folio && e?.type === 'write'
+      ? `**Ejercicio ${i + 1}.** Este es para escribir: coge un **folio y un lápiz** ✏️. Cuando lo tengas, marca la casilla y lo revisamos juntos.`
+      : folio
       ? `**Ejercicio ${i + 1}.** Coge un **folio y un lápiz** ✏️ y resuélvelo con todos los pasos. Cuando lo tengas, marca la casilla y escribe el resultado.`
       : `**Ejercicio ${i + 1} de ${list.length}.** ¡Tú puedes!`;
   }
@@ -53,7 +55,7 @@
     if (ok) {
       sfx.ok();
       mood = attempts === 1 ? 'riendo' : 'contento';
-      say = attempts === 1 ? pick(OK) : '¡Ahora sí! Lo has corregido tú sola, eso vale doble 💪';
+      say = n === 'write' ? '¡Muy bien escrito! ✍️ Compara también con los ejemplos.' : attempts === 1 ? pick(OK) : '¡Ahora sí! Lo has corregido tú sola, eso vale doble 💪';
       phase = 'ok';
       finish(true, answer);
     } else if (attempts === 1) {
@@ -61,11 +63,13 @@
       shaking = true; setTimeout(() => (shaking = false), 400);
       mood = 'confundido';
       hint = true;
-      say = n === 'tildes' ? 'Casi perfecto: **solo fallan las tildes**. Revísalas y vuelve a comprobar.' : pick(KO);
+      say = n === 'tildes' ? 'Casi perfecto: **solo fallan las tildes**. Revísalas y vuelve a comprobar.'
+        : n === 'write' ? 'Te falta algún punto de la lista. Mira la pista, **mejora tu respuesta** y vuelve a revisarla. ¡Casi lo tienes!'
+        : pick(KO);
     } else {
       sfx.ko();
       mood = 'pensativo';
-      say = 'Vamos a verlo juntos paso a paso. Compara cada paso con tu folio para encontrar dónde se torció.';
+      say = n === 'write' ? 'No pasa nada: mira cómo se podría hacer y mejóralo en tu folio. ✏️' : 'Vamos a verlo juntos paso a paso. Compara cada paso con tu folio para encontrar dónde se torció.';
       phase = 'fail';
       finish(false, answer);
     }
@@ -118,8 +122,8 @@
             <input type="checkbox" bind:checked={folioDone} onchange={() => sfx.click()} />
             Lo he hecho en folio
           </label>
-          <button class="btn primary" disabled={!folioDone} onclick={() => { sfx.next(); phase = 'answer'; say = 'Muy bien. Ahora escribe el **resultado** que te ha salido.'; mood = 'contento'; }}>
-            Escribir resultado →
+          <button class="btn primary" disabled={!folioDone} onclick={() => { sfx.next(); phase = 'answer'; say = ex.type === 'write' ? 'Muy bien. Puedes copiarlo aquí si quieres, o pulsa **Revisar mi respuesta** y repásalo con la lista.' : 'Muy bien. Ahora escribe el **resultado** que te ha salido.'; mood = 'contento'; }}>
+            {ex.type === 'write' ? 'Revisar lo que he escrito →' : 'Escribir resultado →'}
           </button>
         </div>
       {:else}
@@ -135,7 +139,7 @@
 
         {#if phase === 'ok' || phase === 'fail'}
           <div class="solution card" class:fail={phase === 'fail'}>
-            <h3 class="pixel">{phase === 'ok' ? '✓ Compara con tu folio' : '✗ Así se resuelve'}</h3>
+            <h3 class="pixel">{phase === 'ok' ? (needsFolio ? '✓ Compara con tu folio' : '✓ ¿Por qué es así?') : '✗ Así se resuelve'}</h3>
             {#if phase === 'fail' && ex.why}<div class="why">{@html md(ex.why)}</div>{/if}
             <div class="board">
               {#each ex.solution.slice(0, solStep + 1) as s, i}
@@ -194,6 +198,7 @@
   .check { display: flex; gap: 10px; align-items: center; font-size: 19px; cursor: pointer; }
   .check input { width: 22px; height: 22px; accent-color: var(--accent); }
   .hintbtn { position: absolute; top: 16px; right: 16px; }
+  .card :global(.prompt) { padding-right: 96px; }
   .hint { margin-top: 14px; background: #fff7d6; border: 2px dashed var(--ink); border-radius: 8px; padding: 10px 14px; animation: pop-in 0.25s; }
   .hint :global(p) { display: inline; margin: 0; }
   .solution h3 { margin: 0 0 10px; font-weight: 400; color: var(--ok); }
@@ -224,6 +229,7 @@
     .progress { gap: 4px; flex-wrap: wrap; }
     .dot { width: 15px; height: 15px; }
     .hintbtn { position: static; margin-top: 12px; }
+    .card :global(.prompt) { padding-right: 0; }
     .fprompt { font-size: 18px; }
     .board { padding: 12px 14px; font-size: 16.5px; overflow-x: auto; }
     .nav { flex-wrap: wrap; }

@@ -35,7 +35,10 @@ export interface MatchEx extends BaseEx { type: 'match'; pairs: [string, string]
 export interface OrderEx extends BaseEx { type: 'order'; items: string[] /* en orden correcto */ }
 export interface ClassifyEx extends BaseEx { type: 'classify'; groups: { name: string; items: string[] }[] }
 
-export type Exercise = NumericEx | ChoiceEx | FillEx | MatchEx | OrderEx | ClassifyEx;
+/** Ejercicio escrito: se hace en el folio (o en la app) y se revisa con una lista de comprobación */
+export interface WriteEx extends BaseEx { type: 'write'; checklist: string[]; model: string[]; lines?: number }
+
+export type Exercise = NumericEx | ChoiceEx | FillEx | MatchEx | OrderEx | ClassifyEx | WriteEx;
 
 export interface TestQ { q: string; options: string[]; answer: number; why: string }
 

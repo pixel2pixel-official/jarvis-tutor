@@ -31,7 +31,7 @@
     return a;
   }
   const L = (i: number) => String.fromCharCode(65 + i);
-  const fillText = (t: string) => t.replace(/___/g, ' ________________ ');
+  const fillHtml = (t: string) => t.split('___').map((p) => mdInline(p)).join('<span class="gapline"></span>');
   const accepted = (a: string | string[]) => (Array.isArray(a) ? a.join(' / ') : a);
   const isCalc = $derived(subject?.kind === 'mates' || subject?.kind === 'ciencias');
 
@@ -110,7 +110,7 @@
               {:else if ex.type === 'choice'}
                 <ul class="opts">{#each opts(ex.options, ex.answer, ex.id).options as o, k}<li><span class="box"></span><b>{L(k)}</b> {@html mdInline(o)}</li>{/each}</ul>
               {:else if ex.type === 'fill'}
-                <p class="filltxt">{@html mdInline(fillText(ex.text))}</p>
+                <p class="filltxt">{@html fillHtml(ex.text)}</p>
               {:else if ex.type === 'match'}
                 <div class="match">
                   <ol class="ml">{#each ex.pairs as p}<li>{@html mdInline(p[0])} <span class="line short"></span></li>{/each}</ol>
@@ -120,6 +120,8 @@
               {:else if ex.type === 'order'}
                 <ul class="opts">{#each seeded(ex.items, ex.id) as it}<li><span class="box num"></span>{@html mdInline(it)}</li>{/each}</ul>
                 <p class="tip">Numera del 1 al {ex.items.length} en el orden correcto.</p>
+              {:else if ex.type === 'write'}
+                <div class="lines" style="--n:{ex.lines ?? 6}"></div>
               {:else if ex.type === 'classify'}
                 <p class="items">{#each seeded(ex.groups.flatMap((g) => g.items), ex.id) as it, k}{k ? ' · ' : ''}{@html mdInline(it)}{/each}</p>
                 <table class="groups"><thead><tr>{#each ex.groups as g}<th>{g.name}</th>{/each}</tr></thead>
@@ -156,6 +158,7 @@
                     {:else if ex.type === 'match'}{#each ex.pairs as p, k}{k ? ' · ' : ''}<b>{k + 1}–{L(matchRight(ex).indexOf(p[1]))}</b>{/each}
                     {:else if ex.type === 'order'}{#each ex.items as it, k}{k ? ' → ' : ''}{@html mdInline(it)}{/each}
                     {:else if ex.type === 'classify'}{#each ex.groups as g, k}{k ? ' | ' : ''}<b>{g.name}:</b> {g.items.join(', ')}{/each}
+                    {:else if ex.type === 'write'}<b>Ejemplos:</b> {#each ex.model as m, k}{k ? ' · ' : ''}{@html mdInline(m)}{/each}
                     {/if}
                   </div>
                   {#if ex.solution.length}
@@ -237,6 +240,8 @@
     .box { width: 11px; height: 11px; border: 1.5px solid #1b1917; display: inline-block; flex: none; transform: translateY(1px); }
     .box.num { width: 18px; height: 16px; }
     .filltxt { line-height: 2.1; margin: 4px 0 0; }
+    .filltxt :global(.gapline) { display: inline-block; width: 30mm; border-bottom: 1px solid #1b1917; margin: 0 3px; }
+    .lines { height: calc(var(--n) * 9mm); margin-top: 6px; background-image: repeating-linear-gradient(transparent 0 calc(9mm - 1px), #1b191755 calc(9mm - 1px) 9mm); }
     .match { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; margin-top: 4px; }
     .ml { margin: 0; padding-left: 18px; }
     .mr { list-style: none; margin: 0; padding: 0; }

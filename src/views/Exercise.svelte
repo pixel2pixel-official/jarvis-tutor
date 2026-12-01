@@ -12,6 +12,7 @@
   // Estado por tipo
   let num = $state('');
   let choice = $state<number | null>(null);
+  let choiceOrder = $state<number[]>([]); // las opciones se barajan para que la buena no sea siempre la misma
   let fills = $state<string[]>([]);
   let fillMarks = $state<('ok' | 'accent' | 'ko' | '')[]>([]);
   let matchSel = $state<string[]>([]);
@@ -19,15 +20,20 @@
   let orderList = $state<string[]>([]);
   let classSel = $state<Record<string, string>>({});
   let classItems = $state<string[]>([]);
+  let writeText = $state('');
+  let writeStage = $state<'write' | 'check'>('write');
+  let checks = $state<boolean[]>([]);
 
   // Reiniciar al cambiar de ejercicio
   $effect.pre(() => {
     const e = ex;
     num = ''; choice = null;
+    if (e.type === 'choice') choiceOrder = shuffle(e.options.map((_, i) => i));
     if (e.type === 'fill') { const n = e.text.split('___').length - 1; fills = Array(n).fill(''); fillMarks = Array(n).fill(''); }
     if (e.type === 'match') { matchOpts = shuffle(e.pairs.map((p) => p[1])); matchSel = e.pairs.map(() => ''); }
     if (e.type === 'order') { let s = shuffle(e.items); if (s.join() === e.items.join()) s = [...s].reverse(); orderList = s; }
     if (e.type === 'classify') { classItems = shuffle(e.groups.flatMap((g) => g.items)); classSel = {}; }
+    if (e.type === 'write') { writeText = ''; writeStage = 'write'; checks = e.checklist.map(() => false); }
   });
 
   const fillParts = $derived(ex.type === 'fill' ? ex.text.split('___') : []);
@@ -40,6 +46,7 @@
       case 'match': return matchSel.every((m) => m !== '');
       case 'order': return true;
       case 'classify': return classItems.every((i) => classSel[i]);
+      case 'write': return true;
     }
   });
 
@@ -50,7 +57,7 @@
       case 'numeric':
         ok = checkNumeric(num, ex.answer, ex.tolerance); answer = num; break;
       case 'choice':
-        ok = choice === ex.answer; answer = ex.options[choice!]; break;
+        ok = choiceOrder[choice!] === ex.answer; answer = ex.options[choiceOrder[choice!]]; break;
       case 'fill': {
         fillMarks = fills.map((f, i) => checkText(f, ex.answers[i]));
         ok = fillMarks.every((m) => m === 'ok');
@@ -65,6 +72,14 @@
       case 'classify':
         ok = ex.groups.every((g) => g.items.every((it) => classSel[it] === g.name));
         answer = JSON.stringify(classSel); break;
+      case 'write':
+        // Primer clic: pasar a revisar con la lista. Segundo: comprobar.
+        if (writeStage === 'write') { sfx.next(); writeStage = 'check'; return; }
+        ok = checks.every(Boolean);
+        note = 'write';
+        answer = writeText.slice(0, 1500);
+        if (!ok) writeStage = 'write';
+        break;
     }
     oncheck(ok, note, answer);
   }
@@ -93,9 +108,9 @@
 
   {:else if ex.type === 'choice'}
     <div class="choices">
-      {#each ex.options as o, i}
-        <button class="opt" class:sel={choice === i} disabled={locked} onclick={() => { sfx.click(); choice = i; }}>
-          <b class="pixel">{String.fromCharCode(65 + i)}</b> {@html mdInline(o)}
+      {#each choiceOrder as oi, i}
+        <button class="opt" class:sel={choice === i} class:right={locked && oi === ex.answer} disabled={locked} onclick={() => { sfx.click(); choice = i; }}>
+          <b class="pixel">{String.fromCharCode(65 + i)}</b> <span>{@html mdInline(ex.options[oi])}</span>
         </button>
       {/each}
     </div>
@@ -149,11 +164,28 @@
         </div>
       {/each}
     </div>
+  {:else if ex.type === 'write'}
+    {#if writeStage === 'write'}
+      <textarea bind:value={writeText} disabled={locked} rows={ex.lines ?? 5}
+        placeholder="Puedes escribirlo aquí o en tu folio ✏️ (como prefieras)"></textarea>
+    {:else}
+      <div class="review">
+        <p class="pixel rt">✔ Revisa tu respuesta: marca lo que cumple</p>
+        {#each ex.checklist as c, i}
+          <label class="chk"><input type="checkbox" bind:checked={checks[i]} disabled={locked} onchange={() => sfx.click()} /> <span>{@html mdInline(c)}</span></label>
+        {/each}
+        <p class="pixel rt">💡 Ejemplos de respuesta</p>
+        <ul class="models">{#each ex.model as m}<li>{@html mdInline(m)}</li>{/each}</ul>
+        {#if !locked}<button class="btn small" onclick={() => { sfx.back(); writeStage = 'write'; }}>← Volver a mi respuesta</button>{/if}
+      </div>
+    {/if}
   {/if}
 
   {#if !locked}
     <div class="actions">
-      <button class="btn primary" disabled={!ready} onclick={check}>Comprobar ✓</button>
+      <button class="btn primary" disabled={!ready} onclick={check}>
+        {ex.type === 'write' && writeStage === 'write' ? 'Revisar mi respuesta →' : 'Comprobar ✓'}
+      </button>
     </div>
   {/if}
 </div>
@@ -173,6 +205,7 @@
   }
   .opt:hover:not(:disabled) { background: var(--accent-soft); }
   .opt.sel { background: var(--accent); color: #fff; }
+  .opt.right { outline: 3px solid var(--ok); outline-offset: 2px; }
   .opt b { border: 2px solid currentColor; border-radius: 4px; width: 28px; height: 28px; display: grid; place-items: center; flex: none; }
   .fill { font-size: 20px; line-height: 2.4; }
   .gap { font-size: 18px !important; padding: 2px 6px !important; margin: 0 4px; border-width: 0 0 3px !important; border-radius: 0 !important; background: var(--accent-soft) !important; }
@@ -192,6 +225,19 @@
   .chip { border: 2px solid var(--ink); background: var(--paper); border-radius: 999px; padding: 3px 12px; cursor: pointer; font-family: var(--font-pixel); }
   .chip.sel { background: var(--accent); color: #fff; }
   .actions { display: flex; justify-content: flex-end; }
+  textarea {
+    width: 100%; font-family: var(--font-text); font-size: 18px; line-height: 1.6; border: var(--border); border-radius: 6px;
+    padding: 10px 12px; background: #fff;
+    background-image: repeating-linear-gradient(transparent 0 calc(1.6em - 1px), #1b191722 calc(1.6em - 1px) 1.6em);
+    background-attachment: local; resize: vertical; outline: none;
+  }
+  textarea:focus { box-shadow: 0 0 0 3px var(--accent); }
+  .review { display: flex; flex-direction: column; gap: 8px; background: var(--paper); border: 2px dashed var(--ink); border-radius: 8px; padding: 12px 14px; }
+  .rt { margin: 4px 0 0; color: var(--accent-ink); }
+  .chk { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; font-size: 17px; }
+  .chk input { width: 20px; height: 20px; accent-color: var(--accent); flex: none; margin-top: 3px; }
+  .models { margin: 0; padding-left: 22px; }
+  .models li { margin: 3px 0; }
   @media (max-width: 640px) {
     .prompt { font-size: 18px; }
     .num { flex-wrap: wrap; font-size: 18px; }
