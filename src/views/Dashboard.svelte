@@ -226,7 +226,7 @@
     <div class="grid">
       <div class="kpis">
         <div class="kpi"><small>Hoy</small><b>{fmtMin(totalIn(todayKey))}</b></div>
-        <div class="kpi"><small>Últimos {range} días</small><b>{fmtMin(rangeMin)}</b><em>{studiedDays} días con estudio · media {fmtMin(studiedDays ? rangeMin / studiedDays : 0)}/día</em></div>
+        <div class="kpi"><small>Últimos {range} días</small><b>{fmtMin(rangeMin)}</b><em>{studiedDays} {studiedDays === 1 ? "día" : "días"} con estudio · media {fmtMin(studiedDays ? rangeMin / studiedDays : 0)}/día</em></div>
         <div class="kpi"><small>Ejercicios</small><b>{exs.length}</b><em>{exs.length ? Math.round((exOk / exs.length) * 100) : 0} % de aciertos</em></div>
         <div class="kpi"><small>Nota media de tests</small><b>{testAvg === null ? '—' : testAvg.toLocaleString('es-ES', { maximumFractionDigits: 1 })}</b><em>{tests.length} tests</em></div>
         <div class="kpi"><small>Racha</small><b>🔥 {racha}</b><em>días seguidos</em></div>
