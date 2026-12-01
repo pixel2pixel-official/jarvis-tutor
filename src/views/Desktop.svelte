@@ -171,7 +171,7 @@
     <div class="icons">
       {#each SUBJECTS as s}
         <button class="dicon" class:active={subject?.id === s.id} onclick={() => { mode = null; sfx.click(); goSubject(s.id); }}>
-          <svg viewBox="0 0 16 16" width="56" height="56" shape-rendering="crispEdges">
+          <svg viewBox="0 0 16 16" width="48" height="48" shape-rendering="crispEdges">
             <rect x="0" y="0" width="16" height="16" fill={s.color} />
             {#each iconRects(s.icon) as p}<rect x={p.x} y={p.y} width="1" height="1" fill="var(--ink)" />{/each}
           </svg>
@@ -291,14 +291,14 @@
   .screen { height: 100dvh; display: flex; flex-direction: column; }
   .desktop { flex: 1; position: relative; overflow: hidden; display: flex; }
   .stage { flex: 1; display: flex; align-items: flex-start; justify-content: center; padding: 22px 120px 22px 22px; overflow: auto; }
-  .icons { position: absolute; right: 14px; top: 14px; display: flex; flex-direction: column; gap: 10px; z-index: 5; }
+  .icons { position: absolute; right: 14px; top: 10px; bottom: 10px; display: flex; flex-direction: column; gap: 6px; z-index: 5; overflow-y: auto; scrollbar-width: none; }
   .dicon { background: none; border: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: pointer; padding: 4px; width: 92px; transition: transform 0.12s; }
   .dicon svg { border: 3px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); background: #fff; }
   .dicon span:not(.emoji) { font-family: var(--font-pixel); font-size: 15px; background: var(--paper); border: 2px solid var(--ink); padding: 0 6px; }
   .dicon:hover { transform: translateY(-3px); }
   .dicon:active { transform: scale(0.94); }
   .dicon.active span:not(.emoji) { background: var(--ink); color: var(--paper); }
-  .emoji { font-size: 40px; width: 62px; height: 62px; display: grid; place-items: center; background: var(--paper); border: 3px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+  .emoji { font-size: 34px; width: 54px; height: 54px; display: grid; place-items: center; background: var(--paper); border: 3px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); }
 
   .home, .subject { padding: 26px 30px 30px; }
   .hero { display: flex; gap: 34px; align-items: center; margin-bottom: 26px; }
