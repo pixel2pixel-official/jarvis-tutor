@@ -1,0 +1,17 @@
+{
+  "name": "JARVIS · ジャーヴィス",
+  "short_name": "JARVIS",
+  "description": "Tu tutor de 2.º de ESO",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#d97757",
+  "theme_color": "#d97757",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
