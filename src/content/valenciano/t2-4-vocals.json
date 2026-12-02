@@ -1,0 +1,487 @@
+{
+ "id": "val-t2-4-vocals",
+ "subject": "valenciano",
+ "unit": "Tema 2 · Ortografia",
+ "order": 24,
+ "title": "Les vocals",
+ "source": "Llibre de valencià · pàg. 48-51",
+ "intro": "Ortografía del **Tema 2**: **les vocals** (pàg. 48-51): vocales abiertas y cerradas, y palabras que se escriben con una vocal **distinta** que en castellano. 👂",
+ "steps": [
+  {
+   "title": "L'obertura vocàlica",
+   "mood": "pensativo",
+   "svg": "<svg viewBox=\"0 0 540 160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\">\n<g fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"><rect x=\"10\" y=\"10\" width=\"250\" height=\"65\" rx=\"8\"/><rect x=\"280\" y=\"10\" width=\"250\" height=\"65\" rx=\"8\"/><rect x=\"10\" y=\"86\" width=\"250\" height=\"65\" rx=\"8\"/><rect x=\"280\" y=\"86\" width=\"250\" height=\"65\" rx=\"8\"/></g>\n<g fill=\"#f08a24\" font-size=\"30\"><text x=\"24\" y=\"54\">è</text><text x=\"294\" y=\"54\">é</text><text x=\"24\" y=\"130\">ò</text><text x=\"294\" y=\"130\">ó</text></g>\n<g fill=\"#fbf7ef\" font-size=\"14\"><text x=\"60\" y=\"38\">e oberta</text><text x=\"330\" y=\"38\">e tancada</text><text x=\"60\" y=\"114\">o oberta</text><text x=\"330\" y=\"114\">o tancada</text></g>\n<g fill=\"#ffd88a\" font-size=\"12\"><text x=\"60\" y=\"60\">mel · obert · cafè</text><text x=\"330\" y=\"60\">gens · paper · també</text><text x=\"60\" y=\"136\">sort · rebost · mòbil</text><text x=\"330\" y=\"136\">gos · remor · cançó</text></g></svg>",
+   "say": "En valenciano hay **7 sonidos** vocálicos pero solo **5 letras**: la **e** y la **o** pueden sonar abiertas o cerradas.",
+   "body": "En valencià, el sistema vocàlic tònic consta de **set sons** representats per **cinc grafies**.\nAixò és perquè, en posició **tònica**, les vocals **e, o** es poden pronunciar:\n- **obertes**: _obert, mel, rebost, sort_\n- **tancades**: _paper, gens, remor, gos_\n> En posició **àtona** es pronuncien sempre **tancades**."
+  },
+  {
+   "title": "L'accent obert i l'accent tancat",
+   "mood": "decidido",
+   "say": "El acento te chiva el sonido: **`** abierta, **´** cerrada. 🎯",
+   "body": "Si les vocals **e, o** s'han d'accentuar en posició tònica, porten:\n- **accent obert ( ` )** si són obertes: _cafè, mèrit, mòbil, pròxim, memòria_\n- **accent tancat ( ´ )** si són tancades: _també, puré, cançó, caixó, perillós_\n> La **a** sempre porta accent obert (_mà_) i la **i**, la **u** sempre tancat (_així, ningú_)."
+  },
+  {
+   "title": "Divergències vocàliques",
+   "mood": "sorprendido",
+   "say": "¡Atención! Estas palabras se parecen al castellano pero cambian una **vocal**. 🔄",
+   "body": "Són nombrosos els mots que, tot i ser semblants al castellà, s'escriuen amb una **vocal diferent**:\n- Amb **a**: _afaitar, ambaixada, assassí, avaluar_\n- Amb **e**: _assemblea, emparar, enyorar, espàrrec_\n- Amb **i**: _diabetis, ambigüitat, línia, nucli_\n- Amb **o**: _botifarra, brúixola, capítol, cartolina_\n- Amb **u**: _bufetada, muntanya, suborn, cacau_"
+  },
+  {
+   "title": "Confusions vocàliques",
+   "mood": "confundido",
+   "say": "Decimos las palabras deprisa… ¡y luego las escribimos mal! 😅",
+   "body": "De vegades, una pronunciació poc acurada fa que escrivim grafies **incorrectes**:\n= ❌ _Jusep, artiste, pacència_ → ✅ _Josep, artista, paciència_\nTampoc no s'ha de plasmar mai per escrit la pronúncia amb **[a]** de les paraules que comencen per **em-, en-, es-, eix-**:\n= ❌ _asperar_ → ✅ **esperar** · ❌ _ancendre_ → ✅ **encendre**\n> També: _quasi_ (no _casi_), _quantitat_ (no _cantitat_), _qualitat_ (no _calitat_)."
+  },
+  {
+   "title": "Resum",
+   "mood": "riendo",
+   "say": "¡Vocales dominadas! A practicar. 🗣️",
+   "body": "- **7 sons, 5 lletres**: _e_ i _o_ tòniques poden ser **obertes** o **tancades**; àtones, sempre tancades.\n- Accent **obert ( ` )**: è, ò, à · **tancat ( ´ )**: é, ó, í, ú.\n- **Divergències** amb el castellà: _afaitar, assemblea, línia, capítol, muntanya…_\n- **Confusions**: _Josep, artista, paciència_; **em-, en-, es-, eix-** mai amb _a_ (_esperar, encendre_)."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "v24-e1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Classifica segons el so de la vocal tònica (fixa't en l'accent quan n'hi haja).",
+   "groups": [
+    {
+     "name": "e oberta (com mel)",
+     "items": [
+      "obert",
+      "cafè"
+     ]
+    },
+    {
+     "name": "e tancada (com gens)",
+     "items": [
+      "paper",
+      "també"
+     ]
+    },
+    {
+     "name": "o oberta (com sort)",
+     "items": [
+      "rebost",
+      "mòbil"
+     ]
+    },
+    {
+     "name": "o tancada (com gos)",
+     "items": [
+      "remor",
+      "cançó"
+     ]
+    }
+   ],
+   "hint": "Accent **`** = obert · accent **´** = tancat. Les altres són els exemples del llibre.",
+   "solution": [
+    "**e oberta**: obert, cafè (è)",
+    "**e tancada**: paper, també (é)",
+    "**o oberta**: rebost, mòbil (ò)",
+    "**o tancada**: remor, cançó (ó)"
+   ]
+  },
+  {
+   "id": "v24-e2",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Posa l'**accent** correcte (obert o tancat) segons com es pronuncia la vocal tònica.",
+   "text": "merit → ___ · estomac → ___ · caixo → ___ · memoria → ___ · perillos → ___ · proxim → ___",
+   "answers": [
+    [
+     "mèrit"
+    ],
+    [
+     "estómac"
+    ],
+    [
+     "caixó"
+    ],
+    [
+     "memòria"
+    ],
+    [
+     "perillós"
+    ],
+    [
+     "pròxim"
+    ]
+   ],
+   "hint": "_mèrit, memòria, pròxim_ → oberta ( ` ) · _estómac, caixó, perillós_ → tancada ( ´ ).",
+   "solution": [
+    "**mèrit** (è oberta)",
+    "**estómac** (ó tancada)",
+    "**caixó** (ó tancada)",
+    "**memòria** (ò oberta)",
+    "**perillós** (ó tancada)",
+    "**pròxim** (ò oberta)"
+   ]
+  },
+  {
+   "id": "v24-e3",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa amb la **vocal** adequada.",
+   "text": "Copieu en una cart___lina el r___tol i l'___squema del capít___l dedicat a les m___ntanyes.",
+   "answers": [
+    [
+     "o"
+    ],
+    [
+     "è"
+    ],
+    [
+     "e"
+    ],
+    [
+     "o"
+    ],
+    [
+     "u"
+    ]
+   ],
+   "hint": "_cartolina, rètol, esquema, capítol, muntanyes_ (compte amb l'accent de _rètol_).",
+   "solution": [
+    "cart**o**lina",
+    "r**è**tol",
+    "l'**e**squema",
+    "capít**o**l",
+    "m**u**ntanyes"
+   ]
+  },
+  {
+   "id": "v24-e4",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa amb la **vocal** adequada.",
+   "text": "La r___splendor del foc indica que ___ncara no han s___focat l'incendi. · Van s___rgir problemes en m___ntar l'ord___nador.",
+   "answers": [
+    [
+     "e"
+    ],
+    [
+     "e"
+    ],
+    [
+     "u"
+    ],
+    [
+     "o"
+    ],
+    [
+     "u"
+    ],
+    [
+     "i"
+    ]
+   ],
+   "hint": "_resplendor, encara, sufocat, sorgir, muntar, ordinador_.",
+   "solution": [
+    "r**e**splendor",
+    "**e**ncara",
+    "s**u**focat",
+    "s**o**rgir",
+    "m**u**ntar",
+    "ord**i**nador"
+   ]
+  },
+  {
+   "id": "v24-e5",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Completa aquestes paraules amb la vocal adequada (**em-, en-, es-** mai amb **a**!).",
+   "text": "___stendre · ___smorzar · ___mbut · g___gant · s___ncer · ___mbulància · b___tifarra · J___sep · ___fegar",
+   "answers": [
+    [
+     "e"
+    ],
+    [
+     "e"
+    ],
+    [
+     "e"
+    ],
+    [
+     "e"
+    ],
+    [
+     "e"
+    ],
+    [
+     "a"
+    ],
+    [
+     "o"
+    ],
+    [
+     "o"
+    ],
+    [
+     "o"
+    ]
+   ],
+   "hint": "Compte: _ambulància_ sí que porta **a** (com en castellà).",
+   "solution": [
+    "**e**stendre, **e**smorzar, **e**mbut, g**e**gant, s**e**ncer",
+    "**a**mbulància (com _ambulancia_)",
+    "b**o**tifarra, J**o**sep, **o**fegar"
+   ]
+  },
+  {
+   "id": "v24-e6",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Corregix les paraules mal escrites: _No li cal aubrir el meló; per l'aulor sap si és de calitat._",
+   "text": "aubrir → ___ · aulor → ___ · calitat → ___",
+   "answers": [
+    [
+     "obrir"
+    ],
+    [
+     "olor"
+    ],
+    [
+     "qualitat"
+    ]
+   ],
+   "hint": "_obrir_ i _olor_ amb **o**; _qualitat_ amb **qu**.",
+   "solution": [
+    "aubrir → **obrir**",
+    "aulor → **olor**",
+    "calitat → **qualitat**"
+   ]
+  },
+  {
+   "id": "v24-e7",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Corregix: _És absurde pensar que es puga amportar una cantitat d'aspinacs tan gran per coranta euros._",
+   "text": "absurde → ___ · amportar → ___ · cantitat → ___ · aspinacs → ___ · coranta → ___",
+   "answers": [
+    [
+     "absurd"
+    ],
+    [
+     "emportar"
+    ],
+    [
+     "quantitat"
+    ],
+    [
+     "espinacs"
+    ],
+    [
+     "quaranta"
+    ]
+   ],
+   "hint": "Mai _a_ en **em-, es-**. I _quantitat, quaranta_ amb **qua-**.",
+   "solution": [
+    "**absurd**",
+    "**emportar**",
+    "**quantitat**",
+    "**espinacs**",
+    "**quaranta**"
+   ]
+  },
+  {
+   "id": "v24-e8",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Escriu la paraula de cada definició (tens les consonants com a pista).",
+   "text": "Llevar els pèls de la barba (F T R) → ___ · Reunió que delibera i pren acords (S S M B L) → ___ · Ocultació del Sol o de la Lluna (C L P S) → ___ · Dany en un vehicle (V R) → ___ · Estri per a escriure de traç gros (R T L D R) → ___",
+   "answers": [
+    [
+     "afaitar"
+    ],
+    [
+     "assemblea"
+    ],
+    [
+     "eclipsi"
+    ],
+    [
+     "avaria"
+    ],
+    [
+     "retolador"
+    ]
+   ],
+   "hint": "Són paraules amb **divergència vocàlica** respecte al castellà: compte amb la primera vocal.",
+   "solution": [
+    "**afaitar**",
+    "**assemblea**",
+    "**eclipsi**",
+    "**avaria**",
+    "**retolador**"
+   ]
+  },
+  {
+   "id": "v24-e9",
+   "type": "match",
+   "level": 2,
+   "prompt": "Uneix cada paraula castellana amb la valenciana (totes canvien alguna vocal!).",
+   "pairs": [
+    [
+     "aturdido",
+     "atordit"
+    ],
+    [
+     "tormento",
+     "turment"
+    ],
+    [
+     "enfermera",
+     "infermera"
+    ],
+    [
+     "pluma",
+     "ploma"
+    ],
+    [
+     "bofetada",
+     "bufetada"
+    ],
+    [
+     "estornudo",
+     "esternut"
+    ]
+   ],
+   "hint": "Pensa en la paraula valenciana i compara les vocals.",
+   "solution": [
+    "aturdido → **atordit**",
+    "tormento → **turment**",
+    "enfermera → **infermera**",
+    "pluma → **ploma**",
+    "bofetada → **bufetada**",
+    "estornudo → **esternut**"
+   ]
+  },
+  {
+   "id": "v24-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 5,
+   "prompt": "✍️ En el teu folio, escriu un text breu (4-5 línies) sobre un viatge que hages fet usant almenys **6 paraules** de les **divergències vocàliques** (_muntanya, esmorzar, capítol, línia, assemblea, cartolina, brúixola…_). Subratlla-les.",
+   "checklist": [
+    "Hi ha almenys **6 paraules** amb divergència vocàlica.",
+    "Estan **subratllades**.",
+    "Estan **ben escrites** (repassa-les amb la llista del tema).",
+    "No has escrit _a_ en paraules que comencen per **em-, en-, es-, eix-**."
+   ],
+   "model": [
+    "L'estiu passat vaig anar a la muntanya amb la meua família. Vam esmorzar botifarra i, amb una brúixola, vam seguir la línia del camí. Al final, vaig escriure un capítol del meu diari en una cartolina."
+   ],
+   "hint": "Primer tria les paraules i després inventa la història.",
+   "solution": [
+    "Exemple: _…la **muntanya**… vam **esmorzar** **botifarra**… una **brúixola**… la **línia**… un **capítol**… una **cartolina**._"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "Quants sons vocàlics tònics té el valencià?",
+   "options": [
+    "set",
+    "cinc",
+    "sis",
+    "huit"
+   ],
+   "answer": 0,
+   "why": "Set sons i cinc grafies."
+  },
+  {
+   "q": "En posició **àtona**, la _e_ i la _o_ es pronuncien…",
+   "options": [
+    "sempre tancades",
+    "sempre obertes",
+    "com en castellà",
+    "mudes"
+   ],
+   "answer": 0,
+   "why": "Àtones: sempre tancades."
+  },
+  {
+   "q": "L'accent **`** sobre la _e_ indica…",
+   "options": [
+    "e oberta",
+    "e tancada",
+    "e àtona",
+    "que és un nom"
+   ],
+   "answer": 0,
+   "why": "Accent obert → so obert."
+  },
+  {
+   "q": "Quina paraula està ben escrita?",
+   "options": [
+    "muntanya",
+    "montanya",
+    "muntaña",
+    "montaña"
+   ],
+   "answer": 0,
+   "why": "En valencià: **muntanya** (amb u)."
+  },
+  {
+   "q": "Quina paraula està ben escrita?",
+   "options": [
+    "esperar",
+    "asperar",
+    "ésperar",
+    "espearar"
+   ],
+   "answer": 0,
+   "why": "Les paraules en **es-** mai no s'escriuen amb _a_."
+  },
+  {
+   "q": "Quina és la forma correcta?",
+   "options": [
+    "Josep",
+    "Jusep",
+    "Josèp",
+    "Jusèp"
+   ],
+   "answer": 0,
+   "why": "_Jusep_ és una confusió per pronúncia poc acurada."
+  },
+  {
+   "q": "_Assemblea_ s'escriu amb…",
+   "options": [
+    "e (com assemblea)",
+    "a (com asamblea)",
+    "i",
+    "o"
+   ],
+   "answer": 0,
+   "why": "És una divergència vocàlica: **assemblea**."
+  },
+  {
+   "q": "Quina paraula porta accent **tancat**?",
+   "options": [
+    "caixó",
+    "mòbil",
+    "cafè",
+    "memòria"
+   ],
+   "answer": 0,
+   "why": "_caixó_: ó tancada."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Com sé si una e és oberta o tancada?",
+   "a": "Escolta com la pronuncies en valencià: _mel_ (oberta, boca més oberta) i _gens_ (tancada). Quan la paraula porta accent, l'accent t'ho diu: **è** oberta, **é** tancada."
+  },
+  {
+   "q": "Per què en valencià hi ha dos accents?",
+   "a": "Perquè la _e_ i la _o_ tenen dos sons. L'**obert ( ` )** i el **tancat ( ´ )** indiquen quin so tenen."
+  },
+  {
+   "q": "_Ambulància_ no comença per _em-_?",
+   "a": "No: s'escriu **ambulància**, amb _a_, igual que en castellà. La regla de no escriure _a_ és per a les paraules que **han de començar** per _em-, en-, es-, eix-_ (_embut, entendre, estirar, eixam_)."
+  }
+ ]
+}

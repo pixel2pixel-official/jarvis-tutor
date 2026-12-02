@@ -1,0 +1,434 @@
+{
+ "id": "val-t1-1-cos",
+ "subject": "valenciano",
+ "unit": "Tema 1 · Vocabulari",
+ "order": 11,
+ "title": "Vocabulari: les parts del cos",
+ "source": "Classroom · Vocabulari Unitat 1",
+ "intro": "¡Comencem el **Tema 1** de valencià! Primer, el **vocabulari de les parts del cos**. Te lo explico en valenciano con ayudas en castellano. 💪",
+ "steps": [
+  {
+   "title": "El cos humà",
+   "mood": "contento",
+   "svg": "<svg viewBox=\"-40 0 560 300\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\" font-size=\"13\">\n<g fill=\"#f08a24\" stroke=\"#fbf7ef\" stroke-width=\"2\">\n<rect x=\"230\" y=\"14\" width=\"60\" height=\"56\" rx=\"10\"/><rect x=\"250\" y=\"70\" width=\"20\" height=\"14\"/>\n<rect x=\"215\" y=\"84\" width=\"90\" height=\"100\" rx=\"6\"/>\n<rect x=\"183\" y=\"88\" width=\"28\" height=\"90\" rx=\"6\"/><rect x=\"309\" y=\"88\" width=\"28\" height=\"90\" rx=\"6\"/>\n<rect x=\"222\" y=\"184\" width=\"34\" height=\"96\" rx=\"6\"/><rect x=\"264\" y=\"184\" width=\"34\" height=\"96\" rx=\"6\"/></g>\n<g fill=\"#1b1917\"><rect x=\"243\" y=\"34\" width=\"10\" height=\"10\"/><rect x=\"267\" y=\"34\" width=\"10\" height=\"10\"/><rect x=\"250\" y=\"54\" width=\"20\" height=\"5\"/></g>\n<g stroke=\"#ffd88a\" stroke-width=\"1.5\"><line x1=\"290\" y1=\"26\" x2=\"360\" y2=\"20\"/><line x1=\"270\" y1=\"77\" x2=\"360\" y2=\"62\"/><line x1=\"300\" y1=\"100\" x2=\"360\" y2=\"100\"/><line x1=\"337\" y1=\"130\" x2=\"380\" y2=\"130\"/><line x1=\"337\" y1=\"172\" x2=\"380\" y2=\"172\"/><line x1=\"298\" y1=\"232\" x2=\"360\" y2=\"232\"/><line x1=\"298\" y1=\"275\" x2=\"360\" y2=\"275\"/>\n<line x1=\"230\" y1=\"26\" x2=\"160\" y2=\"20\"/><line x1=\"230\" y1=\"110\" x2=\"150\" y2=\"100\"/><line x1=\"230\" y1=\"160\" x2=\"150\" y2=\"150\"/><line x1=\"183\" y1=\"133\" x2=\"130\" y2=\"126\"/><line x1=\"225\" y1=\"190\" x2=\"150\" y2=\"196\"/><line x1=\"222\" y1=\"210\" x2=\"150\" y2=\"234\"/></g>\n<g fill=\"#fbf7ef\"><text x=\"365\" y=\"24\">el cap</text><text x=\"365\" y=\"66\">el coll</text><text x=\"365\" y=\"104\">el muscle</text><text x=\"385\" y=\"134\">el colze</text><text x=\"385\" y=\"176\">la mà · el canell</text><text x=\"365\" y=\"236\">el genoll</text><text x=\"365\" y=\"279\">el turmell · el peu</text></g>\n<g fill=\"#fbf7ef\" text-anchor=\"end\"><text x=\"155\" y=\"24\">els cabells</text><text x=\"145\" y=\"104\">el pit</text><text x=\"145\" y=\"154\">la panxa · el melic</text><text x=\"125\" y=\"130\">el braç</text><text x=\"145\" y=\"200\">el maluc</text><text x=\"145\" y=\"238\">la cuixa · la cama</text></g></svg>",
+   "say": "Mira el dibujo: cada parte del cuerpo con su nombre en valenciano. ¡Señálalas en tu propio cuerpo mientras las lees! 👆",
+   "body": "Aprendrem com es diuen en valencià les **parts del cos**. Fixa't bé en l'**article** (el, la, els, les): ens diu si la paraula és **masculina** o **femenina**.\n> Consell: digues cada paraula en veu alta i assenyala la part del cos. Així es recorden molt millor!"
+  },
+  {
+   "title": "El cap i el tronc",
+   "mood": "pensativo",
+   "say": "Ojo con **la panxa** (con x) y **el melic** (ombligo).",
+   "body": "- **el cap** → la cabeza\n- **els cabells** → el pelo, los cabellos\n- **el coll** → el cuello\n- **la gola** → la garganta\n- **els muscles / les espatles** → los hombros\n- **el pit** → el pecho\n- **l'esquena** → la espalda\n- **la panxa** → la barriga, la panza\n- **el melic** → el ombligo\n- **el maluc** → la cadera"
+  },
+  {
+   "title": "Els braços i les mans",
+   "mood": "decidido",
+   "say": "**Dits** son los **dedos** (¡no los dientes!). Es un error muy común. 😉",
+   "body": "- **el braç** → el brazo (plural: **els braços**)\n- **el colze** → el codo\n- **el canell** → la muñeca\n- **la mà** → la mano (plural: **les mans**)\n- **els dits** → los dedos\n> Compte! **Dits** són els dedos de la mà o del peu, no les dents."
+  },
+  {
+   "title": "Les cames i els peus",
+   "mood": "contento",
+   "say": "Y **la cama** en valenciano es la **pierna**. ¡No tiene nada que ver con la cama de dormir! 🛏️😂",
+   "body": "- **la cama** → la pierna\n- **la cuixa** → el muslo\n- **el genoll** → la rodilla\n- **el turmell** → el tobillo\n- **el peu** → el pie (plural: **els peus**)\n> **Fals amic**: en valencià, el llit és on dormim; **la cama** és la pierna."
+  },
+  {
+   "title": "Les dents: atenció al gènere!",
+   "mood": "sorprendido",
+   "say": "En castellano es *el diente*, pero en valenciano es **la dent**. ¡Femenino!",
+   "body": "- **la dent** → el diente · **les dents** → los dientes\n> En valencià **dent** és **femenina**: _la dent_, _una dent_, _les dents blanques_.\n= _M'han tret **una** dent **corcada**._"
+  },
+  {
+   "title": "Resum",
+   "mood": "riendo",
+   "say": "¡Vocabulario listo! A practicar. 🧠",
+   "body": "- Cap i tronc: **cap, cabells, coll, gola, muscles/espatles, pit, esquena, panxa, melic, maluc**.\n- Braços: **braç, colze, canell, mà, dits**.\n- Cames: **cama, cuixa, genoll, turmell, peu**.\n- **la dent / les dents** (femení).\n> Recorda: _cama_ = pierna, _dits_ = dedos."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "v11-e1",
+   "type": "match",
+   "level": 1,
+   "prompt": "Uneix cada paraula en valencià amb la seua traducció.",
+   "pairs": [
+    [
+     "el genoll",
+     "la rodilla"
+    ],
+    [
+     "el turmell",
+     "el tobillo"
+    ],
+    [
+     "el colze",
+     "el codo"
+    ],
+    [
+     "el canell",
+     "la muñeca"
+    ],
+    [
+     "el maluc",
+     "la cadera"
+    ],
+    [
+     "el melic",
+     "el ombligo"
+    ]
+   ],
+   "hint": "Pensa en el dibujo del cuerpo: _colze_ es la articulación del brazo; _canell_, la de la mano.",
+   "solution": [
+    "genoll → **rodilla**",
+    "turmell → **tobillo**",
+    "colze → **codo**",
+    "canell → **muñeca**",
+    "maluc → **cadera**",
+    "melic → **ombligo**"
+   ]
+  },
+  {
+   "id": "v11-e2",
+   "type": "match",
+   "level": 1,
+   "prompt": "Uneix cada paraula amb la seua traducció.",
+   "pairs": [
+    [
+     "la cama",
+     "la pierna"
+    ],
+    [
+     "la cuixa",
+     "el muslo"
+    ],
+    [
+     "els dits",
+     "los dedos"
+    ],
+    [
+     "l'esquena",
+     "la espalda"
+    ],
+    [
+     "la gola",
+     "la garganta"
+    ],
+    [
+     "el pit",
+     "el pecho"
+    ]
+   ],
+   "hint": "Compte amb els falsos amics: _cama_ no és _cama_ de dormir.",
+   "solution": [
+    "cama → **pierna**",
+    "cuixa → **muslo**",
+    "dits → **dedos**",
+    "esquena → **espalda**",
+    "gola → **garganta**",
+    "pit → **pecho**"
+   ]
+  },
+  {
+   "id": "v11-e3",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Escriu la paraula en valencià (amb l'article que hi ha).",
+   "text": "el ___ (cuello) · la ___ (barriga) · el ___ (pie) · el ___ (cabeza)",
+   "answers": [
+    [
+     "coll"
+    ],
+    [
+     "panxa"
+    ],
+    [
+     "peu"
+    ],
+    [
+     "cap"
+    ]
+   ],
+   "hint": "_Panxa_ s'escriu amb **x**.",
+   "solution": [
+    "el **coll**",
+    "la **panxa** (amb x)",
+    "el **peu**",
+    "el **cap**"
+   ]
+  },
+  {
+   "id": "v11-e4",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Què vol dir **els dits**?",
+   "options": [
+    "los dedos",
+    "los dientes",
+    "los codos",
+    "los hombros"
+   ],
+   "answer": 0,
+   "hint": "Tenim cinc en cada mà. 🖐️",
+   "solution": [
+    "**Dits** = dedos.",
+    "Los dientes en valencià són **les dents**."
+   ]
+  },
+  {
+   "id": "v11-e5",
+   "type": "choice",
+   "level": 2,
+   "prompt": "Quina forma és correcta?",
+   "options": [
+    "Em fa mal una dent.",
+    "Em fa mal un dent.",
+    "Em fa mal el dent.",
+    "Em fa mal un dit dent."
+   ],
+   "answer": 0,
+   "hint": "En valencià, _dent_ és **femenina**.",
+   "why": "_Dent_ és femenina en valencià: **la dent, una dent**.",
+   "solution": [
+    "_Dent_ és **femenina**: _una dent_, _la dent_.",
+    "Correcta: _Em fa mal **una** dent._"
+   ]
+  },
+  {
+   "id": "v11-e6",
+   "type": "classify",
+   "level": 2,
+   "prompt": "On està cada part del cos?",
+   "groups": [
+    {
+     "name": "Cap i tronc",
+     "items": [
+      "el coll",
+      "l'esquena",
+      "el pit",
+      "el melic"
+     ]
+    },
+    {
+     "name": "Braços i mans",
+     "items": [
+      "el colze",
+      "el canell",
+      "els dits"
+     ]
+    },
+    {
+     "name": "Cames i peus",
+     "items": [
+      "el genoll",
+      "la cuixa",
+      "el turmell"
+     ]
+    }
+   ],
+   "hint": "Si dubtes, assenyala-la en el teu cos. 😄",
+   "solution": [
+    "**Cap i tronc**: coll, esquena, pit, melic.",
+    "**Braços i mans**: colze, canell, dits.",
+    "**Cames i peus**: genoll, cuixa, turmell."
+   ]
+  },
+  {
+   "id": "v11-e7",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Completa amb la part del cos adequada.",
+   "text": "Em vaig torçar el ___ jugant a futbol i ara no puc caminar. · Porta el rellotge al ___ esquerre. · M'he tallat els cabells i ara tinc el ___ fred.",
+   "answers": [
+    [
+     "turmell",
+     "peu",
+     "genoll"
+    ],
+    [
+     "canell"
+    ],
+    [
+     "coll"
+    ]
+   ],
+   "hint": "1. Una articulació del peu (o de la cama). 2. On es porta el rellotge. 3. Entre el cap i el tronc.",
+   "solution": [
+    "_Em vaig torçar el **turmell**_ (també valdria _peu_ o _genoll_).",
+    "_Porta el rellotge al **canell** esquerre._",
+    "_Ara tinc el **coll** fred._"
+   ]
+  },
+  {
+   "id": "v11-e8",
+   "type": "choice",
+   "level": 2,
+   "prompt": "En valencià, **la cama** és…",
+   "options": [
+    "la pierna",
+    "la cama para dormir",
+    "la cadera",
+    "el muslo"
+   ],
+   "answer": 0,
+   "hint": "És un **fals amic**.",
+   "solution": [
+    "**La cama** = la pierna.",
+    "La cama per a dormir és **el llit**."
+   ]
+  },
+  {
+   "id": "v11-e9",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Escriu el **plural**.",
+   "text": "el braç → els ___ · la mà → les ___ · el peu → els ___ · la dent → les ___",
+   "answers": [
+    [
+     "braços"
+    ],
+    [
+     "mans"
+    ],
+    [
+     "peus"
+    ],
+    [
+     "dents"
+    ]
+   ],
+   "hint": "_Braç_ acaba en **-ç** → afig **-os**. _Mà_ acaba en vocal tònica → afig **-ns**.",
+   "solution": [
+    "braç → **braços**",
+    "mà → **mans**",
+    "peu → **peus**",
+    "dent → **dents**"
+   ]
+  },
+  {
+   "id": "v11-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 5,
+   "prompt": "✍️ En el teu folio, dibuixa una persona i escriu **10 parts del cos** amb el seu article (el, la, els, les).",
+   "checklist": [
+    "Hi ha **10 parts del cos** diferents.",
+    "Cada paraula porta el seu **article** correcte.",
+    "Has escrit **la dent** (femení) si l'has posada.",
+    "_Panxa_ amb **x** i _braç_ amb **ç**.",
+    "Totes estan ben escrites (repassa-les amb la llista)."
+   ],
+   "model": [
+    "el cap, els cabells, el coll, el pit, la panxa, el braç, la mà, els dits, la cama, el peu"
+   ],
+   "hint": "Comença pel cap i baixa fins als peus.",
+   "solution": [
+    "Exemple: _el cap, els cabells, el coll, el pit, la panxa, el braç, la mà, els dits, la cama, el peu_."
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "**El genoll** és…",
+   "options": [
+    "la rodilla",
+    "el codo",
+    "el tobillo",
+    "la muñeca"
+   ],
+   "answer": 0,
+   "why": "Genoll = rodilla."
+  },
+  {
+   "q": "**El colze** és…",
+   "options": [
+    "el codo",
+    "el cuello",
+    "la cadera",
+    "el hombro"
+   ],
+   "answer": 0,
+   "why": "Colze = codo."
+  },
+  {
+   "q": "Com es diu *tobillo* en valencià?",
+   "options": [
+    "el turmell",
+    "el canell",
+    "el maluc",
+    "el melic"
+   ],
+   "answer": 0,
+   "why": "Tobillo = turmell. El canell és la muñeca."
+  },
+  {
+   "q": "Com es diu *hombros* en valencià?",
+   "options": [
+    "els muscles",
+    "els pits",
+    "els malucs",
+    "els colzes"
+   ],
+   "answer": 0,
+   "why": "Hombros = **muscles** o **espatles**."
+  },
+  {
+   "q": "**La cuixa** és…",
+   "options": [
+    "el muslo",
+    "la cadera",
+    "la espalda",
+    "la pierna"
+   ],
+   "answer": 0,
+   "why": "Cuixa = muslo; la cama = pierna."
+  },
+  {
+   "q": "Quina és correcta?",
+   "options": [
+    "les dents blanques",
+    "els dents blancs",
+    "el dent blanc",
+    "les dits blanques"
+   ],
+   "answer": 0,
+   "why": "_Dent_ és femenina: **les dents blanques**."
+  },
+  {
+   "q": "*Ombligo* en valencià és…",
+   "options": [
+    "el melic",
+    "el maluc",
+    "la panxa",
+    "el pit"
+   ],
+   "answer": 0,
+   "why": "Ombligo = melic."
+  },
+  {
+   "q": "*Espalda* en valencià és…",
+   "options": [
+    "l'esquena",
+    "l'espatla",
+    "el pit",
+    "la gola"
+   ],
+   "answer": 0,
+   "why": "Espalda = **esquena**. Les espatles són els hombros."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Muscles o espatles?",
+   "a": "Les dues formes són correctes per a dir _hombros_: **els muscles** o **les espatles**."
+  },
+  {
+   "q": "En els meus apunts posa _dits - dientes_. Està bé?",
+   "a": "No: **dits** són els **dedos**. Els dientes són **les dents** (femení). Corregix-ho en la teua llista!"
+  },
+  {
+   "q": "Per què és _la dent_ si en castellà és _el diente_?",
+   "a": "Algunes paraules canvien de gènere entre el castellà i el valencià: _la dent_, _la suor_, _les postres_… Ho veuràs també en el tema del nom."
+  }
+ ]
+}

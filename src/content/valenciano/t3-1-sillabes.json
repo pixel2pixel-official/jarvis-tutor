@@ -1,0 +1,421 @@
+{
+ "id": "val-t3-1-sillabes",
+ "subject": "valenciano",
+ "unit": "Tema 3 · Ortografia",
+ "order": 31,
+ "title": "La separació sil·làbica",
+ "source": "Apunts de classe · Ortografia Tema 3",
+ "intro": "**Tema 3**: la **separació sil·làbica** (cómo dividir las palabras en sílabas en valenciano). Está sacado de tus apuntes de clase. ✂️",
+ "steps": [
+  {
+   "title": "Les síl·labes",
+   "mood": "contento",
+   "svg": "<svg viewBox=\"0 0 540 150\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\">\n<g fill=\"#f08a24\" stroke=\"#fbf7ef\" stroke-width=\"2\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"46\" rx=\"6\"/><rect x=\"96\" y=\"20\" width=\"70\" height=\"46\" rx=\"6\"/></g>\n<g fill=\"#fff\" font-size=\"24\" text-anchor=\"middle\"><text x=\"55\" y=\"52\">ter</text><text x=\"131\" y=\"52\">ra</text></g>\n<g fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"><rect x=\"200\" y=\"20\" width=\"80\" height=\"46\" rx=\"6\"/><rect x=\"286\" y=\"20\" width=\"70\" height=\"46\" rx=\"6\"/></g>\n<g fill=\"#fbf7ef\" font-size=\"24\" text-anchor=\"middle\"><text x=\"240\" y=\"52\">ciu</text><text x=\"321\" y=\"52\">tat</text></g>\n<g fill=\"none\" stroke=\"#ffd88a\" stroke-width=\"2\"><rect x=\"390\" y=\"20\" width=\"44\" height=\"46\" rx=\"6\"/><rect x=\"440\" y=\"20\" width=\"36\" height=\"46\" rx=\"6\"/><rect x=\"482\" y=\"20\" width=\"50\" height=\"46\" rx=\"6\"/></g>\n<g fill=\"#ffd88a\" font-size=\"22\" text-anchor=\"middle\"><text x=\"412\" y=\"52\">te</text><text x=\"458\" y=\"52\">a</text><text x=\"507\" y=\"52\">tre</text></g>\n<g fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\"><text x=\"93\" y=\"96\">dígraf rr: es separa</text><text x=\"278\" y=\"96\">diftong: no es separa</text><text x=\"461\" y=\"96\">hiat: es separa</text></g></svg>",
+   "say": "Separar sílabas es como cortar una barra de pan en trozos. 🥖 ¡Pero hay reglas!",
+   "body": "Una **síl·laba** és cada grup de sons que pronunciem d'un sol cop. Cada síl·laba té **una vocal** (o un diftong) com a nucli.\nPer a separar bé les síl·labes en valencià hem de conéixer quatre coses: els **dígrafs**, els **diftongs**, els **hiats** i unes **excepcions**.\n> Separem les síl·labes amb un **guionet**: _ter-ra_, _ciu-tat_, _te-a-tre_."
+  },
+  {
+   "title": "1. Els dígrafs",
+   "mood": "decidido",
+   "say": "Un **dígrafo** son dos letras que suenan como una. Casi todos **se separan**… ¡menos **ig, ll, ny**!",
+   "body": "Un **dígraf** són **dues lletres** que representen **un sol so**.\nEs **separen** tots els dígrafs **excepte**: **ig, ll, ny** (i tampoc no es separen **qu** i **gu**).\n- Es separen: _ter-ra_, _pas-sar_, _pis-ci-na_, _il-lu-si-ó_, _dot-ze_, _fet-ge_, _cot-xe_, _cai-xa_\n- **No** es separen: _ca-**ll**a_, _ca-**ny**a_, _ma**ig**_, _**qu**i-lo_, _**gu**i-tar-ra_"
+  },
+  {
+   "title": "2. Els diftongs creixents",
+   "mood": "pensativo",
+   "say": "**Diftongo** = dos vocales en la **misma** sílaba. Los crecientes van con **gu/qu + u** que **suena**.",
+   "body": "Un **diftong** són **dues vocals seguides** que estan en la **mateixa síl·laba**.\nEls **diftongs creixents** es formen amb **g / q + u + vocal**, quan la **u es pronuncia**:\n- **gu / qu + a, o**: _**qua**-tre_, _**guar**-dar_, _**quo**-ta_\n- **gü / qü + e, i** (amb dièresi): _ai-**gües**_, _pin-**güí**_, _**qües**-ti-ó_\n> Si la **u no es pronuncia** (_que, qui, gue, gui_), no és diftong: és un **dígraf** (_**qui**-lo_, _**gui**-tar-ra_)."
+  },
+  {
+   "title": "3. Els diftongs decreixents",
+   "mood": "contento",
+   "say": "Los decrecientes acaban en **i** o **u**: _ciu-tat, rei-na, boi-ra_.",
+   "body": "Els **diftongs decreixents** es formen amb **una vocal qualsevol** + **i** o **u** com a segona vocal:\n= _**ciu**-tat_ · _**rei**-na_ · _**boi**-ra_ · _pa-**lau**_ · _**cau**-sa_\n> La segona vocal (**i**, **u**) queda en la mateixa síl·laba que la primera."
+  },
+  {
+   "title": "4. Els hiats",
+   "mood": "sorprendido",
+   "say": "**Hiato** = dos vocales juntas pero en sílabas **distintas**. ¡Se separan!",
+   "body": "Un **hiat** són **dues vocals seguides** que estan escrites juntes però es **separen** en **diferents síl·labes**.\nPassa quan la primera vocal és qualsevol vocal i la segona és **a, e, o** (o quan hi ha dièresi o accent que trenca el diftong):\n= _**te-a**-tre_ · _**po-e**-ma_ · _ex-cur-**si-ó**_ · _ra-**ó**_ · _pa-**ís**_ · _ve-**ï**-na_"
+  },
+  {
+   "title": "Excepció: la i i la u semiconsonants",
+   "mood": "guinando",
+   "say": "Al **principio** de palabra o **entre vocales**, la **i/u** se comportan como consonantes. 😮",
+   "body": "La **i** i la **u** **semiconsonants** formen diftong creixent amb la vocal que les seguix:\n- A **principi de paraula**: _**io**-gurt_, _**io**-de_, _**ian**-qui_\n- **Entre vocals**: _jo-**ia**_, _no-**ia**_, _ma-**io**-ne-sa_, _cre-**uen**_\n> En aquests casos la **i** o la **u** van amb la vocal **següent**."
+  },
+  {
+   "title": "Resum",
+   "mood": "riendo",
+   "say": "¡Ya sabes separar sílabas como una experta! ✂️",
+   "body": "- **Dígrafs**: es separen (_ter-ra, pas-sar, cot-xe, dot-ze_) excepte **ig, ll, ny** (i _qu, gu_).\n- **Diftongs creixents**: **gu/qu + a, o** i **gü/qü + e, i** (_qua-tre, ai-gües_).\n- **Diftongs decreixents**: vocal + **i/u** (_ciu-tat, rei-na_).\n- **Hiats**: es separen (_te-a-tre, po-e-ma_).\n- **Excepció**: **i/u** a principi de paraula o entre vocals → amb la vocal següent (_io-gurt, jo-ia_)."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "v31-e1",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Separa en síl·labes amb **guionets** (-). Són dígrafs que **es separen**.",
+   "text": "terra → ___ · passar → ___ · cotxe → ___ · dotze → ___",
+   "answers": [
+    [
+     "ter-ra"
+    ],
+    [
+     "pas-sar"
+    ],
+    [
+     "cot-xe"
+    ],
+    [
+     "dot-ze"
+    ]
+   ],
+   "hint": "rr, ss, tx, tz → una lletra a cada síl·laba.",
+   "solution": [
+    "**ter-ra**",
+    "**pas-sar**",
+    "**cot-xe**",
+    "**dot-ze**"
+   ]
+  },
+  {
+   "id": "v31-e2",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Separa en síl·labes. Compte: aquests dígrafs **no es separen**!",
+   "text": "canya → ___ · calla → ___ · quilo → ___ · guitarra → ___",
+   "answers": [
+    [
+     "ca-nya"
+    ],
+    [
+     "ca-lla"
+    ],
+    [
+     "qui-lo"
+    ],
+    [
+     "gui-tar-ra"
+    ]
+   ],
+   "hint": "**ny**, **ll**, **qu** i **gu** van junts. Però el **rr** de _guitarra_ sí que es separa.",
+   "solution": [
+    "**ca-nya**",
+    "**ca-lla**",
+    "**qui-lo**",
+    "**gui-tar-ra** (ll, ny, qu, gu junts; rr separat)"
+   ]
+  },
+  {
+   "id": "v31-e3",
+   "type": "classify",
+   "level": 2,
+   "prompt": "Aquest dígraf **es separa** o **no es separa**?",
+   "groups": [
+    {
+     "name": "Es separa",
+     "items": [
+      "rr",
+      "ss",
+      "l·l",
+      "tz",
+      "tx",
+      "sc"
+     ]
+    },
+    {
+     "name": "No es separa",
+     "items": [
+      "ll",
+      "ny",
+      "ig",
+      "qu",
+      "gu"
+     ]
+    }
+   ],
+   "hint": "Recorda l'excepció dels teus apunts: **ig, ll, ny** (i qu, gu).",
+   "solution": [
+    "**Es separen**: rr, ss, l·l, tz, tx, sc.",
+    "**No es separen**: ll, ny, ig, qu, gu."
+   ]
+  },
+  {
+   "id": "v31-e4",
+   "type": "classify",
+   "level": 2,
+   "prompt": "Diftong **creixent**, **decreixent** o **hiat**?",
+   "groups": [
+    {
+     "name": "Diftong creixent",
+     "items": [
+      "quatre",
+      "aigües",
+      "pingüí"
+     ]
+    },
+    {
+     "name": "Diftong decreixent",
+     "items": [
+      "ciutat",
+      "reina",
+      "boira"
+     ]
+    },
+    {
+     "name": "Hiat",
+     "items": [
+      "teatre",
+      "poema",
+      "país"
+     ]
+    }
+   ],
+   "hint": "Creixent: **gu/qu + vocal**. Decreixent: vocal + **i/u**. Hiat: les vocals es **separen**.",
+   "solution": [
+    "**Creixents**: qua-tre, ai-gües, pin-güí.",
+    "**Decreixents**: ciu-tat, rei-na, boi-ra.",
+    "**Hiats**: te-a-tre, po-e-ma, pa-ís."
+   ]
+  },
+  {
+   "id": "v31-e5",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Separa en síl·labes (**diftongs**: no es separen!).",
+   "text": "ciutat → ___ · quatre → ___ · reina → ___ · boira → ___",
+   "answers": [
+    [
+     "ciu-tat"
+    ],
+    [
+     "qua-tre"
+    ],
+    [
+     "rei-na"
+    ],
+    [
+     "boi-ra"
+    ]
+   ],
+   "hint": "Les dues vocals del diftong van **juntes**.",
+   "solution": [
+    "**ciu-tat**",
+    "**qua-tre**",
+    "**rei-na**",
+    "**boi-ra**"
+   ]
+  },
+  {
+   "id": "v31-e6",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Separa en síl·labes (**hiats**: sí que es separen!).",
+   "text": "teatre → ___ · poema → ___ · excursió → ___",
+   "answers": [
+    [
+     "te-a-tre"
+    ],
+    [
+     "po-e-ma"
+    ],
+    [
+     "ex-cur-si-ó"
+    ]
+   ],
+   "hint": "Cada vocal del hiat va en una síl·laba diferent. _Excursió_ té quatre síl·labes.",
+   "solution": [
+    "**te-a-tre**",
+    "**po-e-ma**",
+    "**ex-cur-si-ó**"
+   ]
+  },
+  {
+   "id": "v31-e7",
+   "type": "choice",
+   "level": 2,
+   "prompt": "Com se separa **iogurt**?",
+   "options": [
+    "io-gurt",
+    "i-o-gurt",
+    "iog-urt",
+    "io-gu-rt"
+   ],
+   "answer": 0,
+   "hint": "La **i** a principi de paraula és **semiconsonant**.",
+   "solution": [
+    "La _i_ inicial fa de consonant i va amb la vocal següent: **io-gurt** ✓"
+   ]
+  },
+  {
+   "id": "v31-e8",
+   "type": "choice",
+   "level": 2,
+   "prompt": "En _guitarra_, el grup **gu** és…",
+   "options": [
+    "un dígraf (la u no es pronuncia)",
+    "un diftong creixent",
+    "un hiat",
+    "un diftong decreixent"
+   ],
+   "answer": 0,
+   "hint": "Sona la **u** en _guitarra_?",
+   "solution": [
+    "En _guitarra_ la **u** no sona → **gu** és un **dígraf** ✓",
+    "En _aigües_ sí que sona (amb dièresi) → diftong creixent."
+   ]
+  },
+  {
+   "id": "v31-e9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quantes síl·labes té **aigües**?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 0,
+   "hint": "_ai_ és un diftong decreixent i _gües_ un diftong creixent.",
+   "solution": [
+    "**ai-gües** → 2 síl·labes ✓"
+   ]
+  },
+  {
+   "id": "v31-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 6,
+   "prompt": "✍️ En el teu folio, separa en síl·labes aquestes paraules i escriu al costat si hi ha **dígraf**, **diftong creixent**, **diftong decreixent**, **hiat** o **i/u semiconsonant**: _carrer, quatre, rei, poeta, joia, cotxe, aigua, peix_.",
+   "checklist": [
+    "Totes estan separades amb **guionets**.",
+    "_car-rer_ i _cot-xe_: dígrafs **separats**.",
+    "_qua-tre_ i _ai-gua_: diftongs (no es separen).",
+    "_po-e-ta_: **hiat** separat.",
+    "_jo-ia_: la **i** va amb la vocal següent."
+   ],
+   "model": [
+    "car-rer (dígraf rr)",
+    "qua-tre (diftong creixent)",
+    "rei (diftong decreixent)",
+    "po-e-ta (hiat)",
+    "jo-ia (i semiconsonant)",
+    "cot-xe (dígraf tx)",
+    "ai-gua (diftongs decreixent i creixent)",
+    "peix (diftong decreixent)"
+   ],
+   "hint": "Mira les vocals que van juntes i decidix si són diftong o hiat.",
+   "solution": [
+    "car-rer · qua-tre · rei · po-e-ta · jo-ia · cot-xe · ai-gua · peix"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "Un **dígraf** és…",
+   "options": [
+    "dues lletres que representen un sol so",
+    "dues vocals en la mateixa síl·laba",
+    "dues vocals en síl·labes diferents",
+    "una lletra amb accent"
+   ],
+   "answer": 0,
+   "why": "Ex.: _rr, ss, ll, ny_."
+  },
+  {
+   "q": "Quins dígrafs **no** es separen?",
+   "options": [
+    "ig, ll, ny",
+    "rr, ss, tx",
+    "tz, l·l, sc",
+    "tots es separen"
+   ],
+   "answer": 0,
+   "why": "Excepció dels apunts: **ig, ll, ny**."
+  },
+  {
+   "q": "Com se separa _cotxe_?",
+   "options": [
+    "cot-xe",
+    "co-txe",
+    "cotx-e",
+    "c-otxe"
+   ],
+   "answer": 0,
+   "why": "El dígraf **tx** es separa."
+  },
+  {
+   "q": "Un **diftong** són…",
+   "options": [
+    "dues vocals seguides en la mateixa síl·laba",
+    "dues vocals en síl·labes diferents",
+    "dues consonants iguals",
+    "una vocal amb dièresi"
+   ],
+   "answer": 0,
+   "why": "_ciu-tat_, _rei-na_."
+  },
+  {
+   "q": "_Quatre_ té un diftong…",
+   "options": [
+    "creixent",
+    "decreixent",
+    "no té diftong",
+    "hiat"
+   ],
+   "answer": 0,
+   "why": "**qu + a**, amb la u pronunciada."
+  },
+  {
+   "q": "_Te-a-tre_ té…",
+   "options": [
+    "un hiat",
+    "un diftong creixent",
+    "un dígraf",
+    "un diftong decreixent"
+   ],
+   "answer": 0,
+   "why": "La _e_ i la _a_ van en síl·labes diferents."
+  },
+  {
+   "q": "Com se separa _joia_?",
+   "options": [
+    "jo-ia",
+    "joi-a",
+    "j-oia",
+    "jo-i-a"
+   ],
+   "answer": 0,
+   "why": "La **i** entre vocals és semiconsonant i va amb la vocal següent."
+  },
+  {
+   "q": "Com se separa _canya_?",
+   "options": [
+    "ca-nya",
+    "can-ya",
+    "cany-a",
+    "c-anya"
+   ],
+   "answer": 0,
+   "why": "El dígraf **ny** no es separa."
+  }
+ ],
+ "faq": [
+  {
+   "q": "_Caixa_: es separa _cai-xa_ o _ca-ixa_?",
+   "a": "**cai-xa**. La _i_ forma diftong decreixent amb la _a_ (_cai_) i la _x_ va en la síl·laba següent."
+  },
+  {
+   "q": "Per què _aigües_ porta dièresi?",
+   "a": "La **dièresi** (¨) ens indica que la **u** es pronuncia: _ai-**gü**es_. Sense dièresi (_aigues_) no sonaria."
+  },
+  {
+   "q": "Com escric la separació en l'examen?",
+   "a": "Amb **guionets** entre síl·labes: _ter-ra_, _ciu-tat_, _te-a-tre_. I recorda conservar els accents i la dièresi."
+  }
+ ]
+}

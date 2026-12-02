@@ -1,0 +1,396 @@
+{
+ "id": "val-t1-4-puntuacio",
+ "subject": "valenciano",
+ "unit": "Tema 1 · Ortografia",
+ "order": 14,
+ "title": "Els signes de puntuació",
+ "source": "Llibre de valencià · pàg. 26-27",
+ "intro": "Ortografia del **Tema 1**: **els signes de puntuació** (pàg. 26 i 27). ¡Ojo: en valenciano las preguntas y exclamaciones **solo llevan el signo al final**!",
+ "steps": [
+  {
+   "title": "Per a què servixen?",
+   "mood": "contento",
+   "say": "Los signos de puntuación son como las señales de tráfico del texto. 🚦",
+   "body": "Els **signes de puntuació** són unes marques gràfiques que indiquen les **pauses** o l'**entonació** de les oracions d'un text. Són necessaris per a fer-ne comprensible el contingut i facilitar-ne la lectura."
+  },
+  {
+   "title": "La coma (,)",
+   "mood": "pensativo",
+   "say": "Regla de oro: **nunca** coma entre el sujeto y el verbo. ❌",
+   "body": "La **coma** indica una pausa menor. S'usa:\n- **a)** Per a separar els elements d'una **enumeració**: _Lig el text, identifica'n els determinants i classifica'ls._\n- **b)** Quan hi ha un **incís**: _He tret un deu, és a dir, que tinc un excel·lent._\n- **c)** Per a marcar un nom en **vocatiu** i el destinatari d'una carta: _Escolta, Helena, jo no vull eixir._ · _Benvolgut amic,_\n> **Mai** no es posa coma entre el **subjecte** i el **verb** d'una oració, ni entre el verb i els complements."
+  },
+  {
+   "title": "El punt i el punt i coma",
+   "mood": "decidido",
+   "say": "El punto y coma es una pausa **mediana**: más que la coma, menos que el punto.",
+   "body": "- El **punt (.)** indica el final d'una oració, d'un paràgraf o d'un text.\n- El **punt i coma (;)** indica una pausa més llarga que la de la coma i més curta que la del punt. S'usa:\n- per a separar elements d'una enumeració quan ja hi ha **comes** dins de cada element: _Concurs de poesia, Mireia Molins; d'escenografia, Assumpció Fuster; de cartells, Josep Roig._\n- per a separar dues oracions **relacionades pel sentit**: _No em trobava bé i no vaig anar al partit; en realitat, feia fred._"
+  },
+  {
+   "title": "Els dos punts i els punts suspensius",
+   "mood": "contento",
+   "say": "Los **dos puntos** anuncian que viene algo: una lista o una cita. 📢",
+   "body": "- Els **dos punts (:)** s'utilitzen:\n- **a)** per a introduir una **enumeració** o un **exemple**: _No he parat de treballar: ordenar l'habitació, traure la pols, passejar la gossa…_\n- **b)** per a introduir una **citació textual**: _La jutgessa va dir: «En conseqüència, declare l'acusat culpable»._\n- Els **punts suspensius (…)** són tres punts que indiquen l'**omissió** d'una part del text: _La vegetació és ben variada: garroferes, alzines, pins…_"
+  },
+  {
+   "title": "Exclamació (!) i interrogació (?)",
+   "mood": "sorprendido",
+   "say": "¡Diferencia clave con el castellano! En valenciano **no** se pone ¿ ni ¡ al principio.",
+   "body": "- El **signe d'exclamació (!)** es posa **només al final** de l'expressió per a indicar admiració o exclamació. L'utilitzem especialment en les **interjeccions** i les **onomatopeies**: _Quina calor!_ · _Xe!_\n- El **signe d'interrogació (?)** s'empra quan fem una **pregunta**. Només se'n posa **un al final**: _On has anat de vacances?_\n> ❌ _¿On has anat?_ · ✅ _On has anat?_"
+  },
+  {
+   "title": "El guió llarg (—)",
+   "mood": "guinando",
+   "say": "En los diálogos, el **guion largo** marca quién habla. 🗣️",
+   "body": "El **guió llarg (—)** és una ratlla que indica les **intervencions dels personatges** en un diàleg i també les **intervencions del narrador**.\nS'escriu **unit** a la primera i a la darrera paraula de l'aclariment, sense deixar espai; i si el segon guió coincidix amb un punt final, no es posa:\n= —No em pots fer això —li contestà Anna, enfurida."
+  },
+  {
+   "title": "Resum",
+   "mood": "riendo",
+   "say": "¡Listo! A puntuar como una profesional. ✍️",
+   "body": "- **Coma**: enumeracions, incisos, vocatiu. **Mai** entre subjecte i verb.\n- **Punt**: final d'oració, paràgraf o text.\n- **Punt i coma**: enumeracions amb comes dins i oracions relacionades.\n- **Dos punts**: enumeració, exemple o cita.\n- **Punts suspensius**: omissió.\n- **! ?**: **només al final**.\n- **Guió llarg**: diàlegs i intervencions del narrador."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "v14-e1",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Com s'escriu correctament en valencià?",
+   "options": [
+    "On vas?",
+    "¿On vas?",
+    "¿On vas",
+    "On vas¿"
+   ],
+   "answer": 0,
+   "hint": "En valencià l'interrogant només va **al final**.",
+   "solution": [
+    "En valencià només es posa el signe **al final**: _On vas?_ ✓"
+   ]
+  },
+  {
+   "id": "v14-e2",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina oració està ben escrita?",
+   "options": [
+    "Quina calor!",
+    "¡Quina calor!",
+    "¡Quina calor",
+    "Quina calor¡"
+   ],
+   "answer": 0,
+   "hint": "L'exclamació, com la interrogació, només **al final**.",
+   "solution": [
+    "_Quina calor!_ ✓ (només el signe final)."
+   ]
+  },
+  {
+   "id": "v14-e3",
+   "type": "classify",
+   "level": 2,
+   "prompt": "Per què s'usa la **coma** en cada oració?",
+   "groups": [
+    {
+     "name": "Enumeració",
+     "items": [
+      "Hi havia pins, alzines i garroferes.",
+      "Compra pa, llet i ous."
+     ]
+    },
+    {
+     "name": "Incís",
+     "items": [
+      "He tret un deu, és a dir, un excel·lent.",
+      "València, la meua ciutat, és preciosa."
+     ]
+    },
+    {
+     "name": "Vocatiu",
+     "items": [
+      "Escolta, Helena, jo no vull eixir.",
+      "Pau, vine ací!"
+     ]
+    }
+   ],
+   "hint": "Vocatiu = cridem algú pel seu nom. Incís = aclariment enmig de l'oració.",
+   "solution": [
+    "**Enumeració**: separa elements d'una llista.",
+    "**Incís**: _és a dir, un excel·lent_ · _la meua ciutat_.",
+    "**Vocatiu**: _Helena_, _Pau_ (cridem algú)."
+   ]
+  },
+  {
+   "id": "v14-e4",
+   "type": "choice",
+   "level": 2,
+   "prompt": "Per què està **mal** posada la coma en _Jordi, se sentia com un ministre en una roda de premsa_?",
+   "options": [
+    "Perquè separa el subjecte del verb",
+    "Perquè falta un punt i coma",
+    "Perquè Jordi és un vocatiu",
+    "Perquè hauria d'anar entre parèntesis"
+   ],
+   "answer": 0,
+   "hint": "Qui _se sentia_? Jordi. Llavors, Jordi és el…",
+   "why": "_Jordi_ és el **subjecte** de _se sentia_: no es pot separar amb coma.",
+   "solution": [
+    "_Jordi_ és el **subjecte** i _se sentia_ el **verb**.",
+    "Mai no es posa coma entre subjecte i verb → _Jordi se sentia com un ministre…_"
+   ]
+  },
+  {
+   "id": "v14-e5",
+   "type": "match",
+   "level": 2,
+   "prompt": "Uneix cada ús amb el seu signe.",
+   "pairs": [
+    [
+     "Final d'una oració",
+     "Punt"
+    ],
+    [
+     "Enumeració amb comes dins de cada element",
+     "Punt i coma"
+    ],
+    [
+     "Introduir una cita o una enumeració",
+     "Dos punts"
+    ],
+    [
+     "Omissió d'una part del text",
+     "Punts suspensius"
+    ],
+    [
+     "Intervenció d'un personatge en un diàleg",
+     "Guió llarg"
+    ],
+    [
+     "Una pregunta",
+     "Signe d'interrogació"
+    ]
+   ],
+   "hint": "Repassa el resum del tema.",
+   "solution": [
+    "Final → **punt**",
+    "Enumeració amb comes → **punt i coma**",
+    "Cita o enumeració → **dos punts**",
+    "Omissió → **punts suspensius**",
+    "Diàleg → **guió llarg**",
+    "Pregunta → **interrogació**"
+   ]
+  },
+  {
+   "id": "v14-e6",
+   "type": "choice",
+   "level": 2,
+   "prompt": "Quina oració usa bé els **dos punts**?",
+   "options": [
+    "La jutgessa va dir: «Declare l'acusat culpable».",
+    "La jutgessa: va dir que l'acusat era culpable.",
+    "La: jutgessa va dir que era culpable.",
+    "La jutgessa va dir que: era culpable."
+   ],
+   "answer": 0,
+   "hint": "Els dos punts introduïxen una **citació textual** (les paraules exactes).",
+   "solution": [
+    "Els dos punts introduïxen la cita textual entre cometes ✓"
+   ]
+  },
+  {
+   "id": "v14-e7",
+   "type": "classify",
+   "level": 3,
+   "prompt": "La puntuació és **correcta** o **incorrecta**?",
+   "groups": [
+    {
+     "name": "Correcta",
+     "items": [
+      "Escolta, Helena, jo no vull eixir.",
+      "Has fet els deures?",
+      "No he parat: ordenar, netejar, cuinar…"
+     ]
+    },
+    {
+     "name": "Incorrecta",
+     "items": [
+      "Els meus cosins, viuen a Alcoi.",
+      "¿D'on venia tota aquella gent?",
+      "¡Ai, quin mal!"
+     ]
+    }
+   ],
+   "hint": "Busca: coma entre subjecte i verb, i signes ¿ ¡ al principi.",
+   "solution": [
+    "**Incorrectes**: _Els meus cosins, viuen_ (coma entre subjecte i verb) · _¿D'on…?_ i _¡Ai…!_ (en valencià no hi ha signe inicial).",
+    "**Correctes**: vocatiu amb comes, interrogació final, dos punts per a enumerar."
+   ]
+  },
+  {
+   "id": "v14-e8",
+   "type": "choice",
+   "level": 2,
+   "prompt": "En quina oració cal un **punt i coma**?",
+   "options": [
+    "Premis: de poesia, Mireia; de cartells, Josep; de teatre, Anna.",
+    "Vull pa i llet.",
+    "Hola, Marta.",
+    "On vas?"
+   ],
+   "answer": 0,
+   "hint": "Busca una enumeració on cada element ja té una **coma** dins.",
+   "solution": [
+    "Quan cada element de l'enumeració porta coma dins (_de poesia, Mireia_), els separem amb **punt i coma** ✓"
+   ]
+  },
+  {
+   "id": "v14-e9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Per a què servixen els **punts suspensius**?",
+   "options": [
+    "Per a indicar que s'omet una part del text",
+    "Per a fer una pregunta",
+    "Per a introduir una cita",
+    "Per a separar subjecte i verb"
+   ],
+   "answer": 0,
+   "hint": "Tres punts: el text continua però no ho diem tot…",
+   "solution": [
+    "Els punts suspensius indiquen l'**omissió** d'una part del text ✓"
+   ]
+  },
+  {
+   "id": "v14-e10",
+   "type": "write",
+   "level": 3,
+   "folio": true,
+   "lines": 7,
+   "prompt": "✍️ En el teu folio, escriu un **diàleg breu** (4 o 5 intervencions) entre dos amics que queden per a eixir. Usa el **guió llarg**, almenys **una pregunta**, **una exclamació** i **un vocatiu**.",
+   "checklist": [
+    "Cada intervenció comença amb **guió llarg (—)**.",
+    "La pregunta porta **només el signe final (?)**.",
+    "L'exclamació porta **només el signe final (!)**.",
+    "El **vocatiu** va entre comes (_Escolta, Marc, …_).",
+    "No hi ha cap coma entre subjecte i verb."
+   ],
+   "model": [
+    "—Escolta, Marc, véns al cine esta vesprada?",
+    "—Clar que sí! A quina hora quedem?",
+    "—A les sis, davant de la plaça.",
+    "—Perfecte. Fins després!"
+   ],
+   "hint": "Primer escriu el que diu cada amic i, després, repassa els signes un a un.",
+   "solution": [
+    "_—Escolta, Marc, véns al cine esta vesprada?_",
+    "_—Clar que sí! A quina hora quedem?_",
+    "_—A les sis, davant de la plaça._",
+    "_—Perfecte. Fins després!_"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "En valencià, el signe d'interrogació es posa…",
+   "options": [
+    "només al final",
+    "al principi i al final",
+    "només al principi",
+    "no es posa mai"
+   ],
+   "answer": 0,
+   "why": "_On has anat de vacances?_ — només un signe, al final."
+  },
+  {
+   "q": "La coma **mai** no es posa…",
+   "options": [
+    "entre el subjecte i el verb",
+    "en una enumeració",
+    "en un vocatiu",
+    "en un incís"
+   ],
+   "answer": 0,
+   "why": "Ni entre subjecte i verb ni entre verb i complements."
+  },
+  {
+   "q": "_Escolta, Helena, jo no vull eixir._ Les comes marquen…",
+   "options": [
+    "un vocatiu",
+    "una enumeració",
+    "una cita",
+    "una omissió"
+   ],
+   "answer": 0,
+   "why": "_Helena_ és la persona a qui parlem: **vocatiu**."
+  },
+  {
+   "q": "El **punt i coma** indica una pausa…",
+   "options": [
+    "més llarga que la coma i més curta que el punt",
+    "més curta que la coma",
+    "igual que el punt",
+    "per a fer preguntes"
+   ],
+   "answer": 0,
+   "why": "És una pausa intermèdia."
+  },
+  {
+   "q": "Els **dos punts** servixen per a…",
+   "options": [
+    "introduir una enumeració o una cita",
+    "acabar un text",
+    "fer una pregunta",
+    "indicar una omissió"
+   ],
+   "answer": 0,
+   "why": "_No he parat: ordenar, netejar…_ · _Va dir: «…»_."
+  },
+  {
+   "q": "El **guió llarg** indica…",
+   "options": [
+    "les intervencions dels personatges en un diàleg",
+    "una pregunta",
+    "el final d'un paràgraf",
+    "una enumeració"
+   ],
+   "answer": 0,
+   "why": "S'usa en els diàlegs."
+  },
+  {
+   "q": "Quina oració és correcta?",
+   "options": [
+    "Xe, quina calor!",
+    "¡Xe, quina calor!",
+    "Xe, quina calor¡",
+    "¡Xe, quina calor"
+   ],
+   "answer": 0,
+   "why": "Només el signe final."
+  },
+  {
+   "q": "Els **punts suspensius** són…",
+   "options": [
+    "tres punts que indiquen una omissió",
+    "dos punts verticals",
+    "un punt i una coma",
+    "una ratlla llarga"
+   ],
+   "answer": 0,
+   "why": "_garroferes, alzines, pins…_"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Per què no posem ¿ i ¡ en valencià?",
+   "a": "És una norma ortogràfica del valencià (i del català, l'anglés, el francés…): només el castellà usa el signe d'obertura. En valencià **només al final**."
+  },
+  {
+   "q": "Com sé si una coma separa el subjecte i el verb?",
+   "a": "Pregunta _qui fa l'acció?_ La resposta és el subjecte: _Els meus cosins viuen a Alcoi_ → _qui viu?_ _Els meus cosins_ → no hi pot haver coma abans de _viuen_."
+  },
+  {
+   "q": "Quina diferència hi ha entre un incís i un vocatiu?",
+   "a": "El **vocatiu** és el nom de la persona a qui parlem (_Pau, vine!_). L'**incís** és una explicació afegida enmig de l'oració (_València, la meua ciutat, és preciosa_)."
+  }
+ ]
+}

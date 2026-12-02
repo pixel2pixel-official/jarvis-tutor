@@ -1,0 +1,484 @@
+{
+ "id": "val-t1-2-nom",
+ "subject": "valenciano",
+ "unit": "Tema 1 · Gramàtica",
+ "order": 12,
+ "title": "El nom: classes, gènere i nombre",
+ "source": "Llibre de valencià · pàg. 44-45 i 47",
+ "intro": "Gramàtica del **Tema 1**: **el nom** (el sustantivo). Veurem les seues **classes**, el **gènere** i el **nombre** (págs. 44-45).",
+ "steps": [
+  {
+   "title": "Què és el nom?",
+   "mood": "contento",
+   "say": "El nombre o sustantivo: la palabra que sirve para **nombrar** cosas, personas, animales…",
+   "body": "El **nom** o **substantiu** és una paraula que servix per a designar **persones, animals, objectes, idees, llocs**, etc.\nEs pot flexionar en **gènere** (masculí i femení) i en **nombre** (singular i plural).\n= _gat → gata → gats → gates_"
+  },
+  {
+   "title": "Classes de noms (I): propis i comuns",
+   "mood": "pensativo",
+   "svg": "<svg viewBox=\"0 0 540 190\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\">\n<rect x=\"210\" y=\"8\" width=\"120\" height=\"34\" rx=\"17\" fill=\"#f08a24\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"270\" y=\"31\" fill=\"#fff\" font-size=\"15\" text-anchor=\"middle\">NOMS</text>\n<g stroke=\"#fbf7ef\" stroke-width=\"2\" fill=\"none\"><path d=\"M270 42 V56 H120 V70\"/><path d=\"M270 56 H400 V70\"/><path d=\"M400 104 V116 H300 V128\"/><path d=\"M400 116 H500 V128\"/></g>\n<rect x=\"60\" y=\"70\" width=\"120\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"120\" y=\"92\" fill=\"#fbf7ef\" font-size=\"14\" text-anchor=\"middle\">Propis</text>\n<rect x=\"340\" y=\"70\" width=\"120\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"400\" y=\"92\" fill=\"#fbf7ef\" font-size=\"14\" text-anchor=\"middle\">Comuns</text>\n<text x=\"120\" y=\"126\" fill=\"#ffd88a\" font-size=\"12\" text-anchor=\"middle\">Joan · Sagunt · Simba</text>\n<text x=\"300\" y=\"146\" fill=\"#ffd88a\" font-size=\"12\" text-anchor=\"middle\">concrets / abstractes</text>\n<text x=\"300\" y=\"166\" fill=\"#fbf7ef\" font-size=\"11\" text-anchor=\"middle\">porta · solidaritat</text>\n<text x=\"490\" y=\"146\" fill=\"#ffd88a\" font-size=\"12\" text-anchor=\"middle\">individuals / col·lectius</text>\n<text x=\"490\" y=\"166\" fill=\"#fbf7ef\" font-size=\"11\" text-anchor=\"middle\">abella · eixam</text></svg>",
+   "say": "Los **propios** siempre con **mayúscula**. ¡Como tu nombre! ✨",
+   "body": "- **Propis**: designen un element concret i el distingixen dels altres de la mateixa classe. S'escriuen amb **majúscula inicial**. Poden referir-se a:\n- persones (**antropònims**): _Joan, Diana_\n- llocs (**topònims**): _Sagunt, Benicadell_\n- animals: _Simba, Nemo_\n- **Comuns**: fan referència a un element qualsevol: _alumne, xiqueta, poble, ciutat, lleó, peix_."
+  },
+  {
+   "title": "Classes de noms (II): els comuns",
+   "mood": "decidido",
+   "say": "Truco: si lo puedes **tocar, ver u oler**, es **concreto**. Si solo lo puedes **pensar o sentir**, es **abstracto**.",
+   "body": "Els noms comuns es poden classificar així:\n- **Concrets**: elements del món real que podem percebre amb els sentits: _porta, aliments, llac_.\n- **Abstractes**: conceptes del pensament, que no podem veure ni tocar: _solidaritat, esperit, intel·ligència_.\n- **Individuals**: en singular designen un únic ésser o objecte: _taula, mare, fulla, abella_.\n- **Col·lectius**: en singular designen un **conjunt**: _vestuari, família, fullam, eixam_."
+  },
+  {
+   "title": "El gènere dels noms",
+   "mood": "pensativo",
+   "say": "En objetos el género es **convencional**: lo marca el artículo, no el sexo.",
+   "body": "En objectes, accions i idees el gènere és **convencional**: el marca l'article: _el pebre, el carro, el llibre_ (masculins); _la sabata, la casa, la catedral_ (femenins).\n- Generalment acaben en **-e, -o** els masculins i en **-a** els femenins.\n- Però hi ha excepcions: masculins en **-a**: _el planeta, el dia, el monarca_; femenins en **-e**: _la piràmide, la febre, la llebre_."
+  },
+  {
+   "title": "Compte! Gènere diferent del castellà",
+   "mood": "sorprendido",
+   "say": "¡Estas son de examen seguro! Cambian de género respecto al castellano. 🔄",
+   "body": "En valencià **són masculins**: _el front, el deute, el corrent, el compte, els afores, el costum, el pendent, el senyal, el dubte_.\nEn valencià **són femenins**: _la dent, una anàlisi, les olors, les postres, la resplendor, la marató, la síndrome, la frescor_.\n> Truc: llig-les en veu alta amb l'article unes quantes vegades: _el dubte, la dent, les postres_…"
+  },
+  {
+   "title": "El femení de persones i animals",
+   "mood": "contento",
+   "say": "Normalmente se añade **-a**, pero mira las reglas especiales.",
+   "body": "Com a regla general, el femení es forma afegint **-a** al masculí: _gat → gata, pastisser → pastissera_. Pot canviar la consonant final: _nebot → neboda, llop → lloba, amic → amiga_.\n- Masculí en **-e, -o àtones** → canvien per **-a**: _alumne → alumna, monjo → monja_.\n- Masculí en **vocal tònica** → afig **-na**: _cosí → cosina, germà → germana_.\n- Amb **-essa, -ina, -iu, -loga**: _alcalde → alcaldessa, emperador → emperadriu, gall → gallina, arqueòleg → arqueòloga_."
+  },
+  {
+   "title": "Més casos de gènere",
+   "mood": "guinando",
+   "say": "**El llum** es la lámpara y **la llum**, la luz. ¡Una letra de artículo lo cambia todo! 💡",
+   "body": "- **No varien**, es diferencien per l'article: _el/la florista, el/la boletaire, un/una cantant_.\n- **Paraules diferents**: _gendre → nora, bou → vaca_.\n- **Un sol gènere** (cal afegir _mascle_ o _femella_): _rossinyol, cadernera, esquirol_.\n- **Masculí a partir del femení** amb _-ot_: _abella → abellot, bruixa → bruixot_.\n- **Significat diferent** segons el gènere:\n= _el còlera_ (malaltia) / _la còlera_ (ira)\n= _el fi_ (finalitat) / _la fi_ (acabament)\n= _el llum_ (aparell) / _la llum_ (claror)\n= _el salut_ (salutació) / _la salut_ (estar sa)\n= _el pudor_ (vergonya) / _la pudor_ (mala olor)"
+  },
+  {
+   "title": "La formació del plural",
+   "mood": "decidido",
+   "say": "Regla básica: **+s**. Pero hay cambios ortográficos que hay que vigilar. 👀",
+   "body": "Per a formar el plural s'afig **-s**: _clot → clots, full → fulls, anàlisi → anàlisis_. A més:\n- Acabats en **-a** → **-es**, amb canvis ortogràfics: _casa → cases, dia → dies, roca → roques, plaça → places, esponja → esponges, paga → pagues, aigua → aigües, pasqua → pasqües_.\n- **Vocal tònica** → **-ns**: _cinturó → cinturons, volcà → volcans_ (excepcions: _sofà → sofàs, cafè → cafès, puré → purés, esquí → esquís_).\n- **Aguts** en **-s, -ç, -x, -ix, -tx** → **-os**: _curs → cursos, braç → braços, reflex → reflexos, peix → peixos, cartutx → cartutxos_.\n- En **-sc, -st, -xt, -ig** → **-s** o **-os**: _disc → discs/discos, gust → gusts/gustos, pretext → pretexts/pretextos, boig → boigs/bojos_.\n- **Invariables**: _globus, tipus, llapis, dilluns, dimarts, dimecres, temps, atles_."
+  },
+  {
+   "title": "Resum",
+   "mood": "riendo",
+   "say": "¡Lo tienes! Ahora, práctica. ✍️",
+   "body": "- Classes: **propis** (majúscula) i **comuns** (concrets/abstractes, individuals/col·lectius).\n- Gènere: convencional en objectes; compte amb _el dubte, el senyal, la dent, les postres, la suor_…\n- Femení: **-a**, **-na**, **-essa/-ina/-iu/-loga**, paraules diferents, _mascle/femella_.\n- Plural: **-s**, **-a → -es**, **tònica → -ns**, **-s/-ç/-x/-ix/-tx → -os**, invariables."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "v12-e1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Classifica els noms en **concrets** o **abstractes**.",
+   "groups": [
+    {
+     "name": "Concret",
+     "items": [
+      "cofre",
+      "aquarel·la",
+      "ordinador",
+      "mar",
+      "arena"
+     ]
+    },
+    {
+     "name": "Abstracte",
+     "items": [
+      "bellesa",
+      "amor",
+      "tristesa",
+      "alegria",
+      "intel·ligència"
+     ]
+    }
+   ],
+   "hint": "Es pot veure, tocar o olorar? → **concret**. Només es pot pensar o sentir per dins? → **abstracte**.",
+   "solution": [
+    "**Concrets**: cofre, aquarel·la, ordinador, mar, arena.",
+    "**Abstractes**: bellesa, amor, tristesa, alegria, intel·ligència."
+   ]
+  },
+  {
+   "id": "v12-e2",
+   "type": "classify",
+   "level": 1,
+   "prompt": "**Individual** o **col·lectiu**?",
+   "groups": [
+    {
+     "name": "Individual",
+     "items": [
+      "abella",
+      "fulla",
+      "ou",
+      "ovella"
+     ]
+    },
+    {
+     "name": "Col·lectiu",
+     "items": [
+      "eixam",
+      "fullam",
+      "dotzena",
+      "ramat"
+     ]
+    }
+   ],
+   "hint": "El col·lectiu, en singular, ja vol dir **un grup**.",
+   "solution": [
+    "**Individuals**: abella, fulla, ou, ovella.",
+    "**Col·lectius**: eixam (d'abelles), fullam (de fulles), dotzena (d'ous), ramat (d'ovelles)."
+   ]
+  },
+  {
+   "id": "v12-e3",
+   "type": "classify",
+   "level": 2,
+   "prompt": "Masculí o femení **en valencià**? (Compte, que alguns canvien respecte al castellà!)",
+   "groups": [
+    {
+     "name": "Masculí (el)",
+     "items": [
+      "front",
+      "dubte",
+      "senyal",
+      "costum",
+      "deute"
+     ]
+    },
+    {
+     "name": "Femení (la)",
+     "items": [
+      "dent",
+      "suor",
+      "resplendor",
+      "síndrome",
+      "marató"
+     ]
+    }
+   ],
+   "hint": "Repassa el pas **«Gènere diferent del castellà»**.",
+   "solution": [
+    "**Masculins**: el front, el dubte, el senyal, el costum, el deute.",
+    "**Femenins**: la dent, la suor, la resplendor, la síndrome, la marató."
+   ]
+  },
+  {
+   "id": "v12-e4",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Escriu el **femení**.",
+   "text": "alumne → ___ · cosí → ___ · alcalde → ___ · emperador → ___ · geòleg → ___ · gendre → ___",
+   "answers": [
+    [
+     "alumna"
+    ],
+    [
+     "cosina"
+    ],
+    [
+     "alcaldessa"
+    ],
+    [
+     "emperadriu"
+    ],
+    [
+     "geòloga"
+    ],
+    [
+     "nora"
+    ]
+   ],
+   "hint": "-e àtona → -a · vocal tònica → -na · -essa · -iu · -loga · paraula diferent.",
+   "solution": [
+    "alumne → **alumna**",
+    "cosí → **cosina**",
+    "alcalde → **alcaldessa**",
+    "emperador → **emperadriu**",
+    "geòleg → **geòloga**",
+    "gendre → **nora**"
+   ]
+  },
+  {
+   "id": "v12-e5",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Completa amb **el** o **la**.",
+   "text": "Encén ___ llum, per favor, que no m'hi veig. · ___ fi justifica els mitjans? · Es van tapar el nas a causa de ___ pudor. · ___ còlera afecta països de la conca del Ganges.",
+   "answers": [
+    [
+     "el"
+    ],
+    [
+     "el"
+    ],
+    [
+     "la"
+    ],
+    [
+     "el"
+    ]
+   ],
+   "hint": "llum: aparell o claror? · fi: finalitat o acabament? · pudor: vergonya o mala olor? · còlera: malaltia o ira?",
+   "solution": [
+    "**el** llum (l'aparell que encenem)",
+    "**el** fi (la finalitat)",
+    "**la** pudor (la mala olor)",
+    "**el** còlera (la malaltia)"
+   ]
+  },
+  {
+   "id": "v12-e6",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Escriu el **plural** (compte amb els canvis ortogràfics!).",
+   "text": "roca → ___ · plaça → ___ · llengua → ___ · formiga → ___ · pluja → ___ · pasqua → ___",
+   "answers": [
+    [
+     "roques"
+    ],
+    [
+     "places"
+    ],
+    [
+     "llengües"
+    ],
+    [
+     "formigues"
+    ],
+    [
+     "pluges"
+    ],
+    [
+     "pasqües"
+    ]
+   ],
+   "hint": "c → **qu** · ç → **c** · gu → **gü** · g → **gu** · j → **g** · qu → **qü**.",
+   "solution": [
+    "roca → **roques**",
+    "plaça → **places**",
+    "llengua → **llengües**",
+    "formiga → **formigues**",
+    "pluja → **pluges**",
+    "pasqua → **pasqües**"
+   ]
+  },
+  {
+   "id": "v12-e7",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Escriu el **plural**.",
+   "text": "camió → ___ · braç → ___ · peix → ___ · mes → ___ · cigró → ___ · company → ___",
+   "answers": [
+    [
+     "camions"
+    ],
+    [
+     "braços"
+    ],
+    [
+     "peixos"
+    ],
+    [
+     "mesos"
+    ],
+    [
+     "cigrons"
+    ],
+    [
+     "companys"
+    ]
+   ],
+   "hint": "Vocal tònica → **-ns** · aguts en -s, -ç, -ix → **-os**.",
+   "solution": [
+    "camió → **camions**",
+    "braç → **braços**",
+    "peix → **peixos**",
+    "mes → **mesos**",
+    "cigró → **cigrons**",
+    "company → **companys**"
+   ]
+  },
+  {
+   "id": "v12-e8",
+   "type": "classify",
+   "level": 2,
+   "prompt": "Quines paraules són **invariables** en plural?",
+   "groups": [
+    {
+     "name": "Invariable",
+     "items": [
+      "llapis",
+      "dilluns",
+      "globus",
+      "temps"
+     ]
+    },
+    {
+     "name": "Canvia en plural",
+     "items": [
+      "llibre",
+      "disc",
+      "camí",
+      "collar"
+     ]
+    }
+   ],
+   "hint": "Invariable: _un llapis → dos llapis_.",
+   "solution": [
+    "**Invariables**: llapis, dilluns, globus, temps.",
+    "**Canvien**: llibres, discs/discos, camins, collars."
+   ]
+  },
+  {
+   "id": "v12-e9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quin és un nom **propi topònim**?",
+   "options": [
+    "Benicadell",
+    "Diana",
+    "Simba",
+    "ciutat"
+   ],
+   "answer": 0,
+   "hint": "Topònim = nom de **lloc**.",
+   "solution": [
+    "_Benicadell_ és una serra: nom de lloc → **topònim** ✓",
+    "_Diana_ és antropònim; _Simba_, nom d'animal; _ciutat_, nom comú."
+   ]
+  },
+  {
+   "id": "v12-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 6,
+   "prompt": "✍️ En el teu folio, escriu **cinc oracions** amb aquests noms, posant-hi bé l'article: _dubte, dent, postres, senyal, suor_.",
+   "checklist": [
+    "Hi ha **cinc oracions** completes.",
+    "_el dubte_ i _el senyal_ amb article **masculí**.",
+    "_la dent_, _les postres_ i _la suor_ amb article **femení**.",
+    "Els adjectius concorden: _la suor freda_, _les postres bones_…",
+    "Comencen amb majúscula i acaben amb punt."
+   ],
+   "model": [
+    "Tinc un dubte sobre l'examen.",
+    "Se m'ha trencat una dent.",
+    "Les postres estaven boníssimes.",
+    "El senyal de trànsit estava trencat.",
+    "Després de córrer, tenia la suor freda."
+   ],
+   "hint": "Primer escriu l'article i el nom, i després construeix l'oració al seu voltant.",
+   "solution": [
+    "_Tinc **un** dubte sobre l'examen._",
+    "_Se m'ha trencat **una** dent._",
+    "_**Les** postres estaven boníssimes._",
+    "_**El** senyal de trànsit estava trencat._",
+    "_Tenia **la** suor freda._"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "_Sagunt_ és un nom propi…",
+   "options": [
+    "topònim (lloc)",
+    "antropònim (persona)",
+    "d'animal",
+    "col·lectiu"
+   ],
+   "answer": 0,
+   "why": "Sagunt és un lloc → **topònim**."
+  },
+  {
+   "q": "_Solidaritat_ és un nom…",
+   "options": [
+    "abstracte",
+    "concret",
+    "col·lectiu",
+    "propi"
+   ],
+   "answer": 0,
+   "why": "No es pot veure ni tocar: **abstracte**."
+  },
+  {
+   "q": "_Eixam_ és un nom…",
+   "options": [
+    "col·lectiu",
+    "individual",
+    "propi",
+    "abstracte"
+   ],
+   "answer": 0,
+   "why": "Designa un conjunt d'abelles: **col·lectiu**."
+  },
+  {
+   "q": "Quina forma és correcta en valencià?",
+   "options": [
+    "el dubte",
+    "la dubte",
+    "les dubte",
+    "una dubte"
+   ],
+   "answer": 0,
+   "why": "_Dubte_ és masculí en valencià."
+  },
+  {
+   "q": "_La llum_ significa…",
+   "options": [
+    "la claror",
+    "l'aparell per a fer llum",
+    "la ira",
+    "la malaltia"
+   ],
+   "answer": 0,
+   "why": "_La llum_ = claror; _el llum_ = aparell."
+  },
+  {
+   "q": "El femení de _germà_ és…",
+   "options": [
+    "germana",
+    "germanessa",
+    "germà",
+    "germaneta"
+   ],
+   "answer": 0,
+   "why": "Acaba en vocal tònica → afig **-na**."
+  },
+  {
+   "q": "El plural de _curs_ és…",
+   "options": [
+    "cursos",
+    "curses",
+    "cursis",
+    "curs"
+   ],
+   "answer": 0,
+   "why": "Agut acabat en **-s** → **-os**."
+  },
+  {
+   "q": "Quina paraula és **invariable** en plural?",
+   "options": [
+    "atles",
+    "llibre",
+    "casa",
+    "peix"
+   ],
+   "answer": 0,
+   "why": "_Un atles → dos atles_."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Com sé si un nom acabat en -a és masculí?",
+   "a": "La majoria són femenins, però n'hi ha de masculins: _el dia, el planeta, el monarca, el problema_. Fixa't en l'article quan els llegisques."
+  },
+  {
+   "q": "_Disc_: discs o discos?",
+   "a": "Les dues formes són correctes: els noms acabats en **-sc, -st, -xt, -ig** poden fer el plural en **-s** o en **-os**."
+  },
+  {
+   "q": "Per què _plaça_ fa _places_ i no _plaçes_?",
+   "a": "Davant de **e** i **i**, la **ç** es convertix en **c**: _plaça → places_, _braç → braços_ (aquí no, perquè va davant de **o**)."
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "id": "val-t2-2-determinants",
+ "subject": "valenciano",
+ "unit": "Tema 2 · Gramàtica",
+ "order": 22,
+ "title": "Els determinants",
+ "source": "Llibre de valencià · pàg. 70 i 72",
+ "intro": "Gramàtica del **Tema 2**: **els determinants** (pàg. 70). En el examen te pedirán **reconocerlos en oraciones y decir de qué tipo son**. 🔎",
+ "steps": [
+  {
+   "title": "Què són els determinants?",
+   "mood": "contento",
+   "svg": "<svg viewBox=\"0 0 540 200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\">\n<rect x=\"10\" y=\"80\" width=\"130\" height=\"40\" rx=\"20\" fill=\"#f08a24\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"75\" y=\"105\" fill=\"#fff\" font-size=\"13\" text-anchor=\"middle\">DETERMINANTS</text>\n<g stroke=\"#fbf7ef\" stroke-width=\"2\" fill=\"none\"><path d=\"M140 100 H170 V20 H190\"/><path d=\"M170 52 H190\"/><path d=\"M170 84 H190\"/><path d=\"M170 116 H190\"/><path d=\"M170 148 H190\"/><path d=\"M170 100 V180 H190\"/></g>\n<g fill=\"#fbf7ef\" font-size=\"13\"><text x=\"196\" y=\"25\">Articles</text><text x=\"196\" y=\"57\">Demostratius</text><text x=\"196\" y=\"89\">Possessius</text><text x=\"196\" y=\"121\">Numerals</text><text x=\"196\" y=\"153\">Quantitatius</text><text x=\"196\" y=\"185\">Indefinits</text></g>\n<g fill=\"#ffd88a\" font-size=\"12\"><text x=\"330\" y=\"25\">el, la, l', els, les · un, una…</text><text x=\"330\" y=\"57\">aquest, aquell…</text><text x=\"330\" y=\"89\">el meu, la teua · mon, ta…</text><text x=\"330\" y=\"121\">tres, primer, mig, doble</text><text x=\"330\" y=\"153\">molt, poc, massa, gens</text><text x=\"330\" y=\"185\">algun, cap, cada, tot</text></g></svg>",
+   "say": "Los determinantes van **delante del nombre** y le dan información extra.",
+   "body": "Els **determinants** acompanyen el nom i en donen informació diferent: **quantitat, possessió, situació** respecte del parlant, etc.\n**Concorden** en gènere i nombre amb el nom: _**aquella** casa_, _**els meus** cosins_.\nN'hi ha sis classes: **articles, demostratius, possessius, numerals, quantitatius** i **indefinits**."
+  },
+  {
+   "title": "Articles i demostratius",
+   "mood": "pensativo",
+   "say": "**Aquest** = cerca (este). **Aquell** = lejos (aquel). 👉👉",
+   "body": "# Articles\n- **Definits**: acompanyen un nom concret i conegut pel context: _el, la, l', els, les_ (_el cotxe, la barca, l'escola, els melons, les pinyes_).\n- **Indefinits**: presenten un nom nou en el context comunicatiu: _un, una, uns, unes_ (_un cotxe, una barca, uns melons, unes pinyes_).\n# Demostratius\nIndiquen la **distància** de l'emissor respecte del nom a què fan referència: _aquest, aquell_, etc. La distància pot ser **en l'espai** (_aquest cotxe_) o **en el temps** (_aquella matinada_).\n> En valencià també són correctes les formes _este, esta, estos, estes_."
+  },
+  {
+   "title": "Possessius",
+   "mood": "decidido",
+   "say": "**Mon, ma, ton, ta, son, sa**: casi siempre con familiares (_mon pare, ta mare_).",
+   "body": "Assenyalen **a qui pertany** el nom a què fan referència.\n- **Tònics**: normalment van acompanyats de l'article: _el meu germà, la teua piscina, els seus cosins, el nostre gos, les vostres ties_.\n- **Àtons**: s'usen per a referir-se a membres de la **família** i en expressions lexicalitzades: _mon germà, ta mare, son pare, ma vida, sa majestat_."
+  },
+  {
+   "title": "Numerals",
+   "mood": "contento",
+   "say": "Regla **D-U-C**: guionet entre **D**esenes-**U**nitats y **U**nitats-**C**entenes. 🔢",
+   "body": "- **Cardinals**: indiquen una quantitat determinada: _tres, deu, quaranta-dos, huit-cents, mil_.\n- **Ordinals**: indiquen l'ordre d'una seqüència: _primer, segon, tercer, quart_. A partir del cinc es formen amb **-é / -ena**: _cinqué, huitena, vinté_.\n- **Partitius**: indiquen una part o fracció de la unitat: _mig, terç, quart, cinqué, sisé, seté…_ (i _dècim, centèsim, mil·lèsim_).\n- **Múltiples**: indiquen el nombre de vegades que s'augmenta una cosa: _doble, triple, quàdruple, quíntuple…_ També: _El seu sou és **cinc vegades més** elevat que el meu._\n> **Guionets**: entre desenes i unitats (_noranta-set_) i entre unitats i centenes (_nou-cents_). _Vint-i-u_ … _vint-i-nou_ porten **dos guionets**."
+  },
+  {
+   "title": "Quantitatius i indefinits",
+   "mood": "pensativo",
+   "say": "**Gens** = nada de. **Cap** = ningún. ¡Muy típicos en valenciano!",
+   "body": "- **Quantitatius**: expressen una quantitat **sense concretar-la** amb exactitud: _massa, menys, més, gens, prou, poc, molt, tant, bastant_.\n= _No queda **gens** d'oli._ · _Hi ha **prou** pa._\n- **Indefinits**: determinen el nom de manera **imprecisa**: _un, qualsevol, algun, altre, cert, mateix, tot, tal, cada, cap_.\n= _No tinc **cap** dubte._ · _**Cada** dia vaig a peu._"
+  },
+  {
+   "title": "Determinant o pronom?",
+   "mood": "guinando",
+   "say": "Truco: si lleva **nombre al lado**, es **determinante**. Si va solo, es **pronombre**.",
+   "body": "Moltes paraules poden ser **determinant** o **pronom**:\n- **Determinant**: acompanya un nom: _**Aquella** novel·la m'agradà._\n- **Pronom**: substituïx el nom (va sol): _M'agradà més que **aquesta**._\n= _**Cinc** amigues_ (det.) · _en triaran **dues**_ (pron.)\n= _el **meu** gos_ (det.) · _és més bonic el **seu**_ (pron.)"
+  },
+  {
+   "title": "Resum",
+   "mood": "riendo",
+   "say": "¡Hecho! Ahora a practicar reconociéndolos. 💪",
+   "body": "- **Articles**: definits (_el, la, l', els, les_) i indefinits (_un, una, uns, unes_).\n- **Demostratius**: _aquest, aquell_ (i _este_…). Distància en espai o temps.\n- **Possessius**: tònics (_el meu, la teua_) i àtons (_mon, ta, son_).\n- **Numerals**: cardinals, ordinals (_-é/-ena_), partitius i múltiples. Guionets **D-U-C**.\n- **Quantitatius**: _massa, gens, prou, molt…_ · **Indefinits**: _algun, cap, cada, tot…_\n- Amb nom → **determinant**; sol → **pronom**."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "v22-e1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Quin tipus de **determinant** és la paraula en negreta?",
+   "groups": [
+    {
+     "name": "Article",
+     "items": [
+      "**l'**escola",
+      "**uns** melons"
+     ]
+    },
+    {
+     "name": "Demostratiu",
+     "items": [
+      "**aquella** matinada"
+     ]
+    },
+    {
+     "name": "Possessiu",
+     "items": [
+      "**la teua** piscina",
+      "**ta** mare"
+     ]
+    },
+    {
+     "name": "Numeral",
+     "items": [
+      "**tres** llibres",
+      "el **segon** pis"
+     ]
+    },
+    {
+     "name": "Quantitatiu",
+     "items": [
+      "**massa** sucre"
+     ]
+    },
+    {
+     "name": "Indefinit",
+     "items": [
+      "**cap** problema"
+     ]
+    }
+   ],
+   "hint": "Recorda l'esquema dels sis tipus.",
+   "solution": [
+    "**Articles**: l', uns.",
+    "**Demostratiu**: aquella.",
+    "**Possessius**: la teua (tònic), ta (àton).",
+    "**Numerals**: tres (cardinal), segon (ordinal).",
+    "**Quantitatiu**: massa.",
+    "**Indefinit**: cap."
+   ]
+  },
+  {
+   "id": "v22-e2",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Escriu aquests números en lletres (compte amb els guionets!).",
+   "text": "42 → ___ · 97 → ___ · 900 → ___ · 29 → ___",
+   "answers": [
+    [
+     "quaranta-dos"
+    ],
+    [
+     "noranta-set"
+    ],
+    [
+     "nou-cents"
+    ],
+    [
+     "vint-i-nou"
+    ]
+   ],
+   "hint": "Desenes-unitats → guionet · unitats-centenes → guionet · _vint-i-…_ → dos guionets.",
+   "solution": [
+    "42 → **quaranta-dos**",
+    "97 → **noranta-set**",
+    "900 → **nou-cents**",
+    "29 → **vint-i-nou**"
+   ]
+  },
+  {
+   "id": "v22-e3",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Convertix els cardinals en **ordinals** (masculí).",
+   "text": "quatre → ___ · setze → ___ · vint → ___ · vint-i-cinc → ___",
+   "answers": [
+    [
+     "quart"
+    ],
+    [
+     "setzé",
+     "setzè"
+    ],
+    [
+     "vinté",
+     "vintè"
+    ],
+    [
+     "vint-i-cinqué",
+     "vint-i-cinquè"
+    ]
+   ],
+   "hint": "Els quatre primers són especials (_primer, segon, tercer, quart_). A partir del cinc: **-é**.",
+   "solution": [
+    "quatre → **quart** (4t)",
+    "setze → **setzé** (16é)",
+    "vint → **vinté** (20é)",
+    "vint-i-cinc → **vint-i-cinqué** (25é)"
+   ]
+  },
+  {
+   "id": "v22-e4",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Completa amb el **quantitatiu** adequat: _gens, prou, massa_.",
+   "text": "No queda ___ d'oli; no puc adobar l'ensalada. · Has posat ___ sal: està salada! · Tinc ___ diners per a comprar-ho, no em falta res.",
+   "answers": [
+    [
+     "gens"
+    ],
+    [
+     "massa"
+    ],
+    [
+     "prou"
+    ]
+   ],
+   "hint": "_gens_ = nada de · _massa_ = demasiado · _prou_ = suficiente.",
+   "solution": [
+    "No queda **gens** d'oli.",
+    "Has posat **massa** sal.",
+    "Tinc **prou** diners."
+   ]
+  },
+  {
+   "id": "v22-e5",
+   "type": "match",
+   "level": 2,
+   "prompt": "Uneix cada possessiu **àton** amb la forma **tònica** equivalent.",
+   "pairs": [
+    [
+     "mon germà",
+     "el meu germà"
+    ],
+    [
+     "ta mare",
+     "la teua mare"
+    ],
+    [
+     "son pare",
+     "el seu pare"
+    ],
+    [
+     "ma vida",
+     "la meua vida"
+    ]
+   ],
+   "hint": "_mon_ = el meu · _ta_ = la teua · _son_ = el seu · _ma_ = la meua.",
+   "solution": [
+    "mon → **el meu**",
+    "ta → **la teua**",
+    "son → **el seu**",
+    "ma → **la meua**"
+   ]
+  },
+  {
+   "id": "v22-e6",
+   "type": "classify",
+   "level": 3,
+   "prompt": "La paraula en negreta és **determinant** o **pronom**?",
+   "groups": [
+    {
+     "name": "Determinant",
+     "items": [
+      "**Cinc** amigues hi volem anar.",
+      "**Aquella** novel·la m'agradà.",
+      "No li agrada **el meu** gos."
+     ]
+    },
+    {
+     "name": "Pronom",
+     "items": [
+      "Però només en triaran **dues**.",
+      "M'agradà més que **aquesta**.",
+      "Diu que és més bonic **el seu**."
+     ]
+    }
+   ],
+   "hint": "Va acompanyant un nom? → determinant. Va sol, substituint un nom? → pronom.",
+   "solution": [
+    "**Determinants**: _cinc amigues_, _aquella novel·la_, _el meu gos_ (porten nom).",
+    "**Pronoms**: _dues_ (amigues), _aquesta_ (novel·la), _el seu_ (gos): substituïxen el nom."
+   ]
+  },
+  {
+   "id": "v22-e7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina forma és correcta?",
+   "options": [
+    "quaranta-dos",
+    "quaranta dos",
+    "quarantados",
+    "quaranta-i-dos"
+   ],
+   "answer": 0,
+   "hint": "Entre desenes i unitats va **un guionet**.",
+   "solution": [
+    "**quaranta-dos** ✓ (guionet entre desenes i unitats)"
+   ]
+  },
+  {
+   "id": "v22-e8",
+   "type": "choice",
+   "level": 2,
+   "prompt": "_El doble_ és un numeral…",
+   "options": [
+    "múltiple",
+    "partitiu",
+    "ordinal",
+    "cardinal"
+   ],
+   "answer": 0,
+   "hint": "Indica quantes vegades **s'augmenta** una cosa.",
+   "solution": [
+    "_doble, triple, quàdruple…_ → **múltiples** ✓"
+   ]
+  },
+  {
+   "id": "v22-e9",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa amb **aquest** o **aquell**.",
+   "text": "___ llibre que tinc a la mà és meu. · Mira ___ castell que es veu allà dalt de la muntanya.",
+   "answers": [
+    [
+     "aquest",
+     "este"
+    ],
+    [
+     "aquell"
+    ]
+   ],
+   "hint": "Prop de qui parla → _aquest_ · Lluny → _aquell_.",
+   "solution": [
+    "**Aquest** llibre (prop)",
+    "**aquell** castell (lluny)"
+   ]
+  },
+  {
+   "id": "v22-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 5,
+   "prompt": "✍️ En el teu folio, escriu **en lletres**: la teua data de naixement, l'any de la conquesta de València per Jaume I (**1238**) i el nombre d'alumnes de la teua aula.",
+   "checklist": [
+    "Tot està escrit **en lletres**, no en números.",
+    "Hi ha **guionet** entre desenes i unitats (_trenta-huit_).",
+    "Hi ha **guionet** entre unitats i centenes (_dos-cents_).",
+    "Els números del 21 al 29 porten **dos guionets** (_vint-i-…_)."
+   ],
+   "model": [
+    "Vaig nàixer el quinze de març de dos mil tretze.",
+    "Jaume I conquistà València l'any mil dos-cents trenta-huit.",
+    "En la meua aula som vint-i-sis alumnes."
+   ],
+   "hint": "1238 = mil + dos-cents + trenta-huit.",
+   "solution": [
+    "1238 → **mil dos-cents trenta-huit**",
+    "Exemple de data: _el quinze de març de dos mil tretze_",
+    "26 → **vint-i-sis**"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "Els determinants concorden amb el nom en…",
+   "options": [
+    "gènere i nombre",
+    "persona",
+    "temps",
+    "mode"
+   ],
+   "answer": 0,
+   "why": "_aquella casa_, _els meus cosins_."
+  },
+  {
+   "q": "_Aquell_ és un determinant…",
+   "options": [
+    "demostratiu",
+    "possessiu",
+    "article",
+    "numeral"
+   ],
+   "answer": 0,
+   "why": "Indica distància."
+  },
+  {
+   "q": "_Ta mare_: _ta_ és un possessiu…",
+   "options": [
+    "àton",
+    "tònic",
+    "demostratiu",
+    "indefinit"
+   ],
+   "answer": 0,
+   "why": "Àton: s'usa amb família (_mon, ta, son_)."
+  },
+  {
+   "q": "L'ordinal de _cinc_ és…",
+   "options": [
+    "cinqué",
+    "quint",
+    "cinquanté",
+    "cinquet"
+   ],
+   "answer": 0,
+   "why": "A partir del cinc: **-é** (_cinqué_)."
+  },
+  {
+   "q": "_Gens_ és un determinant…",
+   "options": [
+    "quantitatiu",
+    "indefinit",
+    "possessiu",
+    "numeral"
+   ],
+   "answer": 0,
+   "why": "Expressa quantitat sense concretar."
+  },
+  {
+   "q": "_Cap_ en _No tinc cap problema_ és un determinant…",
+   "options": [
+    "indefinit",
+    "numeral",
+    "article",
+    "demostratiu"
+   ],
+   "answer": 0,
+   "why": "Determina el nom de manera imprecisa."
+  },
+  {
+   "q": "Quina forma porta **dos guionets**?",
+   "options": [
+    "vint-i-tres",
+    "trenta-tres",
+    "tres-cents",
+    "quaranta-tres"
+   ],
+   "answer": 0,
+   "why": "Del 21 al 29: _vint-i-…_"
+  },
+  {
+   "q": "_Mig_ i _terç_ són numerals…",
+   "options": [
+    "partitius",
+    "múltiples",
+    "ordinals",
+    "cardinals"
+   ],
+   "answer": 0,
+   "why": "Indiquen una part de la unitat."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Aquest o este?",
+   "a": "Les dues formes són correctes en valencià: _aquest/aquesta_ i _este/esta_. Fes servir la que use la teua professora."
+  },
+  {
+   "q": "Cinqué o cinquè?",
+   "a": "En el teu llibre apareix **cinqué** (amb accent tancat), que és la forma valenciana. També s'accepta _cinquè_."
+  },
+  {
+   "q": "Com sé si _un_ és article o numeral?",
+   "a": "Si vol dir **quantitat exacta** (_un, no dos_), és numeral. Si només presenta el nom (_He vist un gat_), és article indefinit."
+  }
+ ]
+}

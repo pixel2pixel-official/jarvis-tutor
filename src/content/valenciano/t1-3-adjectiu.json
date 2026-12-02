@@ -1,0 +1,409 @@
+{
+ "id": "val-t1-3-adjectiu",
+ "subject": "valenciano",
+ "unit": "Tema 1 · Gramàtica",
+ "order": 13,
+ "title": "L'adjectiu: concordança i graus",
+ "source": "Llibre de valencià · pàg. 46-47",
+ "intro": "Segona part de la gramàtica del Tema 1: **l'adjectiu**, la seua **concordança** i els seus **graus** (pàg. 46).",
+ "steps": [
+  {
+   "title": "Què és l'adjectiu?",
+   "mood": "contento",
+   "say": "El adjetivo dice **cómo es** el nombre. ¡Y siempre va a juego con él! 👕👖",
+   "body": "L'**adjectiu** és la paraula que **acompanya el nom** i n'indica les **qualitats**.\nAdopta el **gènere** i el **nombre** del substantiu a què es referix, és a dir, hi **concorda**:\n= _un xiquet alt_ · _una xiqueta alta_ · _uns xiquets alts_ · _unes xiquetes altes_"
+  },
+  {
+   "title": "Adjectius de dues terminacions i d'una",
+   "mood": "pensativo",
+   "say": "Unos cambian en femenino (**valent/valenta**) y otros no (**amable**).",
+   "body": "- **Dues terminacions**: tenen acabaments diferents en masculí i en femení: _valent/valenta, tendre/tendra, europeu/europea, pla/plana_.\n- **Una terminació**: la forma del singular no varia: _amable, igual, regular, prudent, altruista, audaç_.\n= _un xic **prudent**_ · _una xica **prudent**_\n> La formació del gènere i del nombre dels adjectius seguix les normes que has vist per als noms: _pla → plans_, _audaç → audaços_."
+  },
+  {
+   "title": "Els graus: positiu i comparatiu",
+   "mood": "decidido",
+   "svg": "<svg viewBox=\"0 0 540 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\">\n<g fill=\"#f08a24\" stroke=\"#fbf7ef\" stroke-width=\"2\"><rect x=\"40\" y=\"110\" width=\"60\" height=\"40\"/><rect x=\"150\" y=\"90\" width=\"60\" height=\"60\"/><rect x=\"260\" y=\"70\" width=\"60\" height=\"80\"/><rect x=\"370\" y=\"40\" width=\"60\" height=\"110\"/><rect x=\"460\" y=\"10\" width=\"60\" height=\"140\"/></g>\n<g fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\"><text x=\"70\" y=\"166\">alta</text><text x=\"180\" y=\"166\">tan alta com</text><text x=\"290\" y=\"166\">més alta que</text><text x=\"400\" y=\"166\">la més alta</text><text x=\"490\" y=\"166\">altíssima</text></g>\n<g fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\"><text x=\"70\" y=\"104\">positiu</text><text x=\"180\" y=\"84\">comparatiu</text><text x=\"290\" y=\"64\">comparatiu</text><text x=\"400\" y=\"34\">superlatiu rel.</text><text x=\"490\" y=\"6\">absolut</text></g></svg>",
+   "say": "Comparar: **més…que** (más), **tan…com** (tan como), **menys…que** (menos).",
+   "body": "L'adjectiu pot expressar la qualitat en diversos **graus**:\n- **Positiu**: presenta la qualitat sense afegir intensitat: _una xica **alta**_.\n- **Comparatiu**: compara una qualitat:\n= superioritat: _Arnau és **més** menut **que** Lluís._\n= igualtat: _Jaume és **tan** menut **com** Lluís._\n= inferioritat: _Joan és **menys** menut **que** Lluís._"
+  },
+  {
+   "title": "El grau superlatiu",
+   "mood": "sorprendido",
+   "say": "**-íssim**: ¡el máximo de los máximos! 🚀",
+   "body": "- **Superlatiu**: expressa la qualitat amb el **major grau** d'intensitat possible:\n= relatiu: _Aquesta aula és **la més** assolellada **de** l'institut._\n= absolut: _Aquesta aula és **assolelladíssima**._\n> El superlatiu absolut es forma amb **-íssim, -íssima, -íssims, -íssimes** (o amb _molt_: _molt assolellada_)."
+  },
+  {
+   "title": "Resum",
+   "mood": "riendo",
+   "say": "¡Listo! Practiquemos. 💪",
+   "body": "- L'adjectiu **concorda** amb el nom en gènere i nombre.\n- **Dues terminacions** (_valent/valenta_) i **una terminació** (_amable, prudent_).\n- Graus: **positiu**, **comparatiu** (superioritat _més…que_, igualtat _tan…com_, inferioritat _menys…que_) i **superlatiu** (relatiu _el més…de_, absolut _-íssim_)."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "v13-e1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Adjectius de **dues terminacions** o d'**una terminació**?",
+   "groups": [
+    {
+     "name": "Dues terminacions",
+     "items": [
+      "valent",
+      "tendre",
+      "europeu",
+      "pla"
+     ]
+    },
+    {
+     "name": "Una terminació",
+     "items": [
+      "amable",
+      "prudent",
+      "altruista",
+      "audaç"
+     ]
+    }
+   ],
+   "hint": "Prova a dir-lo amb _xic_ i amb _xica_: canvia?",
+   "solution": [
+    "**Dues**: valent/valenta, tendre/tendra, europeu/europea, pla/plana.",
+    "**Una**: amable, prudent, altruista, audaç (iguals en masculí i femení)."
+   ]
+  },
+  {
+   "id": "v13-e2",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Fes concordar l'adjectiu.",
+   "text": "unes xiques (valent) ___ · uns camins (pla) ___ · una cançó (tendre) ___ · unes nines (rus) ___",
+   "answers": [
+    [
+     "valentes"
+    ],
+    [
+     "plans"
+    ],
+    [
+     "tendra"
+    ],
+    [
+     "russes"
+    ]
+   ],
+   "hint": "Femení plural → **-es** · _pla_ acaba en vocal tònica → **-ns** · _rus_ → _russa_ → _russes_.",
+   "solution": [
+    "unes xiques **valentes**",
+    "uns camins **plans**",
+    "una cançó **tendra**",
+    "unes nines **russes**"
+   ]
+  },
+  {
+   "id": "v13-e3",
+   "type": "classify",
+   "level": 2,
+   "prompt": "Quin **grau** expressa l'adjectiu?",
+   "groups": [
+    {
+     "name": "Positiu",
+     "items": [
+      "Tens una casa gran."
+     ]
+    },
+    {
+     "name": "Comparatiu",
+     "items": [
+      "Arnau és més menut que Lluís.",
+      "Jaume és tan menut com Lluís.",
+      "Joan és menys menut que Lluís."
+     ]
+    },
+    {
+     "name": "Superlatiu",
+     "items": [
+      "Aquesta aula és la més assolellada de l'institut.",
+      "Aquesta aula és assolelladíssima."
+     ]
+    }
+   ],
+   "hint": "Compara amb algú? → comparatiu. Diu el màxim? → superlatiu.",
+   "solution": [
+    "**Positiu**: _gran_.",
+    "**Comparatiu**: més…que, tan…com, menys…que.",
+    "**Superlatiu**: la més…de (relatiu), -íssima (absolut)."
+   ]
+  },
+  {
+   "id": "v13-e4",
+   "type": "match",
+   "level": 2,
+   "prompt": "Uneix cada oració amb el seu tipus de comparatiu o superlatiu.",
+   "pairs": [
+    [
+     "És més alt que tu.",
+     "Comparatiu de superioritat"
+    ],
+    [
+     "És tan alt com tu.",
+     "Comparatiu d'igualtat"
+    ],
+    [
+     "És menys alt que tu.",
+     "Comparatiu d'inferioritat"
+    ],
+    [
+     "És el més alt de la classe.",
+     "Superlatiu relatiu"
+    ],
+    [
+     "És altíssim.",
+     "Superlatiu absolut"
+    ]
+   ],
+   "hint": "_més_ = superioritat; _tan…com_ = igualtat; _menys_ = inferioritat.",
+   "solution": [
+    "més…que → **superioritat**",
+    "tan…com → **igualtat**",
+    "menys…que → **inferioritat**",
+    "el més…de → **superlatiu relatiu**",
+    "-íssim → **superlatiu absolut**"
+   ]
+  },
+  {
+   "id": "v13-e5",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Escriu el **superlatiu absolut** (-íssim).",
+   "text": "alt → ___ · bonic → ___ · net → ___",
+   "answers": [
+    [
+     "altíssim"
+    ],
+    [
+     "boniquíssim"
+    ],
+    [
+     "netíssim"
+    ]
+   ],
+   "hint": "_bonic_: la **c** davant de **i** es convertix en **qu**.",
+   "solution": [
+    "alt → **altíssim**",
+    "bonic → **boniquíssim** (c → qu)",
+    "net → **netíssim**"
+   ]
+  },
+  {
+   "id": "v13-e6",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Completa el comparatiu.",
+   "text": "Laura és ___ alta ___ Marta (igualtat). · La lluna és ___ gran ___ el sol (inferioritat).",
+   "answers": [
+    [
+     "tan"
+    ],
+    [
+     "com"
+    ],
+    [
+     "menys"
+    ],
+    [
+     "que"
+    ]
+   ],
+   "hint": "Igualtat: **tan … com**. Inferioritat: **menys … que**.",
+   "solution": [
+    "_Laura és **tan** alta **com** Marta._",
+    "_La lluna és **menys** gran **que** el sol._"
+   ]
+  },
+  {
+   "id": "v13-e7",
+   "type": "fill",
+   "level": 3,
+   "prompt": "Substituïx l'expressió entre parèntesis per un **adjectiu**.",
+   "text": "El forner (que treballava molt) ___ es mereixia un bon descans. · Em va regalar unes nines (de Rússia) ___. · Va guardar les joies en una capsa (de metall) ___.",
+   "answers": [
+    [
+     "treballador"
+    ],
+    [
+     "russes"
+    ],
+    [
+     "metàl·lica"
+    ]
+   ],
+   "hint": "Qui treballa molt és… · De Rússia → … · De metall → …",
+   "solution": [
+    "_El forner **treballador**…_",
+    "_unes nines **russes**_",
+    "_una capsa **metàl·lica**_"
+   ]
+  },
+  {
+   "id": "v13-e8",
+   "type": "choice",
+   "level": 1,
+   "prompt": "En _una xica prudent_, l'adjectiu _prudent_ és…",
+   "options": [
+    "d'una terminació",
+    "de dues terminacions",
+    "un nom",
+    "un superlatiu"
+   ],
+   "answer": 0,
+   "hint": "Diries _una xica prudenta_?",
+   "solution": [
+    "_Prudent_ és igual en masculí i femení → **una terminació** ✓"
+   ]
+  },
+  {
+   "id": "v13-e9",
+   "type": "choice",
+   "level": 2,
+   "prompt": "Quina oració té un **superlatiu relatiu**?",
+   "options": [
+    "És la més alta de l'equip.",
+    "És altíssima.",
+    "És tan alta com jo.",
+    "És alta."
+   ],
+   "answer": 0,
+   "hint": "El relatiu compara amb un grup: _el/la més … de_.",
+   "solution": [
+    "_la més alta **de** l'equip_ → **superlatiu relatiu** ✓",
+    "_altíssima_ → absolut; _tan…com_ → comparatiu; _alta_ → positiu."
+   ]
+  },
+  {
+   "id": "v13-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 7,
+   "prompt": "✍️ En el teu folio, descriu físicament i psicològicament un company o una companya (sense dir el nom!). Usa almenys **6 adjectius**, un **comparatiu** i un **superlatiu**.",
+   "checklist": [
+    "Hi ha almenys **6 adjectius** diferents.",
+    "Tots **concorden** amb el nom (gènere i nombre).",
+    "Hi ha un **comparatiu** (_més…que_, _tan…com_ o _menys…que_).",
+    "Hi ha un **superlatiu** (_el més…de_ o _-íssim_).",
+    "Descrius com és **per fora** i **per dins**."
+   ],
+   "model": [
+    "És una xica alta i prima, amb els cabells llargs i arrissats. És més alta que jo i té els ulls verds. És simpatiquíssima, molt generosa i un poc tímida. És la més riallera de la classe."
+   ],
+   "hint": "Primer el físic (alt/a, cabells…), després el caràcter (simpàtic/a, tranquil/-il·la…).",
+   "solution": [
+    "Exemple: _És una xica **alta** i **prima**… És **més alta que** jo… És **simpatiquíssima**… És **la més riallera de** la classe._"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "L'adjectiu concorda amb el nom en…",
+   "options": [
+    "gènere i nombre",
+    "només gènere",
+    "només nombre",
+    "persona"
+   ],
+   "answer": 0,
+   "why": "Adopta el gènere i el nombre del nom."
+  },
+  {
+   "q": "Quin adjectiu és d'**una terminació**?",
+   "options": [
+    "amable",
+    "valent",
+    "tendre",
+    "europeu"
+   ],
+   "answer": 0,
+   "why": "_Amable_ no canvia: _xic amable, xica amable_."
+  },
+  {
+   "q": "_Jaume és tan menut com Lluís_ és un comparatiu…",
+   "options": [
+    "d'igualtat",
+    "de superioritat",
+    "d'inferioritat",
+    "superlatiu"
+   ],
+   "answer": 0,
+   "why": "**tan…com** = igualtat."
+  },
+  {
+   "q": "_Assolelladíssima_ és un superlatiu…",
+   "options": [
+    "absolut",
+    "relatiu",
+    "comparatiu",
+    "positiu"
+   ],
+   "answer": 0,
+   "why": "Format amb **-íssima**: absolut."
+  },
+  {
+   "q": "El femení de _tendre_ és…",
+   "options": [
+    "tendra",
+    "tendre",
+    "tendresa",
+    "tendrà"
+   ],
+   "answer": 0,
+   "why": "_tendre/tendra_: dues terminacions."
+  },
+  {
+   "q": "_Una xica alta_ està en grau…",
+   "options": [
+    "positiu",
+    "comparatiu",
+    "superlatiu",
+    "absolut"
+   ],
+   "answer": 0,
+   "why": "Presenta la qualitat sense intensitat."
+  },
+  {
+   "q": "Quina concordança és correcta?",
+   "options": [
+    "unes cases blanques",
+    "unes cases blancs",
+    "uns cases blanques",
+    "unes casa blanca"
+   ],
+   "answer": 0,
+   "why": "Femení plural: _unes cases blanques_."
+  },
+  {
+   "q": "_Joan és menys menut que Lluís_ és un comparatiu…",
+   "options": [
+    "d'inferioritat",
+    "d'igualtat",
+    "de superioritat",
+    "relatiu"
+   ],
+   "answer": 0,
+   "why": "**menys…que** = inferioritat."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Per què _bonic_ fa _boniquíssim_?",
+   "a": "Per a mantindre el so [k] davant de **i**, la **c** es convertix en **qu**: _bonic → boniquíssim_, _ric → riquíssim_."
+  },
+  {
+   "q": "_Més bo_ o _millor_?",
+   "a": "Les dues formes existixen: _millor_ és el comparatiu de _bo_ (_Aquest pastís és millor_)."
+  },
+  {
+   "q": "Els adjectius d'una terminació tenen plural?",
+   "a": "Sí! Només no canvien en el **gènere**: _un xic prudent → uns xics prudents_, _una xica audaç → unes xiques audaces_."
+  }
+ ]
+}

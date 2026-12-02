@@ -1,0 +1,415 @@
+{
+ "id": "val-t2-3-pronoms",
+ "subject": "valenciano",
+ "unit": "Tema 2 · Gramàtica",
+ "order": 23,
+ "title": "Els pronoms: personals i relatius",
+ "source": "Llibre de valencià · pàg. 71-73",
+ "intro": "Segona part de la gramàtica del Tema 2: **els pronoms** (pàg. 71). Hay que saber **reconocerlos** y decir de **qué tipo** son. ¡Vamos! 🚀",
+ "steps": [
+  {
+   "title": "Què són els pronoms?",
+   "mood": "contento",
+   "say": "Los pronombres **sustituyen** al nombre para no repetirlo. ¡Son los dobles de acción del idioma! 🎬",
+   "body": "Els **pronoms** substituïxen noms i, fins i tot, oracions, per a **evitar repeticions**.\nTots els determinants que has vist poden fer de pronom, **tret dels articles**. A més dels determinants, hi ha els **pronoms demostratius** _açò, això, allò_.\n= _Vols aquest llibre? — No, vull **aquell**._"
+  },
+  {
+   "title": "Pronoms personals forts",
+   "mood": "pensativo",
+   "say": "Los **fuertes** son los de toda la vida: **jo, tu, ell, nosaltres**…",
+   "body": "Els **pronoms personals forts** es referixen a les **persones** que intervenen en la comunicació:\n= **jo, tu, vosté, vós, ell, ella, nosaltres, vosaltres, vostés, ells, elles**\n> _Mosatros_ i _vosatros_ són formes pròpies de la llengua oral i **no** són normatives: escriu **nosaltres** i **vosaltres**.\n> El pronom _jo_ es substituïx per **mi** darrere de la majoria de preposicions: _Jo pense en tu, però tu no penses en **mi**._"
+  },
+  {
+   "title": "Pronoms febles: què fan?",
+   "mood": "decidido",
+   "say": "Los **débiles** van pegados al verbo, delante o detrás, ¡y cambian de forma! 🦎",
+   "body": "Els **pronoms febles**:\n- **Substituïxen els complements del verb**: _Vaig comprar **el pa** → **El** vaig comprar._\n- Presenten **formes diferents** segons que estiguen **davant** o **darrere** del verb:\n= **davant**: _**el** busca_, _**l'**hereta_\n= **darrere**: _trencar-**lo**_, _posa'**l**_"
+  },
+  {
+   "title": "Pronoms febles: les formes (I)",
+   "mood": "pensativo",
+   "say": "Delante del verbo: forma **reforzada** (em, et) o **elidida** (m', t'). Detrás: **plena** (-me) o **reducida** ('m).",
+   "body": "- **1a sing.**: _em_ (em dona) · _m'_ (m'agrada) · _-me_ (dutxar-me) · _'m_ (porta'm)\n- **2a sing.**: _et_ (et regala) · _t'_ (t'estime) · _-te_ (estimar-te) · _'t_ (pentina't)\n- **3a sing. CD masc.**: _el_ (el busca) · _l'_ (l'hereta) · _-lo_ (trencar-lo) · _'l_ (posa'l)\n- **3a sing. CD fem.**: _la_ (la crida) · _l'_ (l'olora) · _-la_ (deixar-la)\n- **3a sing. CI**: _li_ (li indica) · _-li_ (tornar-li)\n- **1a pl.**: _ens_ (ens parla) · _-nos_ (tornar-nos) · _'ns_ (seure'ns)\n- **2a pl.**: _us / vos_ (us demane, vos agraïm) · _-vos_ (agrair-vos) · _-us_ (veure-us)"
+  },
+  {
+   "title": "Pronoms febles: les formes (II)",
+   "mood": "pensativo",
+   "say": "**Ho** sustituye cosas neutras (_això_), **en** sustituye 'de algo' y **hi**, lugares. 📍",
+   "body": "- **3a pl. CD masc.**: _els_ (els trenca) · _-los_ (deixar-los) · _'ls_ (deixa'ls)\n- **3a pl. CD fem.**: _les_ (les amaga) · _-les_ (amagar-les)\n- **3a pl. CI**: _els_ (els diu) · _-los_ (dir-los) · _'ls_ (conta'ls)\n- **Neutre** (CD/Atribut): _ho_ (ho veig) · _-ho_ (amagar-ho)\n- **Reflexiu**: _es_ (es pentina) · _s'_ (s'afaita) · _-se_ (banyar-se) · _'s_ (seure's)\n- **en**: _en_ (en tinc) · _n'_ (n'escric) · _-ne_ (portar-ne) · _'n_ (porta'n)\n- **hi** (adverbial): _hi_ (hi vaig) · _-hi_ (haver-hi)"
+  },
+  {
+   "title": "Substituir el CD i el CI",
+   "mood": "decidido",
+   "say": "Pregunta al verbo: **¿qué?** → CD. **¿A quién?** → CI.",
+   "body": "# Complement directe (CD)\n= _Vam dur **aquests regals**._ → _**Els** vam dur._\n= _Va fer **la redacció** en dos minuts._ → _**La** va fer en dos minuts._\n= _Cuinava **el peix** al forn._ → _**El** cuinava al forn._\n# Complement indirecte (CI)\n= _Aurora comprà contes **als seus nebots**._ → _Aurora **els** comprà contes._\n= _Vau escriure una carta **al president**._ → _**Li** vau escriure una carta._\n> CI singular → **li** · CI plural → **els**."
+  },
+  {
+   "title": "Els pronoms relatius",
+   "mood": "guinando",
+   "say": "Los relativos **unen dos oraciones** y evitan repetir una palabra. 🔗",
+   "body": "Els **pronoms relatius** enllacen dues oracions alhora que substituïxen en la segona un element ja esmentat en la primera, que s'anomena **antecedent**.\nFormes: **que**, **què** (si va precedit de preposició), **on**, **qui**, **el qual, la qual, els quals, les quals**.\n= _Vull anar al **circ**. Em vas recomanar un **circ**._\n= → _Vull anar al **circ** (antecedent) **que** (pron. relatiu) em vas recomanar._"
+  },
+  {
+   "title": "Resum",
+   "mood": "riendo",
+   "say": "¡Lo tienes! Hora de practicar. 💪",
+   "body": "- **Pronoms**: substituïxen noms o oracions; els determinants poden fer de pronom (menys els articles); demostratius neutres _açò, això, allò_.\n- **Forts**: _jo, tu, vosté, vós, ell, ella, nosaltres, vosaltres, vostés, ells, elles_ (no _mosatros_).\n- **Febles**: substituïxen complements; canvien segons van **davant** o **darrere** del verb.\n- CD: _el, la, els, les, ho_ · CI: _li, els_ · _en_, _hi_, reflexiu _es_.\n- **Relatius**: _que, què, on, qui, el qual…_ + **antecedent**."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "v23-e1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "El pronom en negreta és **fort** o **feble**?",
+   "groups": [
+    {
+     "name": "Fort",
+     "items": [
+      "**Jo** volia fer un pastís.",
+      "La peça de Mozart, **ella** ja la coneixia.",
+      "**Vosaltres** em vau escriure."
+     ]
+    },
+    {
+     "name": "Feble",
+     "items": [
+      "No vaig poder fer-**lo**.",
+      "Ella ja **la** coneixia.",
+      "Vosaltres **em** vau escriure."
+     ]
+    }
+   ],
+   "hint": "Els **forts** són _jo, tu, ell, ella, nosaltres_… Els **febles** van enganxats al verb.",
+   "solution": [
+    "**Forts**: _jo_, _ella_, _vosaltres_ (persones del discurs).",
+    "**Febles**: _-lo_, _la_, _em_ (substituïxen complements del verb)."
+   ]
+  },
+  {
+   "id": "v23-e2",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Completa amb la forma correcta del pronom feble.",
+   "text": "Has de procurar animar-___ (et) i veuràs com t'abellix més eixir. · Volia posar-___ (em) una camisa blanca. · Però no ___ (en) tinc cap. · He de comprar-___ (els) uns jerseis.",
+   "answers": [
+    [
+     "te"
+    ],
+    [
+     "me"
+    ],
+    [
+     "en"
+    ],
+    [
+     "los"
+    ]
+   ],
+   "hint": "Darrere d'un verb acabat en consonant (_animar, posar, comprar_) va la forma **plena**: _-te, -me, -los_.",
+   "solution": [
+    "animar-**te**",
+    "posar-**me**",
+    "no **en** tinc cap",
+    "comprar-**los**"
+   ]
+  },
+  {
+   "id": "v23-e3",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Substituïx el **complement directe** per un pronom feble.",
+   "text": "Vam dur aquests regals. → ___ vam dur. · Va fer la redacció en dos minuts. → ___ va fer en dos minuts. · Cuinava el peix al forn. → ___ cuinava al forn.",
+   "answers": [
+    [
+     "els"
+    ],
+    [
+     "la"
+    ],
+    [
+     "el"
+    ]
+   ],
+   "hint": "Masculí plural → _els_ · femení singular → _la_ · masculí singular → _el_.",
+   "solution": [
+    "**Els** vam dur (aquests regals)",
+    "**La** va fer (la redacció)",
+    "**El** cuinava (el peix)"
+   ]
+  },
+  {
+   "id": "v23-e4",
+   "type": "fill",
+   "level": 3,
+   "prompt": "Substituïx el **complement indirecte** per un pronom feble.",
+   "text": "Aurora comprà contes als seus nebots. → Aurora ___ comprà contes. · Vau escriure una carta al president. → ___ vau escriure una carta. · Pagà les entrades a les seues amigues. → ___ pagà les entrades.",
+   "answers": [
+    [
+     "els"
+    ],
+    [
+     "li"
+    ],
+    [
+     "els"
+    ]
+   ],
+   "hint": "CI singular → **li** · CI plural (masculí o femení) → **els**.",
+   "solution": [
+    "Aurora **els** comprà contes (als nebots)",
+    "**Li** vau escriure (al president)",
+    "**Els** pagà les entrades (a les amigues)"
+   ]
+  },
+  {
+   "id": "v23-e5",
+   "type": "match",
+   "level": 2,
+   "prompt": "Uneix cada pronom feble (davant del verb) amb el que substituïx.",
+   "pairs": [
+    [
+     "em",
+     "1a persona singular"
+    ],
+    [
+     "et",
+     "2a persona singular"
+    ],
+    [
+     "li",
+     "CI de 3a persona singular"
+    ],
+    [
+     "ens",
+     "1a persona plural"
+    ],
+    [
+     "ho",
+     "Neutre (això)"
+    ],
+    [
+     "hi",
+     "Adverbial (lloc)"
+    ]
+   ],
+   "hint": "Mira la taula de formes.",
+   "solution": [
+    "em → **1a sing.**",
+    "et → **2a sing.**",
+    "li → **CI 3a sing.**",
+    "ens → **1a pl.**",
+    "ho → **neutre**",
+    "hi → **adverbial**"
+   ]
+  },
+  {
+   "id": "v23-e6",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Completa: _Jo pense en tu, però tu no penses en ___._",
+   "options": [
+    "mi",
+    "jo",
+    "me",
+    "em"
+   ],
+   "answer": 0,
+   "hint": "Darrere de preposició, _jo_ es convertix en…",
+   "solution": [
+    "Darrere de preposició: **mi** ✓ (_en mi, per a mi, amb mi_)."
+   ]
+  },
+  {
+   "id": "v23-e7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina forma **no** és normativa?",
+   "options": [
+    "mosatros",
+    "nosaltres",
+    "vosaltres",
+    "vostés"
+   ],
+   "answer": 0,
+   "hint": "És una forma de la llengua oral.",
+   "solution": [
+    "_Mosatros_ (i _vosatros_) són orals: s'escriu **nosaltres** i **vosaltres** ✓"
+   ]
+  },
+  {
+   "id": "v23-e8",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Unix les oracions amb un **pronom relatiu**.",
+   "text": "Han asfaltat el camí ___ duu a l'hort de Martí. · S'ha comprat un cotxe ___ funciona amb electricitat. · Agafa la cartera ___ hi ha els diners.",
+   "answers": [
+    [
+     "que"
+    ],
+    [
+     "que"
+    ],
+    [
+     "on",
+     "en què",
+     "en la qual"
+    ]
+   ],
+   "hint": "Per a persones i coses: **que**. Per a llocs: **on**.",
+   "solution": [
+    "el camí **que** duu a l'hort",
+    "un cotxe **que** funciona amb electricitat",
+    "la cartera **on** (en què) hi ha els diners"
+   ]
+  },
+  {
+   "id": "v23-e9",
+   "type": "choice",
+   "level": 2,
+   "prompt": "En _Vull anar al circ que em vas recomanar_, quin és l'**antecedent**?",
+   "options": [
+    "el circ",
+    "que",
+    "em",
+    "recomanar"
+   ],
+   "answer": 0,
+   "hint": "L'antecedent és la paraula de la primera oració que el relatiu substituïx.",
+   "solution": [
+    "_que_ substituïx **el circ** → antecedent: **circ** ✓"
+   ]
+  },
+  {
+   "id": "v23-e10",
+   "type": "write",
+   "level": 3,
+   "folio": true,
+   "lines": 6,
+   "prompt": "✍️ En el teu folio, escriu **4 oracions** amb un complement directe o indirecte i, al costat, reescriu-les substituint-lo per un **pronom feble**.",
+   "checklist": [
+    "Hi ha **4 parelles** d'oracions.",
+    "Almenys una té **CD** i una altra **CI**.",
+    "Has usat el pronom correcte (_el, la, els, les_ per al CD; _li, els_ per al CI).",
+    "El pronom va **davant** del verb conjugat (_La vaig llegir_) o **darrere** de l'infinitiu amb guionet (_llegir-la_)."
+   ],
+   "model": [
+    "Vaig llegir la novel·la. → La vaig llegir.",
+    "Compre els pantalons. → Els compre.",
+    "Envie un missatge a Marta. → Li envie un missatge.",
+    "Vull veure els meus cosins. → Vull veure'ls."
+   ],
+   "hint": "Pregunta al verb _què?_ (CD) i _a qui?_ (CI).",
+   "solution": [
+    "_Vaig llegir la novel·la → **La** vaig llegir._",
+    "_Compre els pantalons → **Els** compre._",
+    "_Envie un missatge a Marta → **Li** envie un missatge._",
+    "_Vull veure els meus cosins → Vull veure'**ls**._"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "Els pronoms servixen per a…",
+   "options": [
+    "evitar repeticions substituint noms o oracions",
+    "acompanyar sempre el nom",
+    "unir dues paraules iguals",
+    "indicar el temps del verb"
+   ],
+   "answer": 0,
+   "why": "Substituïxen noms (i oracions) per a no repetir."
+  },
+  {
+   "q": "Quin és un pronom personal **fort**?",
+   "options": [
+    "nosaltres",
+    "ens",
+    "li",
+    "ho"
+   ],
+   "answer": 0,
+   "why": "_ens, li, ho_ són febles."
+  },
+  {
+   "q": "Els pronoms febles substituïxen…",
+   "options": [
+    "els complements del verb",
+    "el subjecte sempre",
+    "els articles",
+    "les preposicions"
+   ],
+   "answer": 0,
+   "why": "_Vaig comprar el pa → El vaig comprar._"
+  },
+  {
+   "q": "_Vau escriure una carta **al president**_ → …",
+   "options": [
+    "Li vau escriure una carta.",
+    "El vau escriure una carta.",
+    "La vau escriure.",
+    "Els vau escriure una carta."
+   ],
+   "answer": 0,
+   "why": "CI singular → **li**."
+  },
+  {
+   "q": "_Cuinava **el peix**_ → …",
+   "options": [
+    "El cuinava.",
+    "Li cuinava.",
+    "Ho cuinava.",
+    "La cuinava."
+   ],
+   "answer": 0,
+   "why": "CD masculí singular → **el**."
+  },
+  {
+   "q": "Quins són pronoms **demostratius neutres**?",
+   "options": [
+    "açò, això, allò",
+    "aquest, aquell",
+    "el, la, els",
+    "que, qui, on"
+   ],
+   "answer": 0,
+   "why": "Els neutres no tenen gènere: _açò, això, allò_."
+  },
+  {
+   "q": "El pronom relatiu **que** en _el cotxe que funciona amb electricitat_ substituïx…",
+   "options": [
+    "el cotxe",
+    "electricitat",
+    "funciona",
+    "amb"
+   ],
+   "answer": 0,
+   "why": "L'antecedent és _el cotxe_."
+  },
+  {
+   "q": "Quina forma és correcta?",
+   "options": [
+    "posar-me",
+    "posar-em",
+    "posar'm",
+    "me posar"
+   ],
+   "answer": 0,
+   "why": "Darrere d'un infinitiu acabat en consonant: forma **plena** amb guionet."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quan s'usa _-me_ i quan _'m_?",
+   "a": "Darrere del verb: si el verb acaba en **consonant** o en **-u**, va la forma **plena** amb guionet (_dutxar-**me**_, _deixar-**lo**_, _compreu-**lo**_). Si acaba en **vocal**, va la forma **reduïda** amb apòstrof (_porta'**m**_, _deixa'**l**_, _veure'**m**_)."
+  },
+  {
+   "q": "Com distingisc el CD del CI?",
+   "a": "Pregunta al verb: **què?** → CD (_Compre **el pa**_). **A qui?** → CI (_Done el pa **a Joan**_). El CI sol portar **a/al/als**."
+  },
+  {
+   "q": "_Us_ o _vos_?",
+   "a": "Davant del verb, en valencià les dues són correctes: _**Us** demane un favor_ / _**Vos** demane un favor_."
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "id": "val-t2-1-roba",
+ "subject": "valenciano",
+ "unit": "Tema 2 · Vocabulari",
+ "order": 21,
+ "title": "Vocabulari: roba i complements",
+ "source": "Classroom · Vocabulari Tema 2 (paraules i refranys)",
+ "intro": "**Tema 2**: vocabulario de **la roba i els complements** (ropa y complementos) y dos **refranes** que entran en el examen. 👗👟",
+ "steps": [
+  {
+   "title": "Peces de roba (I)",
+   "mood": "contento",
+   "svg": "<svg viewBox=\"0 0 540 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\" font-size=\"12\">\n<g fill=\"#f08a24\" stroke=\"#fbf7ef\" stroke-width=\"2\">\n<path d=\"M30 40 L60 25 L75 35 L90 25 L120 40 L110 60 L100 55 L100 120 L50 120 L50 55 L40 60 Z\"/>\n<path d=\"M160 30 H220 L225 120 H198 L190 70 L182 120 H155 Z\"/>\n<path d=\"M260 100 Q260 80 280 80 H330 Q345 80 345 100 V112 H260 Z\"/>\n<rect x=\"385\" y=\"55\" width=\"70\" height=\"55\" rx=\"8\"/><path d=\"M400 55 Q420 25 440 55\" fill=\"none\"/>\n<circle cx=\"500\" cy=\"80\" r=\"22\" fill=\"none\"/><circle cx=\"500\" cy=\"80\" r=\"6\"/></g>\n<g fill=\"#fbf7ef\" text-anchor=\"middle\"><text x=\"75\" y=\"145\">la samarreta</text><text x=\"190\" y=\"145\">els pantalons</text><text x=\"302\" y=\"145\">la sabatilla</text><text x=\"420\" y=\"145\">la bossa</text><text x=\"500\" y=\"145\">l'anell</text></g></svg>",
+   "say": "Una **peça de roba** es una **prenda**. ¡Vamos a vestirnos en valenciano! 👕",
+   "body": "- **la peça de roba** → la prenda\n- **la samarreta** → la camiseta\n- **la brusa** → la blusa\n- **el jersei** → el jersey\n- **el suèter** → el suéter\n- **la dessuadora** → la sudadera\n- **la jaqueta** → la chaqueta\n- **l'abric** → el abrigo\n- **el jupetí** → el chaleco"
+  },
+  {
+   "title": "Peces de roba (II)",
+   "mood": "pensativo",
+   "say": "**Xandall** con **x** y **dessuadora** con **ss**. ¡Fíjate en la ortografía!",
+   "body": "- **els pantalons** → los pantalones\n- **la falda** → la falda\n- **el vestit** → el vestido / el traje\n- **el xandall** → el chándal\n- **el pijama** → el pijama\n- **el banyador** → el bañador\n- **el barnús** → el albornoz\n- **els calçotets** → los calzoncillos\n- **els sostenidors** → el sujetador"
+  },
+  {
+   "title": "Peus i parts de la roba",
+   "mood": "decidido",
+   "say": "**Calcetí** son los calcetines y **calça**, las medias. 🧦",
+   "body": "- **la sabata** → el zapato\n- **la sabatilla** → la zapatilla\n- **l'espardenya** → la alpargata (espardeña)\n- **les sandàlies** → las sandalias\n- **el calcetí** → el calcetín\n- **la calça** → la media\n- **la mànega** → la manga\n- **la butxaca** → el bolsillo\n- **el cotó** → el algodón"
+  },
+  {
+   "title": "Complements i joies",
+   "mood": "guinando",
+   "say": "**Arracada** es pendiente. ¡Suena raro, pero es precioso! 💎",
+   "body": "- **la joia** → la joya\n- **l'anell** → el anillo\n- **l'arracada** → el pendiente\n- **el penjoll** → el colgante\n- **la polsera** → la pulsera\n- **el collar** → el collar\n- **el rellotge** → el reloj\n- **el mocador** → el pañuelo\n- **el barret** → el sombrero\n- **la bossa** → el bolso"
+  },
+  {
+   "title": "Refranys i dites",
+   "mood": "riendo",
+   "say": "Estos dos refranes **entran en el examen**. ¡Apréndete también qué significan! 🧠",
+   "body": "# La roba bruta es renta a casa.\nVol dir que els **problemes de la família** (o del grup) s'han de resoldre **en privat**, sense contar-los a tothom.\n> En castellà: _Los trapos sucios se lavan en casa._\n# Canviar de camisa.\nVol dir **canviar d'opinió** (o de bàndol) **per obtindre algo a canvi**.\n> En castellà: _Cambiar de chaqueta._"
+  },
+  {
+   "title": "Resum",
+   "mood": "contento",
+   "say": "¡A practicar! Si quieres, haz tarjetas en papel: valenciano por un lado, castellano por el otro. 🗂️",
+   "body": "- **Roba**: samarreta, brusa, jersei, suèter, dessuadora, jaqueta, abric, jupetí, pantalons, falda, vestit, xandall, pijama, banyador, barnús, calçotets, sostenidors.\n- **Peus**: sabata, sabatilla, espardenya, sandàlies, calcetí, calça.\n- **Parts**: mànega, butxaca. **Teixit**: cotó.\n- **Complements**: joia, anell, arracada, penjoll, polsera, collar, rellotge, mocador, barret, bossa.\n- **Refranys**: _La roba bruta es renta a casa_ · _Canviar de camisa_."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "v21-e1",
+   "type": "match",
+   "level": 1,
+   "prompt": "Uneix cada complement amb la seua traducció.",
+   "pairs": [
+    [
+     "l'arracada",
+     "el pendiente"
+    ],
+    [
+     "el penjoll",
+     "el colgante"
+    ],
+    [
+     "la polsera",
+     "la pulsera"
+    ],
+    [
+     "l'anell",
+     "el anillo"
+    ],
+    [
+     "el mocador",
+     "el pañuelo"
+    ],
+    [
+     "el barret",
+     "el sombrero"
+    ]
+   ],
+   "hint": "_Polsera_ es posa al **canell**, com en castellà la _pulsera_.",
+   "solution": [
+    "arracada → **pendiente**",
+    "penjoll → **colgante**",
+    "polsera → **pulsera**",
+    "anell → **anillo**",
+    "mocador → **pañuelo**",
+    "barret → **sombrero**"
+   ]
+  },
+  {
+   "id": "v21-e2",
+   "type": "match",
+   "level": 1,
+   "prompt": "Uneix cada peça de roba amb la seua traducció.",
+   "pairs": [
+    [
+     "el jupetí",
+     "el chaleco"
+    ],
+    [
+     "el barnús",
+     "el albornoz"
+    ],
+    [
+     "la dessuadora",
+     "la sudadera"
+    ],
+    [
+     "la butxaca",
+     "el bolsillo"
+    ],
+    [
+     "la mànega",
+     "la manga"
+    ],
+    [
+     "la calça",
+     "la media"
+    ]
+   ],
+   "hint": "_Barnús_ el portes en eixir de la dutxa. 🛁",
+   "solution": [
+    "jupetí → **chaleco**",
+    "barnús → **albornoz**",
+    "dessuadora → **sudadera**",
+    "butxaca → **bolsillo**",
+    "mànega → **manga**",
+    "calça → **media**"
+   ]
+  },
+  {
+   "id": "v21-e3",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Escriu la paraula en valencià (compte amb l'ortografia!).",
+   "text": "chándal → el ___ · reloj → el ___ · zapato → la ___ · camiseta → la ___",
+   "answers": [
+    [
+     "xandall"
+    ],
+    [
+     "rellotge"
+    ],
+    [
+     "sabata"
+    ],
+    [
+     "samarreta"
+    ]
+   ],
+   "hint": "_xandall_ amb **x** i **ll** · _rellotge_ amb **tg** · _samarreta_ amb **rr**.",
+   "solution": [
+    "el **xandall**",
+    "el **rellotge**",
+    "la **sabata**",
+    "la **samarreta**"
+   ]
+  },
+  {
+   "id": "v21-e4",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Classifica: **roba**, **calçat** (per als peus) o **complement**.",
+   "groups": [
+    {
+     "name": "Roba",
+     "items": [
+      "la brusa",
+      "el jersei",
+      "la falda",
+      "l'abric"
+     ]
+    },
+    {
+     "name": "Calçat",
+     "items": [
+      "l'espardenya",
+      "les sandàlies",
+      "la sabatilla"
+     ]
+    },
+    {
+     "name": "Complement",
+     "items": [
+      "la polsera",
+      "el collar",
+      "la bossa"
+     ]
+    }
+   ],
+   "hint": "Calçat = el que es posa als peus.",
+   "solution": [
+    "**Roba**: brusa, jersei, falda, abric.",
+    "**Calçat**: espardenya, sandàlies, sabatilla.",
+    "**Complements**: polsera, collar, bossa."
+   ]
+  },
+  {
+   "id": "v21-e5",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Què vol dir **la roba bruta es renta a casa**?",
+   "options": [
+    "Els problemes de la família s'han de resoldre en privat.",
+    "Cal llavar la roba a mà.",
+    "La roba bruta fa mala olor.",
+    "Cal canviar-se de roba cada dia."
+   ],
+   "answer": 0,
+   "hint": "En castellà: _los trapos sucios se lavan en casa_.",
+   "solution": [
+    "Els **problemes privats** (de família o del grup) es resolen **dins de casa**, sense contar-los a tothom ✓"
+   ]
+  },
+  {
+   "id": "v21-e6",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Què vol dir **canviar de camisa**?",
+   "options": [
+    "Canviar d'opinió per obtindre algo a canvi",
+    "Comprar roba nova",
+    "Llavar la camisa",
+    "Vestir-se de festa"
+   ],
+   "answer": 0,
+   "hint": "En castellà diem _cambiar de chaqueta_.",
+   "solution": [
+    "**Canviar de camisa** = canviar d'opinió (o de bàndol) **per interés** ✓"
+   ]
+  },
+  {
+   "id": "v21-e7",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Completa amb la peça de roba adequada.",
+   "text": "Per a anar a la platja em pose el ___. · Quan isc de la dutxa em pose el ___. · Per a fer esport em pose el ___.",
+   "answers": [
+    [
+     "banyador"
+    ],
+    [
+     "barnús"
+    ],
+    [
+     "xandall"
+    ]
+   ],
+   "hint": "platja → bañador · dutxa → albornoz · esport → chándal.",
+   "solution": [
+    "el **banyador**",
+    "el **barnús**",
+    "el **xandall**"
+   ]
+  },
+  {
+   "id": "v21-e8",
+   "type": "choice",
+   "level": 2,
+   "prompt": "Com es diu _bolsillo_ en valencià?",
+   "options": [
+    "la butxaca",
+    "la bossa",
+    "la mànega",
+    "el mocador"
+   ],
+   "answer": 0,
+   "hint": "La **bossa** és el bolso; el bolsillo és part de la roba.",
+   "solution": [
+    "_Bolsillo_ = **la butxaca** ✓",
+    "_La bossa_ = el bolso."
+   ]
+  },
+  {
+   "id": "v21-e9",
+   "type": "fill",
+   "level": 2,
+   "prompt": "Completa les paraules.",
+   "text": "Els calcetins són de ___ (algodón). · Porte una ___ (pulsera) d'or. · Els ___ (calzoncillos) estan en el calaix.",
+   "answers": [
+    [
+     "cotó"
+    ],
+    [
+     "polsera"
+    ],
+    [
+     "calçotets"
+    ]
+   ],
+   "hint": "_cotó_ porta accent · _calçotets_ amb **ç**.",
+   "solution": [
+    "de **cotó**",
+    "una **polsera**",
+    "els **calçotets**"
+   ]
+  },
+  {
+   "id": "v21-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 6,
+   "prompt": "✍️ En el teu folio, descriu què portes hui (o el teu modelet preferit) amb almenys **8 paraules** del vocabulari, i acaba amb una oració que use un dels **dos refranys**.",
+   "checklist": [
+    "Hi ha almenys **8 paraules** de roba o complements.",
+    "Cada nom porta el seu **article** correcte.",
+    "Les paraules estan **ben escrites** (repassa _xandall, rellotge, samarreta_…).",
+    "Has usat _La roba bruta es renta a casa_ o _Canviar de camisa_ amb el seu sentit."
+   ],
+   "model": [
+    "Hui porte una samarreta blanca de cotó, uns pantalons blaus, una dessuadora grisa i unes sabatilles. També porte un rellotge, una polsera i unes arracades. En la butxaca duc un mocador. El meu germà diu que ja no li agrada el futbol perquè li han regalat una consola: ha canviat de camisa!"
+   ],
+   "hint": "Comença pel cap i baixa fins als peus, i no oblides els complements.",
+   "solution": [
+    "Exemple: _Hui porte una **samarreta** de **cotó**, uns **pantalons**, una **dessuadora**, unes **sabatilles**, un **rellotge**, una **polsera**, unes **arracades** i un **mocador** en la **butxaca**…_"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "**L'arracada** és…",
+   "options": [
+    "el pendiente",
+    "el anillo",
+    "la pulsera",
+    "el collar"
+   ],
+   "answer": 0,
+   "why": "Arracada = pendiente."
+  },
+  {
+   "q": "**El jupetí** és…",
+   "options": [
+    "el chaleco",
+    "el jersey",
+    "el pijama",
+    "el bañador"
+   ],
+   "answer": 0,
+   "why": "Jupetí = chaleco."
+  },
+  {
+   "q": "**La mànega** és…",
+   "options": [
+    "la manga",
+    "la media",
+    "el mango",
+    "la mancha"
+   ],
+   "answer": 0,
+   "why": "Mànega = manga."
+  },
+  {
+   "q": "_Albornoz_ en valencià és…",
+   "options": [
+    "el barnús",
+    "el banyador",
+    "el xandall",
+    "l'abric"
+   ],
+   "answer": 0,
+   "why": "Albornoz = barnús."
+  },
+  {
+   "q": "**L'espardenya** és…",
+   "options": [
+    "la alpargata",
+    "la zapatilla",
+    "la sandalia",
+    "el calcetín"
+   ],
+   "answer": 0,
+   "why": "Espardenya = alpargata (espardeña)."
+  },
+  {
+   "q": "Quina paraula està **ben escrita**?",
+   "options": [
+    "rellotge",
+    "rellotje",
+    "relotge",
+    "rellotgy"
+   ],
+   "answer": 0,
+   "why": "S'escriu **rellotge**."
+  },
+  {
+   "q": "_La roba bruta es renta a casa_ equival a…",
+   "options": [
+    "Los trapos sucios se lavan en casa",
+    "Cambiar de chaqueta",
+    "Más vale tarde que nunca",
+    "Ir de punta en blanco"
+   ],
+   "answer": 0,
+   "why": "Els problemes privats es resolen en privat."
+  },
+  {
+   "q": "_Canviar de camisa_ vol dir…",
+   "options": [
+    "canviar d'opinió per obtindre algo a canvi",
+    "vestir-se millor",
+    "anar a comprar roba",
+    "tindre calor"
+   ],
+   "answer": 0,
+   "why": "És canviar de bàndol per interés."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Calça i calcetí són el mateix?",
+   "a": "No: el **calcetí** és el calcetín (curt) i la **calça** és la media (cobrix el peu i la cama)."
+  },
+  {
+   "q": "En els meus apunts posa _jopetí_ i _rellotgy_. Està bé?",
+   "a": "No del tot: s'escriu **jupetí** (amb **u**) i **rellotge** (acaba en **-ge**). Corregix-ho en la teua llista."
+  },
+  {
+   "q": "Vestit és vestido o traje?",
+   "a": "Les dues coses! **Vestit** pot ser el vestido d'una dona o el traje d'un home."
+  }
+ ]
+}
