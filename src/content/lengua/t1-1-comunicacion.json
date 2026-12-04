@@ -1,0 +1,412 @@
+{
+ "id": "lengua-t1-1-comunicacion",
+ "subject": "lengua",
+ "unit": "Tema 1 · 1",
+ "order": 11,
+ "title": "La comunicación y sus elementos",
+ "source": "Vicens Vives · Comunidad en Red · Tema 1, págs. 6-7",
+ "intro": "Empezamos el **Tema 1: ¿Qué determina nuestra comunicación?** Primero, lo básico: qué es comunicarse y qué piezas hacen falta.",
+ "steps": [
+  {
+   "title": "¿Qué es la comunicación?",
+   "mood": "contento",
+   "say": "Comunicarse es como pasarse un balón: alguien lo lanza y alguien lo recibe. ⚽",
+   "body": "> La **comunicación** es el **intercambio de información** entre dos o más **interlocutores**.\nHablamos y escribimos para relacionarnos con las personas de nuestro entorno. Y siempre lo hacemos **con un fin**: a eso se le llama **intención comunicativa**.\n- Si le escribes a tu amiga «¡Mañana hay examen de Lengua!», tu intención es **informar**.\n- Si le dices «¡Estoy de los nervios!», tu intención es **expresar** cómo te sientes.\n- Si le pides «¡Pásame los apuntes, porfa!», tu intención es **convencerla** de que haga algo.\nComo hablamos con distintas intenciones, el lenguaje cumple distintas **funciones** (las verás en el siguiente bloque)."
+  },
+  {
+   "title": "Los elementos de la comunicación",
+   "mood": "pensativo",
+   "say": "Mira el esquema: el mensaje viaja por el **canal** del emisor al receptor. 📡",
+   "body": "Para que haya comunicación hacen falta **seis elementos**:\n- **Emisor**: quien inicia la comunicación y envía el mensaje.\n- **Receptor**: quien recibe el mensaje y lo **descodifica** (lo comprende) para poder responder.\n- **Mensaje**: la información que se transmite.\n- **Código**: el conjunto de signos y reglas con que se crea el mensaje. Puede ser **verbal** (el español, el valenciano…) o **no verbal** (gestos, miradas, imágenes, emojis…).\n- **Canal**: el medio físico por el que viaja el mensaje (el aire de la voz, el teléfono, una carta, el ordenador…).\n- **Contexto**: las circunstancias de **tiempo**, **lugar** y **sociales** que ayudan a entender el mensaje del todo.\n> **Descodificar** un mensaje significa **comprenderlo**.",
+   "svg": "<svg viewBox=\"0 0 540 230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#e0587a\"/></marker></defs><rect x=\"10\" y=\"90\" width=\"120\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"70.0\" y=\"113.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">EMISOR</text><text x=\"70.0\" y=\"129.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">quien envía</text><rect x=\"205\" y=\"90\" width=\"130\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"270.0\" y=\"113.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">MENSAJE</text><text x=\"270.0\" y=\"129.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">lo que se dice</text><rect x=\"410\" y=\"90\" width=\"120\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"470.0\" y=\"113.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">RECEPTOR</text><text x=\"470.0\" y=\"129.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">quien recibe</text><line x1=\"132\" y1=\"113\" x2=\"203\" y2=\"113\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"337\" y1=\"113\" x2=\"408\" y2=\"113\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"205\" y=\"10\" width=\"130\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"270.0\" y=\"33.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">CÓDIGO</text><text x=\"270.0\" y=\"49.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">idioma, signos</text><line x1=\"270\" y1=\"58\" x2=\"270\" y2=\"88\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"205\" y=\"174\" width=\"130\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"270.0\" y=\"197.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">CONTEXTO</text><text x=\"270.0\" y=\"213.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">dónde, cuándo</text><line x1=\"270\" y1=\"172\" x2=\"270\" y2=\"140\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><text x=\"167\" y=\"105\" fill=\"#ffd88a\" font-size=\"12\" text-anchor=\"middle\">canal</text><text x=\"372\" y=\"105\" fill=\"#ffd88a\" font-size=\"12\" text-anchor=\"middle\">canal</text></svg>"
+  },
+  {
+   "title": "Un ejemplo de tu vida",
+   "mood": "guinando",
+   "say": "Seis preguntas, seis elementos. ¡Fácil! 😉",
+   "body": "Le mandas a tu madre un **audio de WhatsApp**: «Mamá, salgo a las cinco, ¿me recoges?».\n- **Emisor**: tú.\n- **Receptor**: tu madre.\n- **Mensaje**: que sales a las cinco y si te puede recoger.\n- **Código**: el español (lenguaje verbal).\n- **Canal**: el móvil (WhatsApp, un audio).\n- **Contexto**: un día de clase, desde el instituto, entre madre e hija.\n> Truco: para encontrar cada elemento, hazte preguntas: **¿quién habla?** (emisor) **¿a quién?** (receptor) **¿qué dice?** (mensaje) **¿con qué signos?** (código) **¿por dónde?** (canal) **¿dónde y cuándo?** (contexto)."
+  },
+  {
+   "title": "Lenguaje verbal y no verbal",
+   "mood": "riendo",
+   "say": "Un 😂 dice mucho sin decir ni una palabra. Eso es lenguaje **no verbal**.",
+   "body": "Podemos intercambiar información de dos maneras:\n- **Lenguaje verbal**: usando la **palabra** (escuchar, hablar, leer y escribir).\n- **Lenguaje no verbal**: comunicando **sin palabras**: gestos, miradas, movimientos, el tono, los emojis 😍😡😂…\n> **Recuerda**: el **lenguaje oral** es más sencillo y expresivo que el **escrito** gracias a la comunicación no verbal (cuando hablas, también hablan tu cara y tus manos).\nPor eso en los chats usamos emojis: ¡para poner la cara que no se ve!"
+  },
+  {
+   "title": "La intención decide el tipo de texto",
+   "mood": "decidido",
+   "say": "¿Quieres contar, describir, explicar u opinar? Eso decide el texto. 📝",
+   "body": "Según lo que queramos conseguir, elegimos un tipo de texto:\n- **Narración**: cuenta lo que les pasa a unos personajes (un cuento, una noticia).\n- **Descripción**: cuenta **cómo son** personas, lugares o sentimientos.\n- **Diálogo**: reproduce las palabras de unos personajes.\n- **Exposición**: **explica** una información de forma objetiva (tu libro de texto).\n- **Argumentación**: **defiende ideas** y da opiniones (un artículo de opinión).",
+   "svg": "<svg viewBox=\"0 0 540 130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><rect x=\"5\" y=\"10\" width=\"100\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"55.0\" y=\"35.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Narración</text><text x=\"55.0\" y=\"51.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">cuenta hechos</text><rect x=\"112\" y=\"10\" width=\"100\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"162.0\" y=\"35.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Descripción</text><text x=\"162.0\" y=\"51.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">cómo es</text><rect x=\"219\" y=\"10\" width=\"100\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"269.0\" y=\"35.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Diálogo</text><text x=\"269.0\" y=\"51.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">habla gente</text><rect x=\"326\" y=\"10\" width=\"100\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"376.0\" y=\"35.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Exposición</text><text x=\"376.0\" y=\"51.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">explica</text><rect x=\"433\" y=\"10\" width=\"100\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"483.0\" y=\"35.0\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">Argumentación</text><text x=\"483.0\" y=\"51.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">opina</text><text x=\"270\" y=\"100\" fill=\"#e0587a\" font-size=\"15\" text-anchor=\"middle\">La INTENCIÓN decide el tipo de texto</text></svg>"
+  },
+  {
+   "title": "Los textos multimodales",
+   "mood": "riendo",
+   "say": "Un meme es un texto multimodal: imagen + palabras. ¡Ya eres experta! 😄",
+   "body": "> Los **textos multimodales** combinan **diferentes códigos** (palabras, imágenes, sonidos, gestos, espacio…) para reforzar el mensaje.\nEjemplos: un cartel publicitario, un vídeo de YouTube, un pódcast con música, una infografía, un meme.\nEn tu libro aparece la campaña **#JuntosReciclamosVidrio**: combina dibujos, colores y texto («Ayúdanos a conseguir el reto») para **convencernos** de reciclar."
+  },
+  {
+   "title": "Resumen",
+   "mood": "decidido",
+   "say": "¡Bloque listo! Ahora, a practicar. 💪",
+   "body": "- **Comunicación**: intercambio de información entre dos o más interlocutores, siempre con una **intención**.\n- **Elementos**: emisor, receptor, mensaje, código, canal y contexto.\n- **Descodificar** = comprender.\n- **Verbal** (palabras) / **no verbal** (gestos, imágenes, emojis).\n- **Tipos de texto**: narración, descripción, diálogo, exposición, argumentación.\n- **Multimodal**: mezcla varios códigos."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l11-e1",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada **elemento** con su definición.",
+   "pairs": [
+    [
+     "Emisor",
+     "Quien envía el mensaje"
+    ],
+    [
+     "Receptor",
+     "Quien recibe y descodifica el mensaje"
+    ],
+    [
+     "Mensaje",
+     "La información que se transmite"
+    ],
+    [
+     "Código",
+     "Signos y reglas para crear el mensaje"
+    ],
+    [
+     "Canal",
+     "Medio físico por el que viaja"
+    ],
+    [
+     "Contexto",
+     "Circunstancias de tiempo, lugar y sociales"
+    ]
+   ],
+   "hint": "Recuerda las preguntas: ¿quién habla? ¿a quién? ¿qué dice? ¿con qué signos? ¿por dónde? ¿dónde y cuándo?",
+   "solution": [
+    "**Emisor** → quien envía.",
+    "**Receptor** → quien recibe y descodifica.",
+    "**Mensaje** → la información.",
+    "**Código** → signos y reglas.",
+    "**Canal** → medio físico.",
+    "**Contexto** → tiempo, lugar y circunstancias sociales."
+   ]
+  },
+  {
+   "id": "l11-e2",
+   "type": "choice",
+   "level": 1,
+   "prompt": "La profesora escribe en la pizarra: «El examen es el lunes». ¿Cuál es el **canal**?",
+   "options": [
+    "La pizarra",
+    "La profesora",
+    "El español",
+    "La clase de 2.º ESO"
+   ],
+   "answer": 0,
+   "hint": "El canal es el **medio físico** por donde viaja el mensaje.",
+   "solution": [
+    "La profesora es el emisor; el español, el código; la clase, el receptor.",
+    "El mensaje viaja por la **pizarra** → es el **canal** ✓"
+   ],
+   "why": "El canal no es una persona ni un idioma: es el medio físico (pizarra, papel, teléfono, aire…)."
+  },
+  {
+   "id": "l11-e3",
+   "type": "classify",
+   "level": 1,
+   "prompt": "¿Es lenguaje **verbal** o **no verbal**?",
+   "groups": [
+    {
+     "name": "Verbal",
+     "items": [
+      "Un audio de WhatsApp",
+      "Una carta",
+      "Leer un libro"
+     ]
+    },
+    {
+     "name": "No verbal",
+     "items": [
+      "Guiñar un ojo",
+      "Un emoji 😂",
+      "Encogerse de hombros"
+     ]
+    }
+   ],
+   "hint": "Verbal = usa **palabras** (habladas o escritas). No verbal = sin palabras.",
+   "solution": [
+    "**Verbal**: audio, carta, libro (hay palabras).",
+    "**No verbal**: guiño, emoji, encogerse de hombros (sin palabras)."
+   ]
+  },
+  {
+   "id": "l11-e4",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa la definición.",
+   "text": "La comunicación es el ___ de información entre dos o más ___.",
+   "answers": [
+    [
+     "intercambio"
+    ],
+    [
+     "interlocutores",
+     "personas",
+     "hablantes"
+    ]
+   ],
+   "hint": "Es la definición del libro: «el … de información entre dos o más …».",
+   "solution": [
+    "La comunicación es el **intercambio** de información entre dos o más **interlocutores**."
+   ]
+  },
+  {
+   "id": "l11-e5",
+   "type": "choice",
+   "level": 1,
+   "prompt": "¿Qué significa **descodificar** un mensaje?",
+   "options": [
+    "Comprenderlo",
+    "Enviarlo",
+    "Escribirlo en clave secreta",
+    "Borrarlo"
+   ],
+   "answer": 0,
+   "hint": "Lo hace el **receptor** cuando recibe el mensaje.",
+   "solution": [
+    "El receptor recibe el mensaje y lo **descodifica**, es decir, lo **comprende** ✓"
+   ]
+  },
+  {
+   "id": "l11-e6",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada **tipo de texto** con lo que hace.",
+   "pairs": [
+    [
+     "Narración",
+     "Cuenta lo que les pasa a unos personajes"
+    ],
+    [
+     "Descripción",
+     "Cuenta cómo son personas, lugares o sentimientos"
+    ],
+    [
+     "Diálogo",
+     "Reproduce las palabras de unos personajes"
+    ],
+    [
+     "Exposición",
+     "Explica una información de forma objetiva"
+    ],
+    [
+     "Argumentación",
+     "Defiende ideas y expresa opiniones"
+    ]
+   ],
+   "hint": "Piensa en el verbo: contar, describir, hablar, explicar, opinar.",
+   "solution": [
+    "Narración → contar hechos.",
+    "Descripción → cómo es algo.",
+    "Diálogo → palabras de personajes.",
+    "Exposición → explicar objetivamente.",
+    "Argumentación → opinar y defender ideas."
+   ]
+  },
+  {
+   "id": "l11-e7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Lees un artículo que dice: «Creo que el móvil debería prohibirse en los recreos porque…». ¿Qué tipo de texto es?",
+   "options": [
+    "Argumentación",
+    "Narración",
+    "Descripción",
+    "Diálogo"
+   ],
+   "answer": 0,
+   "hint": "«Creo que…», «porque…»: ¿cuenta, describe u **opina**?",
+   "solution": [
+    "El autor da su opinión («creo que») y la justifica («porque»).",
+    "Defender ideas = **argumentación** ✓"
+   ]
+  },
+  {
+   "id": "l11-e8",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Un cartel con una foto, un dibujo y el lema «¡Recicla el vidrio!» es un texto…",
+   "options": [
+    "multimodal",
+    "solo verbal",
+    "solo no verbal",
+    "oral"
+   ],
+   "answer": 0,
+   "hint": "Mezcla palabras e imágenes: ¿cuántos códigos usa?",
+   "solution": [
+    "Combina **varios códigos** (imagen + palabras) para reforzar el mensaje.",
+    "Por eso es **multimodal** ✓"
+   ]
+  },
+  {
+   "id": "l11-e9",
+   "type": "order",
+   "level": 1,
+   "prompt": "Ordena lo que ocurre en un acto de comunicación.",
+   "items": [
+    "El emisor quiere transmitir algo",
+    "Elige un código y crea el mensaje",
+    "El mensaje viaja por el canal",
+    "El receptor lo descodifica",
+    "El receptor puede responder"
+   ],
+   "hint": "Empieza por quien tiene algo que decir y acaba en quien responde.",
+   "solution": [
+    "1. El emisor quiere transmitir algo.",
+    "2. Elige un código y crea el mensaje.",
+    "3. El mensaje viaja por el canal.",
+    "4. El receptor lo descodifica (lo comprende).",
+    "5. El receptor puede responder."
+   ]
+  },
+  {
+   "id": "l11-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 6,
+   "prompt": "✍️ En tu folio, piensa en el **último mensaje** que has enviado (WhatsApp, una nota, una llamada…) y escribe sus **seis elementos**: emisor, receptor, mensaje, código, canal y contexto. Di también si usaste algo de **lenguaje no verbal**.",
+   "checklist": [
+    "Están los **seis** elementos, cada uno con su nombre.",
+    "El **canal** es un medio físico (móvil, papel, voz…), no una persona.",
+    "El **código** es un idioma o un sistema de signos.",
+    "El **contexto** dice dónde, cuándo y entre quién.",
+    "Has dicho si hubo lenguaje no verbal (emojis, gestos, tono…)."
+   ],
+   "model": [
+    "Emisor: yo.",
+    "Receptor: mi amiga Lucía.",
+    "Mensaje: «¿Quedamos a las 6 en el parque?».",
+    "Código: el español (verbal) y un emoji 😊 (no verbal).",
+    "Canal: WhatsApp en el móvil.",
+    "Contexto: un viernes por la tarde, desde casa, entre amigas."
+   ],
+   "hint": "Usa las seis preguntas: ¿quién? ¿a quién? ¿qué? ¿con qué signos? ¿por dónde? ¿dónde y cuándo?",
+   "solution": [
+    "Ejemplo: **Emisor**: yo · **Receptor**: Lucía · **Mensaje**: ¿Quedamos a las 6? · **Código**: español + emoji · **Canal**: WhatsApp · **Contexto**: viernes por la tarde, entre amigas."
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "La **comunicación** es…",
+   "options": [
+    "el intercambio de información entre dos o más interlocutores",
+    "hablar mucho y muy rápido",
+    "escribir sin faltas de ortografía",
+    "usar solo el lenguaje verbal"
+   ],
+   "answer": 0,
+   "why": "Es la definición del libro."
+  },
+  {
+   "q": "¿Quién **descodifica** el mensaje?",
+   "options": [
+    "El receptor",
+    "El emisor",
+    "El canal",
+    "El código"
+   ],
+   "answer": 0,
+   "why": "El receptor lo recibe y lo comprende (descodifica)."
+  },
+  {
+   "q": "En una llamada de teléfono, el **canal** es…",
+   "options": [
+    "el teléfono",
+    "la persona que llama",
+    "el idioma",
+    "la hora de la llamada"
+   ],
+   "answer": 0,
+   "why": "El canal es el medio físico por donde viaja el mensaje."
+  },
+  {
+   "q": "Las circunstancias de tiempo, lugar y sociales forman el…",
+   "options": [
+    "contexto",
+    "código",
+    "mensaje",
+    "canal"
+   ],
+   "answer": 0,
+   "why": "Eso es el **contexto**."
+  },
+  {
+   "q": "Un gesto de «ok» 👌 es lenguaje…",
+   "options": [
+    "no verbal",
+    "verbal",
+    "escrito",
+    "multimodal"
+   ],
+   "answer": 0,
+   "why": "No usa palabras: es **no verbal**."
+  },
+  {
+   "q": "El texto que **explica** una información de forma objetiva es una…",
+   "options": [
+    "exposición",
+    "argumentación",
+    "narración",
+    "descripción"
+   ],
+   "answer": 0,
+   "why": "Explicar objetivamente = **exposición**."
+  },
+  {
+   "q": "Un **texto multimodal**…",
+   "options": [
+    "combina varios códigos (palabras, imágenes, sonido…)",
+    "solo tiene palabras",
+    "solo se puede leer en papel",
+    "no tiene emisor"
+   ],
+   "answer": 0,
+   "why": "Mezcla diferentes códigos para reforzar el mensaje."
+  },
+  {
+   "q": "¿Por qué el lenguaje **oral** es más expresivo que el escrito?",
+   "options": [
+    "Porque lo acompaña la comunicación no verbal",
+    "Porque tiene más palabras",
+    "Porque no tiene reglas",
+    "Porque siempre es formal"
+   ],
+   "answer": 0,
+   "why": "Gestos, miradas y tono ayudan al lenguaje oral."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿El canal y el código no son lo mismo?",
+   "a": "No. El **código** son los signos (el idioma, los emojis). El **canal** es el camino físico por donde viajan (el aire, el móvil, el papel). Un mismo código (español) puede ir por canales distintos (voz, carta, WhatsApp)."
+  },
+  {
+   "q": "¿Un emoji es lenguaje verbal?",
+   "a": "No: es **no verbal**, porque no es una palabra. Por eso un mensaje con texto y emojis mezcla códigos."
+  },
+  {
+   "q": "¿El contexto es solo el lugar?",
+   "a": "No: también el **momento** y la **situación social** (con quién hablas, qué relación tenéis). «Me ha tocado» no significa lo mismo en una lotería que en un partido."
+  },
+  {
+   "q": "¿Qué es un interlocutor?",
+   "a": "Cada persona que participa en una conversación. Emisor y receptor se van turnando: cuando respondes, tú pasas a ser emisora."
+  }
+ ]
+}

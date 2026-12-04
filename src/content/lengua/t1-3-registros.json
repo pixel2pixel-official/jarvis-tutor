@@ -1,0 +1,405 @@
+{
+ "id": "lengua-t1-3-registros",
+ "subject": "lengua",
+ "unit": "Tema 1 · 3",
+ "order": 13,
+ "title": "Comunicación eficaz y registros",
+ "source": "Vicens Vives · Comunidad en Red · Tema 1, págs. 8-9",
+ "intro": "¿Hablas igual con tus amigas que con el director? ¡Claro que no! Hoy vemos la **comunicación eficaz** y los **registros**.",
+ "steps": [
+  {
+   "title": "La comunicación eficaz",
+   "mood": "pensativo",
+   "say": "No le hablas igual a tu abuela que a tus amigas, ¿verdad? Eso es adaptarse. 😉",
+   "body": "Para que la comunicación **funcione** (sea **eficaz**), el emisor debe **adaptar** su mensaje a dos cosas:\n- Al **receptor**: un profesor de Matemáticas no explica igual la materia a sus compañeros profesores que a sus alumnos.\n- Al **contexto**: no hablamos igual en clase que en una tertulia literaria, en el recreo o en una entrevista de trabajo.\n> Si un ejecutivo explica la economía mundial a niños de cuatro años con palabras técnicas… ¡fallo total! No se ha adaptado al receptor."
+  },
+  {
+   "title": "Los registros lingüísticos",
+   "mood": "decidido",
+   "say": "El coloquial está bien con tus amigos; el **vulgar**, nunca: tiene errores. 🚫",
+   "body": "Para adaptarnos, elegimos un **registro lingüístico**:\n- **Registro formal**: uso **cuidado** del lenguaje. Puede ser:\n- **Culto**: lenguaje riguroso, de personas instruidas (una conferencia, un libro de ciencia).\n- **Estándar**: respeta la norma, pero es menos rígido (las noticias, un correo a un profesor).\n- **Registro informal**: uso **menos elaborado**. Puede ser:\n- **Coloquial**: pronunciación relajada y mucho lenguaje no verbal (con amigos y familia). ¡Es correcto!\n- **Vulgar**: **no respeta la norma** y tiene pobreza de vocabulario (_haiga, pa' casa, el Juan, me se ha caído_).",
+   "svg": "<svg viewBox=\"0 0 540 200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#e0587a\"/></marker></defs><rect x=\"195\" y=\"8\" width=\"150\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#e0587a\" stroke-width=\"2\"/><text x=\"270.0\" y=\"33.0\" fill=\"#e0587a\" font-size=\"15\" text-anchor=\"middle\">REGISTROS</text><line x1=\"240\" y1=\"50\" x2=\"140\" y2=\"78\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"300\" y1=\"50\" x2=\"400\" y2=\"78\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"60\" y=\"80\" width=\"160\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"140.0\" y=\"100.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">FORMAL</text><text x=\"140.0\" y=\"116.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">uso cuidado</text><rect x=\"320\" y=\"80\" width=\"160\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"400.0\" y=\"100.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">INFORMAL</text><text x=\"400.0\" y=\"116.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">menos elaborado</text><line x1=\"110\" y1=\"122\" x2=\"70\" y2=\"148\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"170\" y1=\"122\" x2=\"210\" y2=\"148\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"370\" y1=\"122\" x2=\"330\" y2=\"148\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"430\" y1=\"122\" x2=\"470\" y2=\"148\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"10\" y=\"150\" width=\"110\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"65.0\" y=\"170.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Culto</text><text x=\"65.0\" y=\"186.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">riguroso</text><rect x=\"150\" y=\"150\" width=\"110\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"205.0\" y=\"170.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Estándar</text><text x=\"205.0\" y=\"186.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">respeta la norma</text><rect x=\"280\" y=\"150\" width=\"110\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"335.0\" y=\"170.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Coloquial</text><text x=\"335.0\" y=\"186.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">relajado</text><rect x=\"420\" y=\"150\" width=\"110\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"475.0\" y=\"170.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Vulgar</text><text x=\"475.0\" y=\"186.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">no respeta la norma</text></svg>"
+  },
+  {
+   "title": "¿Cómo los reconozco?",
+   "mood": "guinando",
+   "say": "Usted = distancia. Tú = confianza. ¡Primera pista! 🔍",
+   "body": "Mira estos dos textos de tu libro:\n= _Me pongo en contacto con usted porque he notado un comportamiento extraño en mi hija. Desearía que me recibiera…_\n- Trato de **usted**, palabras cuidadas (_desearía, sosiego_): **formal estándar**, escrito. Es una madre que escribe al tutor: relación **distante**.\n= _…nos dijo qué diablo me traen ustedes._\n- Expresión **coloquial** (_qué diablo_), propia de la lengua **oral** y de la confianza.\n> La **relación** entre emisor y receptor (confianza o distancia) es clave para elegir registro."
+  },
+  {
+   "title": "Un registro que no encaja",
+   "mood": "riendo",
+   "say": "Un registro demasiado formal con la familia suena rarísimo. 🤭",
+   "body": "Lee esta nota de un hijo a su madre:\n= _Estimada mamá: solicito que me dé permiso para regresar al domicilio familiar una hora más tarde de lo habitual el sábado de la semana entrante. Será un día especial, pues es la onomástica de Juan._\n¡Parece una carta al ayuntamiento! 😂 Palabras como _estimada, solicito, regresar al domicilio familiar, la semana entrante, pues, onomástica_ son **formales** y no encajan con tu madre.\nVersión adaptada (coloquial):\n= _Mamá, ¿puedo volver una hora más tarde el sábado que viene? Es el santo de Juan y vamos a celebrarlo._"
+  },
+  {
+   "title": "Oral y escrito no son iguales",
+   "mood": "contento",
+   "say": "Escribir es como cocinar con receta; hablar, como improvisar. 🍳",
+   "body": "Cuando hablamos y cuando escribimos solemos cambiar:\n- **Formalidad**: lo escrito suele ser más formal.\n- **Revisión**: lo escrito se puede **revisar** y corregir; lo oral, no.\n- **Espontaneidad**: lo oral es más espontáneo.\n- **Coloquialismos**: aparecen más al hablar (_tío, guay, vale_).\n- **Estructuras**: al hablar dejamos frases a medias; al escribir cuidamos la gramática.\n- **Lenguaje no verbal**: al hablar nos ayudan los gestos y el tono."
+  },
+  {
+   "title": "La comunicación asertiva",
+   "mood": "contento",
+   "say": "Ni gritar ni callarse: decirlo con calma y respeto. Eso es ser asertiva. 🤝",
+   "body": "> La **comunicación asertiva** es una comunicación eficaz y respetuosa: dices lo que piensas **sin agredir** a nadie y **escuchando** a los demás.\nSus cuatro claves:\n- **1.** Mirar al interlocutor y mostrar interés por lo que dice.\n- **2.** Controlar gestos y posturas y adecuarlos a la situación.\n- **3.** Mantener un volumen de voz adecuado.\n- **4.** Aprender a escuchar y a ser escuchado.\nTambién: no interrumpir, pensar antes de hablar, saludar con educación y aceptar opiniones distintas."
+  },
+  {
+   "title": "Resumen",
+   "mood": "decidido",
+   "say": "¡Ya sabes hablar como una profesional… y como una amiga! 💪",
+   "body": "- **Comunicación eficaz**: adaptar el mensaje al **receptor** y al **contexto**.\n- **Formal**: culto (riguroso) y estándar (respeta la norma).\n- **Informal**: coloquial (relajado, correcto) y vulgar (no respeta la norma).\n- La **relación** emisor-receptor decide el registro (usted/tú).\n- **Oral** vs **escrito**: espontaneidad, revisión, coloquialismos, no verbal.\n- **Asertiva**: mirar, controlar gestos, voz adecuada, escuchar."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l13-e1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Clasifica cada oración según su **registro**.",
+   "groups": [
+    {
+     "name": "Culto",
+     "items": [
+      "La hipótesis planteada carece de fundamento empírico."
+     ]
+    },
+    {
+     "name": "Estándar",
+     "items": [
+      "Mañana se celebrará la reunión de padres a las cinco."
+     ]
+    },
+    {
+     "name": "Coloquial",
+     "items": [
+      "¡Tía, qué guay la peli de ayer!"
+     ]
+    },
+    {
+     "name": "Vulgar",
+     "items": [
+      "Ojalá que haiga suerte en el examen."
+     ]
+    }
+   ],
+   "hint": "Culto = muy técnico. Estándar = correcto y neutro. Coloquial = de amigos, pero correcto. Vulgar = tiene errores (_haiga_).",
+   "solution": [
+    "**Culto**: vocabulario técnico (_hipótesis, empírico_).",
+    "**Estándar**: correcto y neutro.",
+    "**Coloquial**: _tía, guay, peli_ (confianza).",
+    "**Vulgar**: _haiga_ es incorrecto (lo correcto es _haya_)."
+   ]
+  },
+  {
+   "id": "l13-e2",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Una madre escribe al tutor: «Me pongo en contacto con usted porque… Espero una pronta respuesta.» ¿Qué registro usa?",
+   "options": [
+    "Formal estándar",
+    "Coloquial",
+    "Vulgar",
+    "Culto científico"
+   ],
+   "answer": 0,
+   "hint": "Trato de _usted_, palabras cuidadas, pero sin tecnicismos.",
+   "solution": [
+    "Usa _usted_ y palabras cuidadas → **formal**.",
+    "No es técnico ni rebuscado → **estándar** ✓"
+   ]
+  },
+  {
+   "id": "l13-e3",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Un ejecutivo explica la economía mundial a niños de cuatro años con palabras técnicas. ¿Cuál es el fallo?",
+   "options": [
+    "No adapta el mensaje al receptor",
+    "Usa un canal equivocado",
+    "No tiene código",
+    "Habla demasiado bajo"
+   ],
+   "answer": 0,
+   "hint": "Los niños de cuatro años no entienden palabras técnicas: ¿a quién no se ha adaptado?",
+   "solution": [
+    "La comunicación eficaz exige adaptarse al **receptor**.",
+    "El ejecutivo no lo hace → la comunicación **falla** ✓"
+   ]
+  },
+  {
+   "id": "l13-e4",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Nota a mamá: ¿qué expresiones son **demasiado formales** y cuáles **coloquiales**?",
+   "groups": [
+    {
+     "name": "Demasiado formal",
+     "items": [
+      "Estimada mamá",
+      "Solicito que me dé permiso",
+      "Regresar al domicilio familiar",
+      "La semana entrante",
+      "Es la onomástica de Juan"
+     ]
+    },
+    {
+     "name": "Coloquial",
+     "items": [
+      "¿Puedo volver más tarde?",
+      "El sábado que viene",
+      "Es el santo de Juan"
+     ]
+    }
+   ],
+   "hint": "Las formales suenan a carta oficial; las coloquiales, a cómo hablas en casa.",
+   "solution": [
+    "**Demasiado formales**: _Estimada, Solicito, regresar al domicilio familiar, la semana entrante, onomástica_.",
+    "**Coloquiales**: _¿Puedo volver…?_, _el sábado que viene_, _el santo de Juan_."
+   ]
+  },
+  {
+   "id": "l13-e5",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada **situación** con el registro más adecuado.",
+   "pairs": [
+    [
+     "Charla con tus amigas en el recreo",
+     "Coloquial"
+    ],
+    [
+     "Correo al director del instituto",
+     "Estándar"
+    ],
+    [
+     "Conferencia de un científico en un congreso",
+     "Culto"
+    ],
+    [
+     "Expresión con errores: «pa' casa», «haiga»",
+     "Vulgar"
+    ]
+   ],
+   "hint": "Piensa en con quién hablas y dónde.",
+   "solution": [
+    "Amigas → **coloquial**.",
+    "Director → **estándar** (formal).",
+    "Congreso científico → **culto**.",
+    "Errores → **vulgar**."
+   ]
+  },
+  {
+   "id": "l13-e6",
+   "type": "choice",
+   "level": 1,
+   "prompt": "¿Qué diferencia hay entre el registro **coloquial** y el **vulgar**?",
+   "options": [
+    "El coloquial es correcto y relajado; el vulgar no respeta la norma",
+    "Son lo mismo",
+    "El vulgar es más formal",
+    "El coloquial siempre tiene errores"
+   ],
+   "answer": 0,
+   "hint": "Hablar con confianza no es hablar mal.",
+   "solution": [
+    "El **coloquial** es informal pero **correcto** (con familia y amigos).",
+    "El **vulgar** **no respeta la norma** y tiene pobreza léxica ✓"
+   ],
+   "why": "Coloquial ≠ vulgar: el coloquial es correcto; el vulgar tiene errores."
+  },
+  {
+   "id": "l13-e7",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa.",
+   "text": "La comunicación eficaz exige que el emisor adapte el mensaje al ___ y al ___.",
+   "answers": [
+    [
+     "receptor"
+    ],
+    [
+     "contexto"
+    ]
+   ],
+   "hint": "Son dos elementos de la comunicación: a quién y en qué situación.",
+   "solution": [
+    "Adaptar el mensaje al **receptor** y al **contexto**."
+   ]
+  },
+  {
+   "id": "l13-e8",
+   "type": "classify",
+   "level": 1,
+   "prompt": "¿Qué conductas son de comunicación **asertiva**?",
+   "groups": [
+    {
+     "name": "Asertiva",
+     "items": [
+      "Miro a los ojos cuando hablo y escucho",
+      "Mantengo un volumen de voz adecuado",
+      "Acepto opiniones distintas a las mías"
+     ]
+    },
+    {
+     "name": "No asertiva",
+     "items": [
+      "Suelo interrumpir a los demás",
+      "Grito cuando me enfado",
+      "Me dejo llevar por los impulsos"
+     ]
+    }
+   ],
+   "hint": "Asertivo = respetuoso y tranquilo, escuchando a los demás.",
+   "solution": [
+    "**Asertivas**: mirar, voz adecuada, aceptar opiniones.",
+    "**No asertivas**: interrumpir, gritar, actuar por impulso."
+   ]
+  },
+  {
+   "id": "l13-e9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "¿Qué rasgo es más propio de la lengua **oral** que de la escrita?",
+   "options": [
+    "La espontaneidad y la ayuda del lenguaje no verbal",
+    "La posibilidad de revisar y corregir",
+    "Un mayor grado de formalidad",
+    "Frases siempre completas y cuidadas"
+   ],
+   "answer": 0,
+   "hint": "Al hablar no hay tiempo de corregir, pero sí hay gestos y tono.",
+   "solution": [
+    "Lo oral es **espontáneo** y se apoya en **gestos y tono** ✓",
+    "Revisar, formalidad y frases cuidadas son más propias de lo escrito."
+   ]
+  },
+  {
+   "id": "l13-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 8,
+   "prompt": "✍️ En tu folio, escribe **dos versiones** del mismo mensaje: pedir permiso para ir a una excursión. **A)** A tu madre por WhatsApp (coloquial). **B)** Al director del instituto por correo (formal estándar).",
+   "checklist": [
+    "La versión A usa **tú**, expresiones cercanas y es breve.",
+    "La versión A **no** tiene errores (coloquial ≠ vulgar).",
+    "La versión B usa **usted** y un saludo y una despedida formales.",
+    "La versión B explica el motivo con claridad y cortesía.",
+    "En las dos se entiende qué pides y cuándo."
+   ],
+   "model": [
+    "A) Mamá, ¿me dejas ir a la excursión del viernes a Valencia? Volvemos a las seis. ¡Porfa! 😊",
+    "B) Estimado señor director: Me dirijo a usted para solicitar permiso para asistir a la excursión del próximo viernes al Museo de las Ciencias. Quedo a la espera de su respuesta. Un saludo, Nayara (2.º ESO)."
+   ],
+   "hint": "Piensa en la relación: confianza (madre) o distancia (director).",
+   "solution": [
+    "A: _tú_, cercano, breve. B: _usted_, saludo y despedida formales, motivo claro."
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "Para que la comunicación sea **eficaz**, el emisor debe…",
+   "options": [
+    "adaptar el mensaje al receptor y al contexto",
+    "hablar siempre en registro culto",
+    "usar muchas palabras difíciles",
+    "hablar muy alto"
+   ],
+   "answer": 0,
+   "why": "Adaptarse al receptor y al contexto."
+  },
+  {
+   "q": "El registro **estándar**…",
+   "options": [
+    "respeta la norma, pero es menos rígido que el culto",
+    "no respeta la norma",
+    "es el de los amigos",
+    "solo se usa en poesía"
+   ],
+   "answer": 0,
+   "why": "Es formal y correcto, pero no rebuscado."
+  },
+  {
+   "q": "_Me se ha caído el boli._ pertenece al registro…",
+   "options": [
+    "vulgar",
+    "culto",
+    "estándar",
+    "formal"
+   ],
+   "answer": 0,
+   "why": "_Me se_ es incorrecto (lo correcto es _se me_)."
+  },
+  {
+   "q": "El registro **coloquial**…",
+   "options": [
+    "es relajado, correcto y usa mucho lenguaje no verbal",
+    "tiene muchos errores",
+    "es el de los científicos",
+    "solo se usa por escrito"
+   ],
+   "answer": 0,
+   "why": "Es informal, pero correcto."
+  },
+  {
+   "q": "¿Qué factor es clave para elegir el registro?",
+   "options": [
+    "La relación entre emisor y receptor",
+    "El color del papel",
+    "La longitud del mensaje",
+    "El número de verbos"
+   ],
+   "answer": 0,
+   "why": "Confianza o distancia decide el registro."
+  },
+  {
+   "q": "Una clave de la **comunicación asertiva** es…",
+   "options": [
+    "aprender a escuchar y a ser escuchado",
+    "interrumpir para dar tu opinión",
+    "hablar siempre muy alto",
+    "no mirar al interlocutor"
+   ],
+   "answer": 0,
+   "why": "Asertividad: escuchar y expresarse con respeto."
+  },
+  {
+   "q": "Lo **escrito** se diferencia de lo oral en que…",
+   "options": [
+    "se puede revisar antes de enviarlo",
+    "es más espontáneo",
+    "usa más gestos",
+    "tiene más coloquialismos"
+   ],
+   "answer": 0,
+   "why": "Lo escrito permite revisión."
+  },
+  {
+   "q": "_Solicito permiso para regresar al domicilio familiar_ dirigido a tu madre es…",
+   "options": [
+    "demasiado formal para la situación",
+    "perfectamente adecuado",
+    "vulgar",
+    "coloquial"
+   ],
+   "answer": 0,
+   "why": "Con la familia se usa el registro coloquial."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Hablar coloquial está mal?",
+   "a": "¡No! Con tu familia y tus amigos el registro **coloquial** es el adecuado. Lo que está mal es el **vulgar** (errores como _haiga_, _me se_, _pa' casa_)."
+  },
+  {
+   "q": "¿Cuál es la diferencia entre culto y estándar?",
+   "a": "Los dos son formales. El **culto** es muy riguroso y técnico (conferencias, libros especializados). El **estándar** es correcto pero sencillo (noticias, un correo al profesor)."
+  },
+  {
+   "q": "¿Ser asertiva es decir siempre que sí?",
+   "a": "No. Es decir lo que piensas **con calma y respeto**, sin agredir y escuchando a los demás. Puedes decir que no de forma asertiva."
+  }
+ ]
+}

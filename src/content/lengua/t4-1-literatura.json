@@ -1,0 +1,390 @@
+{
+ "id": "lengua-t4-1-literatura",
+ "subject": "lengua",
+ "unit": "Tema 4 · 1",
+ "order": 41,
+ "title": "La literatura y los géneros literarios",
+ "source": "Vicens Vives · Comunidad en Red · Tema 4, págs. 80-83",
+ "intro": "Empezamos el **Tema 4: ¿Te gusta la poesía?** Veremos qué hace que unas palabras se conviertan en **arte**.",
+ "steps": [
+  {
+   "title": "¿Qué es la literatura?",
+   "mood": "contento",
+   "say": "La lluvia es la melena de cristal del cielo. ¿A que es más bonito así? 🌧️",
+   "body": "> La **literatura** es el **arte** que utiliza las **palabras** para crear obras (las **obras literarias**) que nos emocionan por su **precisión** y su **belleza**.\nUsamos el lenguaje cada día para comunicarnos. Pero ese mismo lenguaje se convierte en **arte** cuando lo usamos **con la intención de crear belleza**.\n- Lenguaje normal: _Está lloviendo sobre el campo recién sembrado._\n- Lenguaje literario (Manuel Altolaguirre):\n= El cielo se ha despeinado, / su melena de cristal / se destrenza en el sembrado.\n> La palabra _literatura_ viene del latín _littera_ («letra»). Cuando las obras pasaron de la voz a la escritura, empezaron a conservarse con más fidelidad."
+  },
+  {
+   "title": "El lenguaje literario",
+   "mood": "pensativo",
+   "say": "Un pintor usa colores; un poeta, palabras. 🎨",
+   "body": "El lenguaje literario tiene una **finalidad estética**: busca la belleza.\nEl autor **elige** las palabras más adecuadas y las **combina** para sorprendernos por su **belleza** y **originalidad**.\nMira cómo siente las palabras Pablo Neruda:\n= «Son las palabras las que cantan, las que suben y bajan… Brillan como perlas de colores, saltan como platinados peces…»\nPara Neruda las palabras están **vivas**: cantan, suben, bajan, brillan, saltan (eso es una **personificación**). Y las compara con **perlas, peces, espuma, hilo, metal, rocío**.\n> Las **palabras**, bien elegidas y combinadas, son la **materia** con la que la literatura crea sus obras de arte."
+  },
+  {
+   "title": "Características del lenguaje literario",
+   "mood": "decidido",
+   "say": "Densidad, sugerencia y belleza: las tres claves. 🔑",
+   "body": "> El lenguaje literario tiene más **densidad**, **sugerencia** y **belleza** que el lenguaje coloquial.\n- **Densidad**: dice **muchas cosas con pocas palabras**.\n- **Sugerencia**: además del significado literal, las palabras **sugieren otros significados** (significado **simbólico**).\n- **Belleza**: busca **sorprender y emocionar** al lector (placer estético).",
+   "svg": "<svg viewBox=\"0 0 540 130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><rect x=\"10\" y=\"10\" width=\"160\" height=\"70\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"90.0\" y=\"45.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">DENSIDAD</text><text x=\"90.0\" y=\"61.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">mucho en pocas palabras</text><rect x=\"190\" y=\"10\" width=\"160\" height=\"70\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"270.0\" y=\"45.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">SUGERENCIA</text><text x=\"270.0\" y=\"61.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">significado simbólico</text><rect x=\"370\" y=\"10\" width=\"160\" height=\"70\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"450.0\" y=\"45.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">BELLEZA</text><text x=\"450.0\" y=\"61.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">placer estético</text><text x=\"270\" y=\"112\" fill=\"#e0587a\" font-size=\"15\" text-anchor=\"middle\">Lenguaje literario</text></svg>"
+  },
+  {
+   "title": "Literal y simbólico: un ejemplo",
+   "mood": "sorprendido",
+   "say": "Los poemas tienen un significado escondido debajo, como un tesoro. 🏴‍☠️",
+   "body": "Rafael Alberti escribe:\n= Recuérdame en alta mar, / amiga, cuando te vayas / y no vuelvas. / […] Cuando en el fondo del mar / seas sirena.\n- **Significado literal**: habla de un barco, una tormenta y un naufragio.\n- **Significado simbólico**: el poeta le dice a su amiga que lo **echará de menos** cuando tenga problemas y él no pueda ayudarla.\n- El **mar** simboliza la **muerte** y la inestabilidad de la vida; la **tormenta** y el **rejón** (barra de hierro con punta) clavado en la vela, los **problemas**; la **sirena**, que ella seguirá siendo bella."
+  },
+  {
+   "title": "Los géneros literarios",
+   "mood": "pensativo",
+   "say": "Lírica = sentir. Narrativa = contar. Teatro = representar. 🎭",
+   "body": "> Los **géneros literarios** son las formas en que se agrupan las obras literarias. Hay **tres**: **lírico**, **narrativo** y **dramático**.\n- **Lírico**: textos muy **subjetivos**; el poeta expresa sus **sentimientos** e ideas. Suelen estar en **verso**, son densos y sugerentes, con muchas metáforas y repeticiones (ritmo y musicalidad).\n- **Narrativo**: el autor **cuenta una historia**, normalmente en **prosa**. Tiene cinco elementos: **narrador, personajes, acción, espacio y tiempo**. ¡Ojo! El **narrador no es el autor**: es un personaje inventado por él.\n- **Dramático**: unido al **teatro**. Los personajes expresan sus conflictos en un escenario ante el público. Puede ir en verso o en prosa. Elementos: **personajes** (los actores), **acción, espacio** (escenario), **tiempo** y **acotaciones**.",
+   "svg": "<svg viewBox=\"0 0 540 150\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><rect x=\"10\" y=\"10\" width=\"160\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"90.0\" y=\"50.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">LÍRICO</text><text x=\"90.0\" y=\"66.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">sentimientos</text><rect x=\"190\" y=\"10\" width=\"160\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"270.0\" y=\"50.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">NARRATIVO</text><text x=\"270.0\" y=\"66.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">cuenta una historia</text><rect x=\"370\" y=\"10\" width=\"160\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"450.0\" y=\"50.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">DRAMÁTICO</text><text x=\"450.0\" y=\"66.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">teatro</text><g fill=\"#ffd88a\" font-size=\"12\" text-anchor=\"middle\"><text x=\"90\" y=\"115\">verso · poema</text><text x=\"270\" y=\"115\">narrador · prosa</text><text x=\"450\" y=\"115\">diálogo · acotaciones</text><text x=\"90\" y=\"135\">Alberti, Lorca</text><text x=\"270\" y=\"135\">cuentos, novelas</text><text x=\"450\" y=\"135\">Buero Vallejo</text></g></svg>"
+  },
+  {
+   "title": "Un texto lírico: «La paloma»",
+   "mood": "riendo",
+   "say": "Un estribillo es lo que se repite y se te queda pegado. 🎶",
+   "body": "Rafael Alberti:\n= Se equivocó la paloma. / Se equivocaba. / Por ir al norte, fue al sur. / Creyó que el trigo era agua. / Se equivocaba. […]\n- La poesía **lírica** se llama así porque antiguamente se **cantaba** con una **lira** (instrumento de cuerda). Por eso usa **rimas** y **estribillos**: ayudan a memorizar y dan ritmo.\n- El **estribillo** aquí es _Se equivocaba_, y resume el **tema**: el error, la confusión.\n- La paloma es **símbolo de la paz**.\n> Este poema lo canta **Joan Manuel Serrat** (búscalo: «La paloma»)."
+  },
+  {
+   "title": "Un texto narrativo y uno dramático",
+   "mood": "guinando",
+   "say": "¿Ves la diferencia? Uno te lo cuenta; el otro te lo pone delante. 👀",
+   "body": "**Narrativo** — _Una hermosa mañana_ (Marguerite Yourcenar): un niño, Lazare, oye por las noches al anciano Herbert hablar con muchas voces… ¡está leyendo teatro en voz alta! Se hacen amigos y Lazare se convierte en su alumno.\n- **Narrador** en 3.ª persona · **personajes**: Lazare y Herbert · **acción**: su amistad y la lectura · **espacio**: la buhardilla · **tiempo**: por las noches.\n**Dramático** — _Historia de una escalera_ (Antonio Buero Vallejo):\n= FERNANDO. Cuando éramos chicos nos tuteábamos… ¿por qué no me tuteas ahora? _(Pausa.)_\n- No hay narrador: el conflicto (un amor de infancia que ella rehúye) se ve **directamente**. _(Pausa.)_ y _(Señalando los peldaños.)_ son **acotaciones**."
+  },
+  {
+   "title": "Resumen",
+   "mood": "decidido",
+   "say": "¡Primer bloque de poesía terminado! A practicar. 💪",
+   "body": "- **Literatura**: arte que usa las palabras para crear belleza.\n- **Lenguaje literario**: finalidad estética; **densidad, sugerencia y belleza**.\n- **Significado literal** (lo que dice) y **simbólico** (lo que sugiere).\n- **Géneros**: **lírico** (sentimientos, verso), **narrativo** (historia, narrador, prosa), **dramático** (teatro, diálogo, acotaciones).\n- **Estribillo**: verso que se repite y resume el tema."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l41-e1",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada **característica** del lenguaje literario con su explicación.",
+   "pairs": [
+    [
+     "Densidad",
+     "Comunica muchos significados con pocas palabras"
+    ],
+    [
+     "Sugerencia",
+     "Añade un significado simbólico al literal"
+    ],
+    [
+     "Belleza",
+     "Busca sorprender y emocionar al lector"
+    ]
+   ],
+   "hint": "Densidad = mucho en poco. Sugerencia = significado escondido. Belleza = emoción.",
+   "solution": [
+    "**Densidad** → mucho en pocas palabras.",
+    "**Sugerencia** → significado simbólico.",
+    "**Belleza** → placer estético."
+   ]
+  },
+  {
+   "id": "l41-e2",
+   "type": "classify",
+   "level": 1,
+   "prompt": "¿Lenguaje **literario** o **no literario**?",
+   "groups": [
+    {
+     "name": "Literario",
+     "items": [
+      "El cielo se ha despeinado.",
+      "Tus ojos son dos luceros.",
+      "Las palabras cantan y saltan como peces."
+     ]
+    },
+    {
+     "name": "No literario",
+     "items": [
+      "Hoy lloverá en el norte de la península.",
+      "El examen será el lunes a las 9:00.",
+      "Abre el libro por la página 80."
+     ]
+    }
+   ],
+   "hint": "Literario = busca belleza (metáforas, personificaciones). No literario = informa u ordena.",
+   "solution": [
+    "**Literario**: metáforas y personificaciones que buscan belleza.",
+    "**No literario**: informan o dan instrucciones."
+   ]
+  },
+  {
+   "id": "l41-e3",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Clasifica cada rasgo en su **género literario**.",
+   "groups": [
+    {
+     "name": "Lírico",
+     "items": [
+      "Expresa los sentimientos del poeta",
+      "Suele escribirse en verso con estribillos"
+     ]
+    },
+    {
+     "name": "Narrativo",
+     "items": [
+      "Un narrador cuenta una historia",
+      "Tiene personajes, acción, espacio y tiempo"
+     ]
+    },
+    {
+     "name": "Dramático",
+     "items": [
+      "Se representa en un escenario",
+      "Usa acotaciones"
+     ]
+    }
+   ],
+   "hint": "Lírica = sentir. Narrativa = contar. Dramático = teatro.",
+   "solution": [
+    "**Lírico**: sentimientos, verso, estribillos.",
+    "**Narrativo**: narrador e historia con sus elementos.",
+    "**Dramático**: escenario y acotaciones."
+   ]
+  },
+  {
+   "id": "l41-e4",
+   "type": "choice",
+   "level": 1,
+   "prompt": "En «La paloma» de Alberti, ¿cuál es el **estribillo**?",
+   "options": [
+    "Se equivocaba.",
+    "Se equivocó la paloma.",
+    "Por ir al norte, fue al sur.",
+    "Creyó que el trigo era agua."
+   ],
+   "answer": 0,
+   "hint": "El estribillo es el verso que **se repite** a lo largo del poema.",
+   "solution": [
+    "_Se equivocaba_ se repite al final de cada estrofa → **estribillo** ✓"
+   ]
+  },
+  {
+   "id": "l41-e5",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Para Neruda las palabras «cantan, suben, bajan, brillan, saltan». Esto es una…",
+   "options": [
+    "personificación",
+    "rima",
+    "acotación",
+    "estrofa"
+   ],
+   "answer": 0,
+   "hint": "Les da acciones de seres vivos a cosas que no lo son.",
+   "solution": [
+    "Dar acciones de seres vivos a lo que no lo es = **personificación** ✓"
+   ]
+  },
+  {
+   "id": "l41-e6",
+   "type": "choice",
+   "level": 2,
+   "prompt": "En el poema de Alberti «Recuérdame en alta mar», ¿qué simboliza el **mar**?",
+   "options": [
+    "La muerte y la inestabilidad de la vida",
+    "Las vacaciones de verano",
+    "La alegría del poeta",
+    "Un barco pesquero"
+   ],
+   "answer": 0,
+   "hint": "Es el significado **simbólico** que el libro da al mar en literatura.",
+   "solution": [
+    "Literalmente, el mar es agua salada.",
+    "Simbólicamente, es la **muerte** y la inestabilidad de la vida ✓"
+   ]
+  },
+  {
+   "id": "l41-e7",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa.",
+   "text": "Hay tres géneros literarios: el ___, el ___ y el ___.",
+   "answers": [
+    [
+     "lírico",
+     "lirico"
+    ],
+    [
+     "narrativo"
+    ],
+    [
+     "dramático",
+     "dramatico"
+    ]
+   ],
+   "hint": "Sentir, contar y representar.",
+   "solution": [
+    "Los géneros son **lírico**, **narrativo** y **dramático**."
+   ]
+  },
+  {
+   "id": "l41-e8",
+   "type": "choice",
+   "level": 2,
+   "prompt": "¿Qué afirmación sobre el **narrador** es correcta?",
+   "options": [
+    "Es una creación del escritor, como los personajes",
+    "Siempre es el autor del libro",
+    "Solo aparece en el teatro",
+    "Es el lector del texto"
+   ],
+   "answer": 0,
+   "hint": "Tu libro dice: «no debemos confundir al narrador con el autor».",
+   "solution": [
+    "El narrador es un personaje **inventado** por el autor para contar la historia ✓"
+   ],
+   "why": "No confundas narrador y autor: el narrador es una creación del escritor."
+  },
+  {
+   "id": "l41-e9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "En _FERNANDO. Cuando éramos chicos nos tuteábamos… (Pausa.)_, ¿por qué sabemos que es un texto **dramático**?",
+   "options": [
+    "Aparece el nombre del personaje y una acotación",
+    "Tiene rima y estribillo",
+    "Un narrador cuenta la historia",
+    "Está escrito en verso"
+   ],
+   "answer": 0,
+   "hint": "Busca lo típico del teatro: nombres de personajes delante y paréntesis.",
+   "solution": [
+    "Nombre del personaje + acotación _(Pausa.)_ → **dramático** ✓"
+   ]
+  },
+  {
+   "id": "l41-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 7,
+   "prompt": "✍️ En tu folio, convierte el poema de Altolaguirre en una **noticia** (lenguaje no literario) y explica **qué diferencias** observas:\n= El cielo se ha despeinado, / su melena de cristal / se destrenza en el sembrado.",
+   "checklist": [
+    "La noticia es **objetiva**: dice qué pasa, dónde y cuándo.",
+    "No usa metáforas ni personificaciones.",
+    "Explicas al menos **dos diferencias** (finalidad, palabras, belleza…).",
+    "Mencionas la **finalidad estética** del poema."
+   ],
+   "model": [
+    "Noticia: Ayer por la tarde llovió intensamente sobre los campos recién sembrados de la comarca.",
+    "Diferencias: la noticia informa de forma objetiva; el poema busca la belleza. El poema personifica el cielo (se despeina) y usa una metáfora (la lluvia es su melena de cristal). La noticia usa palabras exactas; el poema, palabras sugerentes."
+   ],
+   "hint": "Primero piensa qué pasa de verdad (llueve sobre un campo). Luego, cómo lo dice el poeta.",
+   "solution": [
+    "Noticia objetiva + al menos dos diferencias (finalidad, metáforas, densidad)."
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "La **literatura** es…",
+   "options": [
+    "el arte que utiliza las palabras para crear obras bellas",
+    "cualquier texto escrito",
+    "un libro de texto",
+    "una lista de palabras"
+   ],
+   "answer": 0,
+   "why": "Definición del libro."
+  },
+  {
+   "q": "El lenguaje literario tiene una finalidad…",
+   "options": [
+    "estética",
+    "informativa",
+    "fática",
+    "publicitaria"
+   ],
+   "answer": 0,
+   "why": "Busca la belleza."
+  },
+  {
+   "q": "La **densidad** del lenguaje literario consiste en…",
+   "options": [
+    "comunicar muchos significados con pocas palabras",
+    "usar palabras muy largas",
+    "escribir mucho",
+    "no usar adjetivos"
+   ],
+   "answer": 0,
+   "why": "Mucho en poco."
+  },
+  {
+   "q": "El **significado simbólico** es…",
+   "options": [
+    "el significado sugerido además del literal",
+    "el que viene en el diccionario",
+    "el título del poema",
+    "la rima"
+   ],
+   "answer": 0,
+   "why": "Es lo que la palabra sugiere más allá de lo literal."
+  },
+  {
+   "q": "¿Qué género expresa los **sentimientos** del autor?",
+   "options": [
+    "Lírico",
+    "Narrativo",
+    "Dramático",
+    "Expositivo"
+   ],
+   "answer": 0,
+   "why": "La lírica es subjetiva."
+  },
+  {
+   "q": "Los cinco elementos del texto **narrativo** son…",
+   "options": [
+    "narrador, personajes, acción, espacio y tiempo",
+    "emisor, receptor, canal, código y contexto",
+    "verso, estrofa, rima, ritmo y estribillo",
+    "actores, escenario, público, telón y luces"
+   ],
+   "answer": 0,
+   "why": "Son los elementos creados por el autor."
+  },
+  {
+   "q": "La palabra **literatura** viene del latín _littera_, que significa…",
+   "options": [
+    "letra",
+    "libro",
+    "belleza",
+    "voz"
+   ],
+   "answer": 0,
+   "why": "_Littera_ = letra."
+  },
+  {
+   "q": "La lírica se llama así porque se cantaba con una…",
+   "options": [
+    "lira",
+    "guitarra",
+    "flauta",
+    "arpa eléctrica"
+   ],
+   "answer": 0,
+   "why": "La lira es un instrumento de cuerda antiguo."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Un poema siempre tiene que rimar?",
+   "a": "No. Muchos poemas riman, pero lo importante del lenguaje literario es la **densidad, la sugerencia y la belleza**. Hay poemas sin rima (verso libre)."
+  },
+  {
+   "q": "¿Las canciones son literatura?",
+   "a": "Muchas sí: son poemas cantados. De hecho, la lírica nació cantada con la lira. «La paloma» de Alberti la canta Serrat."
+  },
+  {
+   "q": "¿El teatro también es literatura si se representa?",
+   "a": "Sí. La obra se **escribe** (texto dramático, con diálogos y acotaciones) y luego se **representa** ante el público."
+  }
+ ]
+}

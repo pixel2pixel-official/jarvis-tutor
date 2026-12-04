@@ -1,0 +1,437 @@
+{
+ "id": "lengua-t4-3-recursos",
+ "subject": "lengua",
+ "unit": "Tema 4 · 3",
+ "order": 43,
+ "title": "Los recursos literarios",
+ "source": "Ficha de recursos literarios (17) + ejemplos del Tema 4",
+ "intro": "Los poetas tienen **trucos** para que sus palabras brillen: los **recursos literarios**. ¡Son 17 y los vas a reconocer todos!",
+ "steps": [
+  {
+   "title": "¿Qué son los recursos literarios?",
+   "mood": "contento",
+   "say": "17 trucos de magia con palabras. ¡Vamos uno a uno! 🪄",
+   "body": "Los **recursos literarios** (o figuras retóricas) son **trucos** que usan los escritores para que el lenguaje sea más **bello, sorprendente y expresivo**.\nSon la herramienta principal del **lenguaje literario** (densidad, sugerencia, belleza). Vamos a ver **17**, en tres familias:\n- **Juegan con el significado**: hipérbole, comparación, personificación, metáfora, metonimia, símbolo.\n- **Juegan con ideas opuestas o dobles sentidos**: antítesis, paradoja, calambur, equívoco.\n- **Juegan con la repetición**: anáfora, epífora, anadiplosis, epanadiplosis, paralelismo, quiasmo, diseminación y recolección.",
+   "svg": "<svg viewBox=\"0 0 540 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><rect x=\"5\" y=\"10\" width=\"170\" height=\"150\" rx=\"6\" fill=\"none\" stroke=\"#e0587a\" stroke-width=\"2\"/><text x=\"90.0\" y=\"90.0\" fill=\"#e0587a\" font-size=\"15\" text-anchor=\"middle\"></text><rect x=\"185\" y=\"10\" width=\"170\" height=\"150\" rx=\"6\" fill=\"none\" stroke=\"#e0587a\" stroke-width=\"2\"/><text x=\"270.0\" y=\"90.0\" fill=\"#e0587a\" font-size=\"15\" text-anchor=\"middle\"></text><rect x=\"365\" y=\"10\" width=\"170\" height=\"150\" rx=\"6\" fill=\"none\" stroke=\"#e0587a\" stroke-width=\"2\"/><text x=\"450.0\" y=\"90.0\" fill=\"#e0587a\" font-size=\"15\" text-anchor=\"middle\"></text><g font-size=\"14\" text-anchor=\"middle\" fill=\"#e0587a\"><text x=\"90\" y=\"32\">SIGNIFICADO</text><text x=\"270\" y=\"32\">JUEGO / OPOSICIÓN</text><text x=\"450\" y=\"32\">REPETICIÓN</text></g><g font-size=\"12\" fill=\"#fbf7ef\" text-anchor=\"middle\"><text x=\"90\" y=\"56\">hipérbole</text><text x=\"90\" y=\"74\">comparación</text><text x=\"90\" y=\"92\">personificación</text><text x=\"90\" y=\"110\">metáfora</text><text x=\"90\" y=\"128\">metonimia</text><text x=\"90\" y=\"146\">símbolo</text><text x=\"270\" y=\"60\">antítesis</text><text x=\"270\" y=\"82\">paradoja</text><text x=\"270\" y=\"104\">calambur</text><text x=\"270\" y=\"126\">equívoco</text><text x=\"450\" y=\"52\">anáfora</text><text x=\"450\" y=\"68\">epífora</text><text x=\"450\" y=\"84\">anadiplosis</text><text x=\"450\" y=\"100\">epanadiplosis</text><text x=\"450\" y=\"116\">paralelismo</text><text x=\"450\" y=\"132\">quiasmo</text><text x=\"450\" y=\"148\">disem. y recolección</text></g></svg>"
+  },
+  {
+   "title": "Hipérbole y comparación",
+   "mood": "riendo",
+   "say": "Te lo he explicado un millón de veces… ¡ups, hipérbole! 😂",
+   "body": "- **Hipérbole**: **exageración** desmedida de la realidad.\n= _Te he llamado un millón de veces._\n- **Comparación (símil)**: compara **dos elementos** usando un **nexo**: _como, cual, parece_.\n= _Sus manos eran frías **como** el hielo._\n> Truco: si ves **como**, piensa en comparación."
+  },
+  {
+   "title": "Personificación y metáfora",
+   "mood": "decidido",
+   "say": "Comparación con «como»; metáfora, ¡sin «como»! 🔑",
+   "body": "- **Personificación**: dar **cualidades o acciones humanas** a objetos, animales o ideas.\n= _El viento de la noche **canta** en el cielo._ (el viento no canta: las personas sí)\n- **Metáfora**: **identificar** o **sustituir** algo real por algo imaginario porque **se parecen**.\n= _Las **perlas** de su boca._ → perlas = dientes (blancos y brillantes)\n- **Término real (R)**: lo que es de verdad (dientes). **Término imaginario (I)**: con lo que se identifica (perlas).\n> Diferencia clave: la **comparación** lleva _como_ (_dientes blancos como perlas_); la **metáfora**, no (_las perlas de su boca_)."
+  },
+  {
+   "title": "Metonimia y símbolo",
+   "mood": "pensativo",
+   "say": "Metonimia: «Leo a Lorca» = leo los libros de Lorca. 📚",
+   "body": "- **Metonimia**: llamar a algo con el nombre de **otra cosa relacionada** con ella (causa, origen, contenido, parte por el todo…).\n= _Se bebió un **vaso** de agua._ (no se bebe el vaso, sino su contenido)\n= _Me duele el **sombrero**_ (Lorca): le duele la cabeza, que está bajo el sombrero.\n- **Símbolo**: un objeto o imagen **concreta** que representa una **idea abstracta**.\n= _La **paloma** trajo una rama de olivo._ → paloma = **paz**\n> Otros símbolos que ya conoces: el **mar** = la muerte; la **tórtola** = el amor fiel."
+  },
+  {
+   "title": "Antítesis y paradoja",
+   "mood": "sorprendido",
+   "say": "«Vivo sin vivir»… ¿cómo es posible? ¡Eso es una paradoja! 🤯",
+   "body": "- **Antítesis**: contraponer dos palabras o ideas **opuestas**.\n= _Es tan **corto** el amor y tan **largo** el olvido._ (Neruda)\n- **Paradoja**: unir dos ideas que **parecen contradictorias** pero esconden un sentido profundo.\n= _Vivo **sin vivir** en mí, / y tan alta vida espero…_ (Santa Teresa)\n> La antítesis **opone**; la paradoja parece **imposible** pero tiene sentido."
+  },
+  {
+   "title": "Calambur y equívoco",
+   "mood": "guinando",
+   "say": "Los humoristas usan muchísimo el calambur y el equívoco. 😄",
+   "body": "- **Calambur**: **reagrupar las sílabas** de unas palabras para que signifiquen otra cosa.\n= _Entre el clavel y la rosa, / su majestad **escoja**._ → se oye «su majestad **es coja**». (Quevedo se lo dijo a la reina, que cojeaba 😅)\n- **Equívoco (dilogía)**: usar una palabra con **dos significados a la vez**.\n= _Salió de la cárcel con doscientos **cardenales**._ → cardenales = moratones… y también los cargos de la Iglesia.\n> En tu ficha aparece «Si el Rey no mora, mora la vida»; el ejemplo de Quevedo se entiende mucho mejor."
+  },
+  {
+   "title": "Repeticiones (1): anáfora, epífora, anadiplosis, epanadiplosis",
+   "mood": "pensativo",
+   "say": "Inicio-inicio, final-final, final-inicio, inicio-final. ¡Como un baile! 💃",
+   "body": "Fíjate en **dónde** se repite la palabra:\n- **Anáfora**: al **comienzo** de versos seguidos.\n= _**Por ti** la verde hierba, / **por ti** el fresco viento…_\n- **Epífora (conversión)**: al **final** de versos seguidos.\n= _Pensaba en tu **mirada**, / soñaba con tu **mirada**._\n- **Anadiplosis**: el **final** de un verso se repite al **principio** del siguiente.\n= _Oye, no temas, y a mi ninfa **dile**; / **dile** que muero…_\n- **Epanadiplosis**: un verso **empieza y termina** con la misma palabra.\n= _**Verde** que te quiero **verde**._ (Lorca)"
+  },
+  {
+   "title": "Repeticiones (2): paralelismo, quiasmo, diseminación y recolección",
+   "mood": "sorprendido",
+   "say": "El quiasmo es como un espejo: A-B, B-A. 🪞",
+   "body": "- **Paralelismo**: repetir la misma **estructura** (no solo palabras) en dos o más versos.\n= _De padres gatos, nacen gatitos; / de sabias mentes, nacen sabios._\n= _¡Qué gran torero en la plaza! / ¡Qué buen serrano en la sierra!_ (Lorca)\n- **Quiasmo**: repetir elementos **cruzados** (A-B / B-A).\n= _Un hombre de gran **valor** es un **valor** para el **hombre**._\n- **Diseminación y recolección**: **esparcir** varias palabras por el texto y **reunirlas** al final.\n= _Tu **risa** me alegra, tu **voz** me calma, tu **mirada** me guía: **risa, voz y mirada** son mi refugio._\n> En «Nos ocupamos del mar» (Krahe), los estribillos esparcen **ojos, manos, voz**."
+  },
+  {
+   "title": "Resumen",
+   "mood": "decidido",
+   "say": "¡17 recursos! Con práctica los verás en todas partes. 💪",
+   "body": "- **Significado**: hipérbole (exagera), comparación (_como_), personificación (humaniza), metáfora (R = I sin _como_), metonimia (cosa relacionada), símbolo (objeto = idea).\n- **Oposición y juego**: antítesis (opuestos), paradoja (contradicción con sentido), calambur (reagrupa sílabas), equívoco (doble significado).\n- **Repetición**: anáfora (inicio), epífora (final), anadiplosis (final → inicio), epanadiplosis (inicio = final), paralelismo (estructura), quiasmo (cruzado), diseminación y recolección (esparce y reúne)."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l43-e1",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada recurso de **significado** con su definición.",
+   "pairs": [
+    [
+     "Hipérbole",
+     "Exageración desmedida de la realidad"
+    ],
+    [
+     "Comparación",
+     "Compara dos elementos con «como» o «cual»"
+    ],
+    [
+     "Personificación",
+     "Da acciones humanas a cosas o animales"
+    ],
+    [
+     "Metáfora",
+     "Identifica algo real con algo imaginario sin nexo"
+    ],
+    [
+     "Metonimia",
+     "Nombra algo con otra cosa relacionada"
+    ],
+    [
+     "Símbolo",
+     "Objeto concreto que representa una idea abstracta"
+    ]
+   ],
+   "hint": "Repasa: exagera, «como», humaniza, sin «como», relación, objeto = idea.",
+   "solution": [
+    "Hipérbole → exagera · Comparación → «como» · Personificación → humaniza · Metáfora → R = I · Metonimia → relación · Símbolo → objeto = idea."
+   ]
+  },
+  {
+   "id": "l43-e2",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada **ejemplo** con su recurso.",
+   "pairs": [
+    [
+     "Te he llamado un millón de veces.",
+     "Hipérbole"
+    ],
+    [
+     "Sus manos eran frías como el hielo.",
+     "Comparación"
+    ],
+    [
+     "El viento de la noche canta en el cielo.",
+     "Personificación"
+    ],
+    [
+     "Las perlas de su boca.",
+     "Metáfora"
+    ],
+    [
+     "Se bebió un vaso de agua.",
+     "Metonimia"
+    ],
+    [
+     "La paloma trajo una rama de olivo.",
+     "Símbolo"
+    ]
+   ],
+   "hint": "Busca la pista: exageración, «como», acción humana, sustitución, relación, idea abstracta.",
+   "solution": [
+    "Millón de veces → hipérbole · como el hielo → comparación · el viento canta → personificación · perlas = dientes → metáfora · vaso = contenido → metonimia · paloma = paz → símbolo."
+   ]
+  },
+  {
+   "id": "l43-e3",
+   "type": "match",
+   "level": 2,
+   "prompt": "Une cada **repetición** con su ejemplo.",
+   "pairs": [
+    [
+     "Anáfora",
+     "Por ti la verde hierba, / por ti el fresco viento"
+    ],
+    [
+     "Epífora",
+     "Pensaba en tu mirada, / soñaba con tu mirada"
+    ],
+    [
+     "Anadiplosis",
+     "… a mi ninfa dile; / dile que muero"
+    ],
+    [
+     "Epanadiplosis",
+     "Verde que te quiero verde"
+    ],
+    [
+     "Quiasmo",
+     "Un hombre de gran valor es un valor para el hombre"
+    ]
+   ],
+   "hint": "Mira dónde está la palabra repetida: inicio, final, final→inicio, inicio y final, cruzado.",
+   "solution": [
+    "Anáfora (inicio) · Epífora (final) · Anadiplosis (final → inicio) · Epanadiplosis (empieza y acaba igual) · Quiasmo (cruzado A-B/B-A)."
+   ]
+  },
+  {
+   "id": "l43-e4",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Clasifica cada recurso en su **familia**.",
+   "groups": [
+    {
+     "name": "Significado",
+     "items": [
+      "Metáfora",
+      "Hipérbole",
+      "Símbolo"
+     ]
+    },
+    {
+     "name": "Oposición o juego",
+     "items": [
+      "Antítesis",
+      "Paradoja",
+      "Calambur"
+     ]
+    },
+    {
+     "name": "Repetición",
+     "items": [
+      "Anáfora",
+      "Paralelismo",
+      "Quiasmo"
+     ]
+    }
+   ],
+   "hint": "Significado = cambia o exagera lo que dice. Oposición/juego = contrarios o dobles sentidos. Repetición = repite algo.",
+   "solution": [
+    "**Significado**: metáfora, hipérbole, símbolo.",
+    "**Oposición o juego**: antítesis, paradoja, calambur.",
+    "**Repetición**: anáfora, paralelismo, quiasmo."
+   ]
+  },
+  {
+   "id": "l43-e5",
+   "type": "choice",
+   "level": 1,
+   "prompt": "_Es tan corto el amor y tan largo el olvido._ ¿Qué recurso destaca?",
+   "options": [
+    "Antítesis",
+    "Paradoja",
+    "Anáfora",
+    "Calambur"
+   ],
+   "answer": 0,
+   "hint": "_Corto_ ↔ _largo_: ¿son ideas opuestas o una contradicción imposible?",
+   "solution": [
+    "_Corto_ y _largo_ son **opuestos** contrapuestos → **antítesis** ✓"
+   ],
+   "why": "No es paradoja: no hay nada imposible, solo dos ideas opuestas."
+  },
+  {
+   "id": "l43-e6",
+   "type": "choice",
+   "level": 1,
+   "prompt": "_Vivo sin vivir en mí_ es una…",
+   "options": [
+    "paradoja",
+    "antítesis",
+    "hipérbole",
+    "epífora"
+   ],
+   "answer": 0,
+   "hint": "¿Se puede «vivir sin vivir»? Parece imposible… pero tiene un sentido profundo.",
+   "solution": [
+    "Une dos ideas que **parecen contradictorias** → **paradoja** ✓"
+   ]
+  },
+  {
+   "id": "l43-e7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "_Salió de la cárcel con doscientos cardenales._ ¿Qué recurso es?",
+   "options": [
+    "Equívoco (dilogía)",
+    "Calambur",
+    "Metáfora",
+    "Hipérbole"
+   ],
+   "answer": 0,
+   "hint": "_Cardenales_ tiene **dos significados**: moratones y cargos de la Iglesia.",
+   "solution": [
+    "Una palabra con **dos significados** a la vez → **equívoco** ✓"
+   ]
+  },
+  {
+   "id": "l43-e8",
+   "type": "choice",
+   "level": 3,
+   "prompt": "Lorca: _esta tristeza de hilo blanco, para hacer pañuelos_. Es una **metáfora**. ¿Cuál es el término **real** y cuál el **imaginario**?",
+   "options": [
+    "Real: tristeza · Imaginario: hilo blanco",
+    "Real: hilo blanco · Imaginario: tristeza",
+    "Real: pañuelos · Imaginario: sombrero",
+    "No tiene término real"
+   ],
+   "answer": 0,
+   "hint": "El término **real** es lo que el poeta siente de verdad.",
+   "solution": [
+    "**R**: la tristeza (lo que siente).",
+    "**I**: el hilo blanco con el que se hacen pañuelos (para las lágrimas) ✓"
+   ]
+  },
+  {
+   "id": "l43-e9",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa.",
+   "text": "La ___ repite palabras al comienzo de versos seguidos y la ___ las repite al final.",
+   "answers": [
+    [
+     "anáfora",
+     "anafora"
+    ],
+    [
+     "epífora",
+     "epifora",
+     "conversión",
+     "conversion"
+    ]
+   ],
+   "hint": "Ana- = al principio. Epi- = al final.",
+   "solution": [
+    "**Anáfora** → al comienzo.",
+    "**Epífora** (o conversión) → al final."
+   ]
+  },
+  {
+   "id": "l43-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 8,
+   "prompt": "✍️ En tu folio, escribe **cuatro versos** sobre tu estación del año favorita usando **una metáfora**, **una personificación**, **una hipérbole** y **una anáfora**. Al lado de cada verso, escribe qué recurso usaste.",
+   "checklist": [
+    "Hay una **metáfora** (sin «como») y has señalado término real e imaginario.",
+    "Hay una **personificación** (algo no humano hace algo humano).",
+    "Hay una **hipérbole** (exageración).",
+    "Hay una **anáfora** (misma palabra al principio de dos versos).",
+    "Cada verso lleva al lado el nombre del recurso."
+   ],
+   "model": [
+    "El otoño es un pintor de hojas doradas. → metáfora (R: otoño · I: pintor)",
+    "Los árboles se desnudan sin vergüenza. → personificación",
+    "Han caído un billón de hojas en mi calle. → hipérbole",
+    "Otoño en los parques, / otoño en mi ventana. → anáfora"
+   ],
+   "hint": "Empieza por la anáfora: repite una palabra al principio de dos versos. Luego añade una exageración y algo que «se comporte» como una persona.",
+   "solution": [
+    "Mira el modelo: cada verso lleva su recurso y en la metáfora se indica R e I."
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "La **metáfora**…",
+   "options": [
+    "identifica un término real con uno imaginario sin usar «como»",
+    "compara usando «como»",
+    "exagera la realidad",
+    "repite palabras al principio"
+   ],
+   "answer": 0,
+   "why": "Ej.: las perlas de su boca (perlas = dientes)."
+  },
+  {
+   "q": "_Sus ojos brillaban como estrellas_ es una…",
+   "options": [
+    "comparación",
+    "metáfora",
+    "metonimia",
+    "epífora"
+   ],
+   "answer": 0,
+   "why": "Lleva el nexo «como»."
+  },
+  {
+   "q": "_El sol sonríe a los campos_ es una…",
+   "options": [
+    "personificación",
+    "hipérbole",
+    "antítesis",
+    "anáfora"
+   ],
+   "answer": 0,
+   "why": "El sol no sonríe: es una acción humana."
+  },
+  {
+   "q": "_Me comí tres platos_ (la comida, no los platos) es una…",
+   "options": [
+    "metonimia",
+    "metáfora",
+    "paradoja",
+    "calambur"
+   ],
+   "answer": 0,
+   "why": "Nombra el contenido por el recipiente."
+  },
+  {
+   "q": "_Verde que te quiero verde_ es una…",
+   "options": [
+    "epanadiplosis",
+    "anáfora",
+    "epífora",
+    "paradoja"
+   ],
+   "answer": 0,
+   "why": "Empieza y termina con la misma palabra."
+  },
+  {
+   "q": "Repetir la misma **estructura sintáctica** en varios versos es un…",
+   "options": [
+    "paralelismo",
+    "calambur",
+    "símbolo",
+    "quiasmo"
+   ],
+   "answer": 0,
+   "why": "Definición de paralelismo."
+  },
+  {
+   "q": "La **anadiplosis** repite…",
+   "options": [
+    "el final de un verso al principio del siguiente",
+    "la primera palabra de cada verso",
+    "la última palabra de cada verso",
+    "una idea opuesta"
+   ],
+   "answer": 0,
+   "why": "Final → inicio."
+  },
+  {
+   "q": "El **quiasmo** coloca los elementos…",
+   "options": [
+    "cruzados (A-B / B-A)",
+    "siempre al final",
+    "en orden alfabético",
+    "sin repetir nada"
+   ],
+   "answer": 0,
+   "why": "Disposición cruzada o invertida."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Cómo distingo metáfora de comparación?",
+   "a": "Busca el **como** (o _cual, parece_). Si está → **comparación** (_dientes blancos como perlas_). Si no está y se dice directamente → **metáfora** (_las perlas de su boca_)."
+  },
+  {
+   "q": "¿Y antítesis de paradoja?",
+   "a": "La **antítesis** pone dos ideas opuestas una frente a otra (_corto el amor, largo el olvido_). La **paradoja** las junta en algo que parece **imposible** (_vivo sin vivir_)."
+  },
+  {
+   "q": "¿Anáfora y paralelismo no son lo mismo?",
+   "a": "No siempre. La **anáfora** repite **palabras** al principio. El **paralelismo** repite la **estructura** (el orden de las palabras). Muchas veces aparecen juntos: _¡Qué gran torero en la plaza! / ¡Qué buen serrano en la sierra!_"
+  },
+  {
+   "q": "Truco para las repeticiones",
+   "a": "**Anáfora** = inicio-inicio. **Epífora** = final-final. **Anadiplosis** = final → inicio. **Epanadiplosis** = inicio y final del mismo verso. **Quiasmo** = cruzado."
+  }
+ ]
+}

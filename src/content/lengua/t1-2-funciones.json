@@ -1,0 +1,463 @@
+{
+ "id": "lengua-t1-2-funciones",
+ "subject": "lengua",
+ "unit": "Tema 1 · 2",
+ "order": 12,
+ "title": "Las funciones del lenguaje",
+ "source": "Ficha «Funciones del lenguaje» + Vicens Vives Tema 1, pág. 6",
+ "intro": "Ahora vamos con las **funciones del lenguaje**: para qué usamos la lengua en cada momento. ¡Son seis y cada una tiene sus pistas!",
+ "steps": [
+  {
+   "title": "¿Qué son las funciones del lenguaje?",
+   "mood": "pensativo",
+   "say": "Seis funciones, una por cada elemento de la comunicación. ¡Encajan como un puzle! 🧩",
+   "body": "> Las **funciones del lenguaje** son las distintas **finalidades** con las que usamos la lengua.\nCada función **destaca uno de los elementos** de la comunicación (emisor, receptor, mensaje, código, canal o contexto).\nEn un mensaje pueden aparecer **varias funciones a la vez**, pero normalmente **una predomina**: la que responde a la intención principal de quien habla.\n> Para reconocerlas no basta con buscar una palabra: hay que pensar **quién habla, a quién, qué pretende** y **cómo** está construido el mensaje.",
+   "svg": "<svg viewBox=\"0 0 540 250\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#e0587a\"/></marker></defs><rect x=\"10\" y=\"8\" width=\"170\" height=\"32\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"95.0\" y=\"29.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Contexto / referente</text><line x1=\"182\" y1=\"24\" x2=\"228\" y2=\"24\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"230\" y=\"8\" width=\"150\" height=\"32\" rx=\"6\" fill=\"none\" stroke=\"#e0587a\" stroke-width=\"2\"/><text x=\"305.0\" y=\"29.0\" fill=\"#e0587a\" font-size=\"14\" text-anchor=\"middle\">Referencial</text><text x=\"392\" y=\"29\" fill=\"#ffd88a\" font-size=\"13\">informar</text><rect x=\"10\" y=\"48\" width=\"170\" height=\"32\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"95.0\" y=\"69.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Emisor</text><line x1=\"182\" y1=\"64\" x2=\"228\" y2=\"64\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"230\" y=\"48\" width=\"150\" height=\"32\" rx=\"6\" fill=\"none\" stroke=\"#e0587a\" stroke-width=\"2\"/><text x=\"305.0\" y=\"69.0\" fill=\"#e0587a\" font-size=\"14\" text-anchor=\"middle\">Expresiva</text><text x=\"392\" y=\"69\" fill=\"#ffd88a\" font-size=\"13\">sentir / opinar</text><rect x=\"10\" y=\"88\" width=\"170\" height=\"32\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"95.0\" y=\"109.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Receptor</text><line x1=\"182\" y1=\"104\" x2=\"228\" y2=\"104\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"230\" y=\"88\" width=\"150\" height=\"32\" rx=\"6\" fill=\"none\" stroke=\"#e0587a\" stroke-width=\"2\"/><text x=\"305.0\" y=\"109.0\" fill=\"#e0587a\" font-size=\"14\" text-anchor=\"middle\">Apelativa</text><text x=\"392\" y=\"109\" fill=\"#ffd88a\" font-size=\"13\">convencer, pedir</text><rect x=\"10\" y=\"128\" width=\"170\" height=\"32\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"95.0\" y=\"149.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Canal</text><line x1=\"182\" y1=\"144\" x2=\"228\" y2=\"144\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"230\" y=\"128\" width=\"150\" height=\"32\" rx=\"6\" fill=\"none\" stroke=\"#e0587a\" stroke-width=\"2\"/><text x=\"305.0\" y=\"149.0\" fill=\"#e0587a\" font-size=\"14\" text-anchor=\"middle\">Fática</text><text x=\"392\" y=\"149\" fill=\"#ffd88a\" font-size=\"13\">mantener contacto</text><rect x=\"10\" y=\"168\" width=\"170\" height=\"32\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"95.0\" y=\"189.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Código</text><line x1=\"182\" y1=\"184\" x2=\"228\" y2=\"184\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"230\" y=\"168\" width=\"150\" height=\"32\" rx=\"6\" fill=\"none\" stroke=\"#e0587a\" stroke-width=\"2\"/><text x=\"305.0\" y=\"189.0\" fill=\"#e0587a\" font-size=\"14\" text-anchor=\"middle\">Metalingüística</text><text x=\"392\" y=\"189\" fill=\"#ffd88a\" font-size=\"13\">hablar de la lengua</text><rect x=\"10\" y=\"208\" width=\"170\" height=\"32\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"95.0\" y=\"229.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Mensaje</text><line x1=\"182\" y1=\"224\" x2=\"228\" y2=\"224\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"230\" y=\"208\" width=\"150\" height=\"32\" rx=\"6\" fill=\"none\" stroke=\"#e0587a\" stroke-width=\"2\"/><text x=\"305.0\" y=\"229.0\" fill=\"#e0587a\" font-size=\"14\" text-anchor=\"middle\">Poética</text><text x=\"392\" y=\"229\" fill=\"#ffd88a\" font-size=\"13\">embellecer</text></svg>"
+  },
+  {
+   "title": "1. Referencial (o representativa)",
+   "mood": "contento",
+   "say": "Datos, datos y más datos. Sin opiniones. 📰",
+   "body": "Destaca el **contexto** o referente: sirve para **informar** de forma objetiva sobre la realidad.\n= _La biblioteca cierra hoy a las ocho._\n- **Pistas**: tercera persona, oraciones enunciativas, datos, fechas, definiciones, tono objetivo.\n- **Textos**: noticias, manuales, informes, avisos, tu libro de texto.\n> Tu libro también la llama **representativa** o **denotativa**."
+  },
+  {
+   "title": "2. Expresiva (o emotiva)",
+   "mood": "sorprendido",
+   "say": "Si notas el corazón de quien habla, es **expresiva**. 💖",
+   "body": "Destaca el **emisor**: sirve para **mostrar sentimientos, opiniones o estados de ánimo**.\n= _¡Me alegra muchísimo tu noticia!_\n- **Pistas**: primera persona (yo, me, mi), exclamaciones, interjecciones (¡ay!, ¡uf!), adjetivos que valoran, diminutivos, verbos como _sentir, creer, encantar_.\n- **Textos**: diarios, cartas personales, conversaciones, reseñas.\n> Ojo: «¡Qué césped tan verde y brillante!» habla del césped, pero es **expresiva**: lo importante es lo que **siente** quien lo dice."
+  },
+  {
+   "title": "3. Apelativa (o conativa)",
+   "mood": "decidido",
+   "say": "¡Haz los ejercicios! 😄 (Apelativa pura: quiero que hagas algo.)",
+   "body": "Destaca el **receptor**: sirve para **influir** en él: pedir, ordenar, aconsejar o convencer.\n= _Entrega la autorización antes del viernes._\n- **Pistas**: segunda persona (tú, vosotros), imperativos (_haz, cierra_), vocativos (_Nayara, ven_), preguntas, consejos, _tienes que…_\n- **Textos**: publicidad, instrucciones, normas, campañas.\n> Tu libro también la llama **persuasiva**."
+  },
+  {
+   "title": "4. Fática (o de contacto)",
+   "mood": "riendo",
+   "say": "«¿Hola? ¿Se me oye?» → la típica frase de videollamada. 📞",
+   "body": "Destaca el **canal**: sirve para **abrir, mantener, comprobar o cerrar** la comunicación.\n= _¿Me escucháis bien?_\n- **Pistas**: saludos (_hola_), despedidas (_hablamos luego_), comprobaciones (_¿me oyes?_, _¿sigues ahí?_), muletillas (_vale, bueno, eh_).\n- **Textos**: llamadas, chats, videollamadas."
+  },
+  {
+   "title": "5. Metalingüística",
+   "mood": "guinando",
+   "say": "¡Esta clase entera es metalingüística! 🤓",
+   "body": "Destaca el **código**: sirve para **hablar de la propia lengua**, de sus palabras y sus reglas.\n= _Casa es un sustantivo común._\n- **Pistas**: definiciones de palabras, explicaciones de gramática u ortografía, palabras entre comillas, vocabulario de Lengua (sustantivo, sílaba, prefijo…).\n- **Textos**: diccionarios, gramáticas, clases de Lengua.\n> «Meta» significa «sobre»: es el lenguaje que habla **sobre** el lenguaje."
+  },
+  {
+   "title": "6. Poética (o estética)",
+   "mood": "contento",
+   "say": "Cuando importa **cómo** se dice, es poética. 🎵",
+   "body": "Destaca el **mensaje** mismo, su **forma**: busca la **belleza** y llamar la atención por cómo está dicho.\n= _La tarde se deshoja en luz dorada._\n- **Pistas**: ritmo, rima, metáforas, comparaciones, repeticiones, juegos de palabras.\n- **Textos**: poemas, canciones, eslóganes y lemas publicitarios."
+  },
+  {
+   "title": "Función predominante y secundarias",
+   "mood": "pensativo",
+   "say": "Como en un equipo: una función es la capitana y las otras ayudan. ⚽",
+   "body": "Casi nunca hay una sola función. El anuncio _Cuida el agua: cada gota cuenta_:\n- **Predomina** la **apelativa**: quiere que **cambies tu conducta** (imperativo _cuida_).\n- **Secundaria** la **poética**: es breve, rítmico, juega con «gota cuenta».\n> Una buena respuesta dice **cuál predomina** y **justifica** las otras con palabras del texto."
+  },
+  {
+   "title": "Método en 5 pasos",
+   "mood": "decidido",
+   "say": "Con este método no se te escapa ninguna. 🔍",
+   "body": "Para analizar cualquier mensaje:\n- **1.** Resume la intención con un verbo: _informar, expresar, convencer, mantener el contacto, explicar la lengua, embellecer_.\n- **2.** Relaciónala con el elemento destacado.\n- **3.** Busca **2 o 3 pistas** lingüísticas concretas.\n- **4.** Distingue la **predominante** de las **secundarias**.\n- **5.** **Justifica** con palabras del propio mensaje.\n= Ejemplo: «Por favor, apaga la luz al salir.» → convencer → receptor → imperativo _apaga_ → **apelativa**."
+  },
+  {
+   "title": "Resumen",
+   "mood": "riendo",
+   "say": "¡Seis de seis! A practicar. 💪",
+   "body": "- **Referencial** (contexto): informar → _La Tierra gira alrededor del Sol._\n- **Expresiva** (emisor): sentir → _¡Qué ganas tenía de verte!_\n- **Apelativa** (receptor): convencer → _Apaga la luz._\n- **Fática** (canal): contacto → _¿Sigues ahí?_\n- **Metalingüística** (código): la lengua → _Re- es un prefijo._\n- **Poética** (mensaje): belleza → _Tus palabras fueron lluvia sobre la tierra seca._"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l12-e1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Indica la **función predominante** de cada mensaje.",
+   "groups": [
+    {
+     "name": "Referencial",
+     "items": [
+      "La Tierra tarda unos 365 días en dar la vuelta al Sol."
+     ]
+    },
+    {
+     "name": "Expresiva",
+     "items": [
+      "¡Qué ganas tenía de volver a verte!"
+     ]
+    },
+    {
+     "name": "Apelativa",
+     "items": [
+      "Por favor, apaga la luz al salir."
+     ]
+    },
+    {
+     "name": "Fática",
+     "items": [
+      "¿Sí? ¿Sigues ahí?"
+     ]
+    },
+    {
+     "name": "Metalingüística",
+     "items": [
+      "El prefijo re- expresa repetición."
+     ]
+    },
+    {
+     "name": "Poética",
+     "items": [
+      "Tus palabras fueron lluvia sobre la tierra seca."
+     ]
+    }
+   ],
+   "hint": "Usa el método: ¿qué pretende quien habla? Informar, sentir, convencer, comprobar el canal, hablar de la lengua o embellecer.",
+   "solution": [
+    "**Referencial**: dato objetivo, tercera persona.",
+    "**Expresiva**: exclamación y alegría del emisor.",
+    "**Apelativa**: imperativo _apaga_ dirigido al receptor.",
+    "**Fática**: comprueba el canal.",
+    "**Metalingüística**: explica una unidad de la lengua.",
+    "**Poética**: metáfora (palabras = lluvia)."
+   ]
+  },
+  {
+   "id": "l12-e2",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada función con el **elemento** de la comunicación que destaca.",
+   "pairs": [
+    [
+     "Referencial",
+     "Contexto (referente)"
+    ],
+    [
+     "Expresiva",
+     "Emisor"
+    ],
+    [
+     "Apelativa",
+     "Receptor"
+    ],
+    [
+     "Fática",
+     "Canal"
+    ],
+    [
+     "Metalingüística",
+     "Código"
+    ],
+    [
+     "Poética",
+     "Mensaje"
+    ]
+   ],
+   "hint": "Expresiva → quien habla. Apelativa → quien escucha. Fática → por dónde. Metalingüística → la lengua.",
+   "solution": [
+    "Referencial-contexto · Expresiva-emisor · Apelativa-receptor · Fática-canal · Metalingüística-código · Poética-mensaje."
+   ]
+  },
+  {
+   "id": "l12-e3",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada función con una **pista** típica.",
+   "pairs": [
+    [
+     "Referencial",
+     "Datos, fechas y tercera persona"
+    ],
+    [
+     "Expresiva",
+     "Exclamaciones y primera persona"
+    ],
+    [
+     "Apelativa",
+     "Imperativos y vocativos"
+    ],
+    [
+     "Fática",
+     "«¿Me oyes?», «Hola», «Vale»"
+    ],
+    [
+     "Metalingüística",
+     "Palabras de gramática: sustantivo, sílaba"
+    ],
+    [
+     "Poética",
+     "Rima, ritmo y metáforas"
+    ]
+   ],
+   "hint": "Repasa las pistas de cada pantalla de la explicación.",
+   "solution": [
+    "Cada función tiene sus marcas: datos (referencial), emoción (expresiva), órdenes (apelativa), contacto (fática), gramática (metalingüística), belleza (poética)."
+   ]
+  },
+  {
+   "id": "l12-e4",
+   "type": "choice",
+   "level": 2,
+   "prompt": "**Detectives de funciones**: ¿qué análisis es **incorrecto**?",
+   "options": [
+    "«¡Qué césped tan verde y brillante!» → referencial, porque habla del césped.",
+    "«No pises el césped.» → apelativa, porque usa un imperativo.",
+    "«Verde que te quiero verde.» → poética, por la repetición y el ritmo.",
+    "«Bueno… ¿me oyes?» → fática, porque comprueba el canal."
+   ],
+   "answer": 0,
+   "hint": "Que un mensaje hable de algo real no significa que sea referencial. ¿Hay emoción?",
+   "solution": [
+    "El error está en «¡Qué césped tan verde y brillante!».",
+    "Es **expresiva**: exclamación y adjetivos que valoran (_verde, brillante_) muestran lo que siente el emisor ✓"
+   ],
+   "why": "Que un mensaje hable de la realidad no basta: si hay exclamación y valoración, predomina la expresiva."
+  },
+  {
+   "id": "l12-e5",
+   "type": "choice",
+   "level": 2,
+   "prompt": "Aviso: «El miércoles la biblioteca estará cerrada de 10:00 a 12:00 por mantenimiento. Devuelve los préstamos en conserjería.» ¿Qué función **predomina**?",
+   "options": [
+    "Referencial, con apelativa secundaria",
+    "Apelativa, sin ninguna otra",
+    "Expresiva, con fática secundaria",
+    "Poética, con referencial secundaria"
+   ],
+   "answer": 0,
+   "hint": "Casi todo son datos (día, hora, causa). ¿Y la última oración, con _devuelve_?",
+   "solution": [
+    "Predomina la **referencial**: fecha, horario y causa.",
+    "La última oración añade **apelativa** con el imperativo _devuelve_ ✓"
+   ]
+  },
+  {
+   "id": "l12-e6",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Chat entre amigas. Clasifica cada intervención según su función.",
+   "groups": [
+    {
+     "name": "Fática",
+     "items": [
+      "Hola, ¿me lees?",
+      "Vale, hablamos luego."
+     ]
+    },
+    {
+     "name": "Expresiva",
+     "items": [
+      "Estoy nerviosísima por el examen."
+     ]
+    },
+    {
+     "name": "Apelativa",
+     "items": [
+      "Tranquila, respira y empieza por las fáciles."
+     ]
+    }
+   ],
+   "hint": "¿Comprueba el contacto, expresa un sentimiento o intenta que la otra haga algo?",
+   "solution": [
+    "**Fática**: _Hola, ¿me lees?_ y _Vale, hablamos luego_ (abren y cierran la conversación).",
+    "**Expresiva**: _nerviosísima_ (sentimiento, superlativo).",
+    "**Apelativa**: _respira, empieza_ (imperativos, consejo)."
+   ]
+  },
+  {
+   "id": "l12-e7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Texto A: «La nueva zona verde ocupa 4.500 m² y tiene 120 árboles.» Texto B: «¡Por fin un parque digno del barrio: luminoso y alegre!» ¿Qué función predomina en cada uno?",
+   "options": [
+    "A referencial · B expresiva",
+    "A expresiva · B referencial",
+    "Los dos referenciales",
+    "A apelativa · B poética"
+   ],
+   "answer": 0,
+   "hint": "A da datos que se pueden comprobar. B usa «¡Por fin!» y adjetivos que valoran.",
+   "solution": [
+    "A: datos verificables → **referencial**.",
+    "B: _¡Por fin!_, _digno, luminoso, alegre_ → **expresiva** ✓"
+   ]
+  },
+  {
+   "id": "l12-e8",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Cartel: «NI UNA GOTA DE MÁS. Cierra el grifo mientras te enjabonas. El planeta también tiene sed.» ¿Qué función **predomina**?",
+   "options": [
+    "Apelativa",
+    "Fática",
+    "Metalingüística",
+    "Referencial"
+   ],
+   "answer": 0,
+   "hint": "Busca el imperativo: ¿qué quiere el cartel que hagas?",
+   "solution": [
+    "_Cierra_ es un imperativo: quiere cambiar tu conducta → **apelativa** ✓",
+    "Secundaria **poética**: personificación _el planeta tiene sed_."
+   ]
+  },
+  {
+   "id": "l12-e9",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa.",
+   "text": "Las funciones del lenguaje son las distintas ___ con las que usamos la lengua. En un mensaje suele haber una función ___ y otras secundarias.",
+   "answers": [
+    [
+     "finalidades",
+     "intenciones"
+    ],
+    [
+     "predominante",
+     "principal"
+    ]
+   ],
+   "hint": "Recuerda: varias funciones a la vez, pero una «manda».",
+   "solution": [
+    "Son las distintas **finalidades** con las que usamos la lengua.",
+    "Una función es **predominante** y las demás, secundarias."
+   ]
+  },
+  {
+   "id": "l12-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 8,
+   "prompt": "✍️ **Laboratorio de transformación.** En tu folio, reescribe _Mañana comienza la Semana Cultural_ seis veces, para que predomine cada función: referencial, expresiva, apelativa, fática, metalingüística y poética.",
+   "checklist": [
+    "La **referencial** añade datos (lugar, hora) sin opinar.",
+    "La **expresiva** muestra un sentimiento (¡exclamación, primera persona!).",
+    "La **apelativa** invita o pide algo al receptor (imperativo).",
+    "La **fática** comprueba que te reciben (¿me oís?, ¿lo habéis visto?).",
+    "La **metalingüística** explica qué significa «Semana Cultural».",
+    "La **poética** juega con la forma (metáfora, rima o ritmo)."
+   ],
+   "model": [
+    "Referencial: La Semana Cultural comienza mañana a las 9:00 en el salón de actos.",
+    "Expresiva: ¡Me hace muchísima ilusión que empiece mañana la Semana Cultural!",
+    "Apelativa: Participa desde mañana en la Semana Cultural.",
+    "Fática: ¿Me oís todos? Mañana empieza la Semana Cultural, ¿vale?",
+    "Metalingüística: «Semana Cultural» es el nombre de las actividades artísticas y educativas del centro.",
+    "Poética: Mañana el instituto abre sus puertas a la cultura."
+   ],
+   "hint": "Puedes añadir información, pero no cambies el dato principal (mañana empieza).",
+   "solution": [
+    "Mira el modelo: cada oración cambia la intención, pero el dato es el mismo."
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "Las funciones del lenguaje son…",
+   "options": [
+    "las distintas finalidades con las que usamos la lengua",
+    "los tipos de palabras",
+    "las partes de una oración",
+    "los signos de puntuación"
+   ],
+   "answer": 0,
+   "why": "Cada función responde a una finalidad o intención."
+  },
+  {
+   "q": "_Casa es un sustantivo común._ ¿Qué función predomina?",
+   "options": [
+    "Metalingüística",
+    "Referencial",
+    "Poética",
+    "Fática"
+   ],
+   "answer": 0,
+   "why": "Habla de la propia lengua (código)."
+  },
+  {
+   "q": "La función **apelativa** destaca el…",
+   "options": [
+    "receptor",
+    "emisor",
+    "canal",
+    "mensaje"
+   ],
+   "answer": 0,
+   "why": "Busca influir en quien recibe el mensaje."
+  },
+  {
+   "q": "_¿Me escucháis bien?_ al empezar una videollamada es función…",
+   "options": [
+    "fática",
+    "expresiva",
+    "referencial",
+    "poética"
+   ],
+   "answer": 0,
+   "why": "Comprueba que el canal funciona."
+  },
+  {
+   "q": "_¡Uf, qué cansada estoy!_ es función…",
+   "options": [
+    "expresiva",
+    "apelativa",
+    "metalingüística",
+    "referencial"
+   ],
+   "answer": 0,
+   "why": "Interjección y exclamación: muestra cómo se siente el emisor."
+  },
+  {
+   "q": "Un eslogan con rima y metáfora tiene función…",
+   "options": [
+    "poética (y normalmente apelativa)",
+    "fática",
+    "metalingüística",
+    "solo referencial"
+   ],
+   "answer": 0,
+   "why": "La rima y la metáfora destacan la forma del mensaje."
+  },
+  {
+   "q": "_Las rebajas empiezan el 7 de enero._ es función…",
+   "options": [
+    "referencial",
+    "expresiva",
+    "fática",
+    "poética"
+   ],
+   "answer": 0,
+   "why": "Es un dato objetivo en tercera persona."
+  },
+  {
+   "q": "Una pista de la función apelativa es…",
+   "options": [
+    "el imperativo (cierra, ven, haz)",
+    "la tercera persona y los datos",
+    "la rima",
+    "las palabras de gramática"
+   ],
+   "answer": 0,
+   "why": "Los imperativos intentan que el receptor haga algo."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Representativa, denotativa y referencial es lo mismo?",
+   "a": "Sí. Tu libro dice **representativa o denotativa** y la ficha dice **referencial**. Las tres sirven para **informar** objetivamente."
+  },
+  {
+   "q": "¿Y emotiva/expresiva y apelativa/conativa/persuasiva?",
+   "a": "Son sinónimos: **emotiva = expresiva** (sentimientos del emisor) y **apelativa = conativa = persuasiva** (influir en el receptor)."
+  },
+  {
+   "q": "¿Cómo distingo expresiva de referencial si las dos hablan de algo real?",
+   "a": "Pregúntate: ¿hay **emoción u opinión**? Si hay exclamaciones, adjetivos que valoran o «yo creo/me encanta», es **expresiva**. Si son datos que se pueden comprobar, **referencial**."
+  },
+  {
+   "q": "¿Un mensaje puede tener varias funciones?",
+   "a": "¡Casi siempre! Di cuál **predomina** (la intención principal) y cuáles son **secundarias**, y justifícalo con palabras del texto."
+  }
+ ]
+}

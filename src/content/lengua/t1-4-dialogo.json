@@ -1,0 +1,417 @@
+{
+ "id": "lengua-t1-4-dialogo",
+ "subject": "lengua",
+ "unit": "Tema 1 · 4",
+ "order": 14,
+ "title": "Los textos dialogados",
+ "source": "Vicens Vives · Comunidad en Red · Tema 1, págs. 16-17",
+ "intro": "Último bloque del Tema 1: los **textos dialogados**. Veremos cómo se escribe una conversación en un libro y en el teatro.",
+ "steps": [
+  {
+   "title": "¿Qué es el diálogo?",
+   "mood": "contento",
+   "say": "Hablar por WhatsApp con tus amigas también es un diálogo. 💬",
+   "body": "> El **diálogo** es un acto de comunicación **oral** en el que **dos o más interlocutores** intercambian información.\nHay diálogos en la vida diaria y en la literatura:\n- **Ámbito personal y social**: **conversaciones**, **entrevistas** y **debates**.\n- **Ámbito literario**: **diálogos narrativos** (en novelas y cuentos) y **diálogos teatrales** (en obras de teatro).",
+   "svg": "<svg viewBox=\"0 0 540 180\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#e0587a\"/></marker></defs><rect x=\"180\" y=\"6\" width=\"180\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"#e0587a\" stroke-width=\"2\"/><text x=\"270.0\" y=\"29.0\" fill=\"#e0587a\" font-size=\"14\" text-anchor=\"middle\">CLASES DE DIÁLOGOS</text><line x1=\"230\" y1=\"44\" x2=\"140\" y2=\"66\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"310\" y1=\"44\" x2=\"400\" y2=\"66\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"30\" y=\"68\" width=\"220\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"140.0\" y=\"91.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Ámbito personal y social</text><rect x=\"290\" y=\"68\" width=\"220\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"400.0\" y=\"91.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Ámbito literario</text><rect x=\"10\" y=\"130\" width=\"75\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"47.5\" y=\"150.0\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">Conver-</text><text x=\"47.5\" y=\"166.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">saciones</text><rect x=\"92\" y=\"130\" width=\"75\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"129.5\" y=\"150.0\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">Entre-</text><text x=\"129.5\" y=\"166.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">vistas</text><rect x=\"174\" y=\"130\" width=\"75\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"211.5\" y=\"155.0\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">Debates</text><rect x=\"300\" y=\"130\" width=\"95\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"347.5\" y=\"155.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Narrativos</text><rect x=\"410\" y=\"130\" width=\"95\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"457.5\" y=\"155.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Teatrales</text><line x1=\"140\" y1=\"106\" x2=\"140\" y2=\"128\" stroke=\"#fbf7ef\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"400\" y1=\"106\" x2=\"400\" y2=\"128\" stroke=\"#fbf7ef\" stroke-width=\"2\" marker-end=\"url(#ar)\"/></svg>"
+  },
+  {
+   "title": "El diálogo narrativo",
+   "mood": "pensativo",
+   "say": "En un libro no ves las caras: el narrador te las cuenta. 📖",
+   "body": "El diálogo también puede aparecer **por escrito**, en una novela o un cuento.\nComo el lector **no ve** a los personajes, el autor tiene que contarle lo que no se oye: **gestos, movimientos, tono**…\nPara reproducir lo que dicen los personajes hay dos maneras: el **estilo directo** y el **estilo indirecto**."
+  },
+  {
+   "title": "Estilo directo",
+   "mood": "contento",
+   "say": "Estilo directo = las palabras tal cual, como una grabación. 🎙️",
+   "body": "El narrador **copia las palabras exactas** del personaje:\n= _–¿Quién ha visto en su vida esa cantidad de dinero? –**replicó** el mercader–. Ni juntando sus fortunas podrán reunirla._\n- _Replicó_ es un **verbo dicendi** (o declarativo): expresa una acción de **comunicación**. Otros: _dijo, respondió, preguntó, exclamó, pensó, expresó, susurró, gritó, conminó_.\n- Los **guiones largos** (–) separan lo que dice el personaje de lo que añade el narrador."
+  },
+  {
+   "title": "¿Cómo se ponen los guiones?",
+   "mood": "guinando",
+   "say": "Guion pegado al texto, espacio antes del inciso. ¡Fíjate en los huecos! 👀",
+   "body": "Fíjate bien en los **espacios**:\n- El guion que **abre** lo que dice el personaje va **pegado** a la palabra: _–Hola_.\n- El guion que **abre el inciso del narrador** va **separado** de lo que dice el personaje y **pegado** al inciso: _–Hola –dijo Ana._\n- Si el personaje sigue hablando después, se **cierra** el inciso con otro guion pegado: _–Hola –dijo Ana–. ¿Vienes?_\n= –¿Vienes al cine? –preguntó Lucía–. Empieza a las seis.\n> El punto va **después** del guion que cierra el inciso, nunca antes."
+  },
+  {
+   "title": "Estilo indirecto",
+   "mood": "pensativo",
+   "say": "Indirecto = el narrador lo resume: «dijo que…». 🗣️",
+   "body": "El narrador **cuenta con sus palabras** lo que dijo el personaje, usando un verbo dicendi + **que**:\n= _Me **dijo** que la muerte del doctor Clayton fue una gran tragedia._\nEn vez de poner en boca del personaje _–La muerte del doctor Clayton fue una gran tragedia_, el narrador escribe _Me dijo que la muerte…_\n- **Directo**: _–Tengo hambre –dijo Pablo._\n- **Indirecto**: _Pablo dijo que tenía hambre._\n> Al pasar a indirecto cambian la **persona** (_tengo_ → _tenía_, _yo_ → _él_) y desaparecen los guiones."
+  },
+  {
+   "title": "El diálogo teatral",
+   "mood": "sorprendido",
+   "say": "En el teatro las acotaciones son como las instrucciones del director. 🎭",
+   "body": "En el teatro (**género dramático**) **desaparece el narrador**: los personajes se dan a conocer **por lo que dicen**.\nEl autor interviene con las **acotaciones**:\n= TARTUFO. _(Estrechándole la punta de los dedos.)_ Sí, señora, sin duda…\n= ELMIRA. ¡Ay! ¡Cuánto me apretáis!\n> Las **acotaciones** van **entre paréntesis** y en **cursiva**: indican a los actores **cómo** actuar o describen el **escenario**.\nEl nombre del personaje aparece delante de cada intervención."
+  },
+  {
+   "title": "El lenguaje de los diálogos",
+   "mood": "riendo",
+   "say": "Así los diálogos suenan a personas reales y no a robots. 🤖",
+   "body": "Un diálogo escrito debe parecer **natural**, como si se hablara de verdad. Para ello usa:\n- **Apelaciones al oyente**: _Escucha, ¿tienes un momento?_\n- **Referencias al emisor y al receptor** (pronombres y posesivos): _a mí, tú, vosotros, mi, tu_…\n- **Referencias al contexto** (demostrativos y adverbios): _este, ese, ayer, aquí_…\n- **Exclamaciones e interrogaciones**: _¡No me lo puedo creer!_\n- **Expresiones coloquiales**: _¡Ya sabía yo que iba a hacerme esa pregunta!_"
+  },
+  {
+   "title": "Resumen",
+   "mood": "decidido",
+   "say": "¡Diálogo dominado! A practicar. 💪",
+   "body": "- **Diálogo**: comunicación entre dos o más interlocutores.\n- Clases: **personal y social** (conversación, entrevista, debate) y **literario** (narrativo, teatral).\n- **Estilo directo**: palabras exactas + guiones + verbo dicendi.\n- **Estilo indirecto**: _dijo que…_, sin guiones.\n- **Verbos dicendi**: _decir, responder, preguntar, exclamar, replicar_…\n- **Teatro**: sin narrador, con **acotaciones** entre paréntesis y en cursiva."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l14-e1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Clasifica cada clase de diálogo según su **ámbito**.",
+   "groups": [
+    {
+     "name": "Personal y social",
+     "items": [
+      "Conversación",
+      "Entrevista",
+      "Debate"
+     ]
+    },
+    {
+     "name": "Literario",
+     "items": [
+      "Diálogo narrativo",
+      "Diálogo teatral"
+     ]
+    }
+   ],
+   "hint": "Literario = aparece en obras de literatura (novelas, teatro).",
+   "solution": [
+    "**Personal y social**: conversación, entrevista, debate.",
+    "**Literario**: diálogo narrativo y diálogo teatral."
+   ]
+  },
+  {
+   "id": "l14-e2",
+   "type": "classify",
+   "level": 1,
+   "prompt": "¿Qué palabras son **verbos dicendi**?",
+   "groups": [
+    {
+     "name": "Verbo dicendi",
+     "items": [
+      "respondió",
+      "exclamó",
+      "preguntó",
+      "susurró"
+     ]
+    },
+    {
+     "name": "No es verbo dicendi",
+     "items": [
+      "corrió",
+      "comió",
+      "durmió"
+     ]
+    }
+   ],
+   "hint": "Un verbo dicendi expresa una acción de **comunicación** (decir algo).",
+   "solution": [
+    "**Dicendi**: _respondió, exclamó, preguntó, susurró_ (comunican).",
+    "**No**: _corrió, comió, durmió_ (no son acciones de decir)."
+   ]
+  },
+  {
+   "id": "l14-e3",
+   "type": "choice",
+   "level": 2,
+   "prompt": "¿Qué oración tiene los **guiones bien puestos**?",
+   "options": [
+    "–Ven aquí –dijo mi madre–. Tenemos que hablar.",
+    "– Ven aquí– dijo mi madre –. Tenemos que hablar.",
+    "–Ven aquí–dijo mi madre. –Tenemos que hablar.",
+    "Ven aquí –dijo mi madre– tenemos que hablar–."
+   ],
+   "answer": 0,
+   "hint": "Guion pegado al principio; espacio antes del guion del inciso; el punto, después del guion que cierra.",
+   "solution": [
+    "El primer guion va pegado: _–Ven aquí_.",
+    "Espacio y guion pegado al inciso: _–dijo mi madre–_.",
+    "El punto va después del guion de cierre: _–. Tenemos…_ ✓"
+   ]
+  },
+  {
+   "id": "l14-e4",
+   "type": "choice",
+   "level": 2,
+   "prompt": "Pasa a **estilo indirecto**: _–Estoy muy cansada –dijo Marta._",
+   "options": [
+    "Marta dijo que estaba muy cansada.",
+    "Marta dijo: estoy muy cansada.",
+    "–Marta estaba muy cansada.",
+    "Dijo que estoy muy cansada Marta."
+   ],
+   "answer": 0,
+   "hint": "Verbo dicendi + _que_, y cambia la persona del verbo (_estoy_ → _estaba_).",
+   "solution": [
+    "Usamos _dijo que_.",
+    "_Estoy_ pasa a _estaba_ (tercera persona, pasado).",
+    "_Marta dijo que estaba muy cansada._ ✓"
+   ]
+  },
+  {
+   "id": "l14-e5",
+   "type": "choice",
+   "level": 1,
+   "prompt": "En el texto teatral: _CARMINA. (Pausa.) Cállese._ ¿Qué es _(Pausa.)_?",
+   "options": [
+    "Una acotación",
+    "Un verbo dicendi",
+    "Un narrador",
+    "Un guion"
+   ],
+   "answer": 0,
+   "hint": "Va entre paréntesis y en cursiva, e indica cómo actuar.",
+   "solution": [
+    "Las indicaciones entre paréntesis y en cursiva son **acotaciones** ✓"
+   ]
+  },
+  {
+   "id": "l14-e6",
+   "type": "classify",
+   "level": 2,
+   "prompt": "Clasifica estos textos de tu libro.",
+   "groups": [
+    {
+     "name": "Diálogo narrativo (estilo directo)",
+     "items": [
+      "–He pensado en pedirles un préstamo –le explicó el Cid a Martín Antolínez."
+     ]
+    },
+    {
+     "name": "Diálogo narrativo (estilo indirecto)",
+     "items": [
+      "Napoleón anunció que se habían terminado las reuniones de los domingos."
+     ]
+    },
+    {
+     "name": "Conversación informal",
+     "items": [
+      "–No han colocado las sillas. –¿Y sabes por qué? –¡Ni idea!"
+     ]
+    },
+    {
+     "name": "Diálogo teatral",
+     "items": [
+      "ANDREA. (Escéptica.) ¿Cuál?"
+     ]
+    }
+   ],
+   "hint": "Busca: verbo dicendi + guiones (directo), «que» (indirecto), nombre del personaje + paréntesis (teatral), sin narrador ni acotaciones (conversación).",
+   "solution": [
+    "**Directo**: guiones y _explicó_.",
+    "**Indirecto**: _anunció que…_",
+    "**Conversación informal**: solo intervenciones, lenguaje coloquial.",
+    "**Teatral**: nombre del personaje y acotación _(Escéptica.)_."
+   ]
+  },
+  {
+   "id": "l14-e7",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada **recurso** del lenguaje del diálogo con su ejemplo.",
+   "pairs": [
+    [
+     "Apelación al oyente",
+     "Escucha, ¿tienes un momento?"
+    ],
+    [
+     "Referencia al emisor y receptor",
+     "A mí me lo dijiste tú."
+    ],
+    [
+     "Referencia al contexto",
+     "Ayer estuve aquí."
+    ],
+    [
+     "Expresión exclamativa",
+     "¡No me lo puedo creer!"
+    ],
+    [
+     "Expresión coloquial",
+     "¡Ya sabía yo que me lo preguntarías!"
+    ]
+   ],
+   "hint": "Contexto = palabras de lugar y tiempo (_aquí, ayer_). Emisor/receptor = pronombres (_mí, tú_).",
+   "solution": [
+    "_Escucha_ → apelación.",
+    "_mí, tú_ → emisor y receptor.",
+    "_ayer, aquí_ → contexto.",
+    "_¡…!_ → exclamativa.",
+    "_Ya sabía yo…_ → coloquial."
+   ]
+  },
+  {
+   "id": "l14-e8",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa.",
+   "text": "En el teatro desaparece el ___ y el autor interviene mediante las ___, que se escriben entre paréntesis y en cursiva.",
+   "answers": [
+    [
+     "narrador"
+    ],
+    [
+     "acotaciones",
+     "acotación"
+    ]
+   ],
+   "hint": "En el teatro no hay nadie que cuente la historia…",
+   "solution": [
+    "Desaparece el **narrador**.",
+    "El autor interviene con las **acotaciones**."
+   ]
+  },
+  {
+   "id": "l14-e9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "¿Por qué en un **diálogo narrativo** el autor describe gestos y tono?",
+   "options": [
+    "Porque el lector no ve a los personajes",
+    "Porque es obligatorio usar adjetivos",
+    "Porque así el texto es más largo",
+    "Porque en los diálogos no hay verbos"
+   ],
+   "answer": 0,
+   "hint": "Al leer una novela, ¿puedes ver la cara de los personajes?",
+   "solution": [
+    "El lector **no ve** gestos ni oye el tono.",
+    "El autor da esa información del **lenguaje no verbal** para que se entienda ✓"
+   ]
+  },
+  {
+   "id": "l14-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 8,
+   "prompt": "✍️ En tu folio, convierte esta conversación en un **diálogo narrativo en estilo directo**, con **guiones** bien puestos y al menos **tres verbos dicendi** distintos (y algún gesto):\n= A: ¿Has hecho los deberes? B: No, se me olvidaron. A: ¡Pues el profe los pide hoy!",
+   "checklist": [
+    "Cada intervención empieza en una línea nueva con **guion pegado**.",
+    "Hay al menos **tres verbos dicendi** distintos (_preguntó, confesó, exclamó_…).",
+    "Los incisos del narrador llevan guion con **espacio delante**.",
+    "El narrador añade algún **gesto o tono** (lenguaje no verbal).",
+    "Los signos ¿? y ¡! están abiertos y cerrados."
+   ],
+   "model": [
+    "–¿Has hecho los deberes? –preguntó Laura mientras sacaba el libro.",
+    "–No, se me olvidaron –confesó Nayara, poniéndose roja.",
+    "–¡Pues el profe los pide hoy! –exclamó Laura, llevándose las manos a la cabeza."
+   ],
+   "hint": "Usa verbos como _preguntó, contestó, confesó, exclamó, susurró_. Añade lo que hacen mientras hablan.",
+   "solution": [
+    "Mira el modelo: guiones, tres verbos dicendi y gestos."
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "El **diálogo** es…",
+   "options": [
+    "un acto de comunicación en el que dos o más interlocutores intercambian información",
+    "un texto con un solo emisor",
+    "un poema con rima",
+    "una descripción de un lugar"
+   ],
+   "answer": 0,
+   "why": "Definición del libro."
+  },
+  {
+   "q": "Un **debate** pertenece al ámbito…",
+   "options": [
+    "personal y social",
+    "literario",
+    "teatral",
+    "narrativo"
+   ],
+   "answer": 0,
+   "why": "Conversaciones, entrevistas y debates son del ámbito personal y social."
+  },
+  {
+   "q": "_Respondió_, _exclamó_ y _preguntó_ son…",
+   "options": [
+    "verbos dicendi",
+    "acotaciones",
+    "guiones",
+    "adverbios"
+   ],
+   "answer": 0,
+   "why": "Expresan acciones de comunicación."
+  },
+  {
+   "q": "En el **estilo indirecto**…",
+   "options": [
+    "el narrador cuenta lo que dijo el personaje con «dijo que…»",
+    "se copian las palabras exactas con guiones",
+    "hay acotaciones",
+    "no hay narrador"
+   ],
+   "answer": 0,
+   "why": "Verbo dicendi + que, sin guiones."
+  },
+  {
+   "q": "Las **acotaciones** van…",
+   "options": [
+    "entre paréntesis y en cursiva",
+    "entre comillas",
+    "en mayúsculas",
+    "después de un guion"
+   ],
+   "answer": 0,
+   "why": "Así aparecen en los textos teatrales."
+  },
+  {
+   "q": "En el teatro…",
+   "options": [
+    "desaparece el narrador",
+    "siempre hay un narrador",
+    "no hay personajes",
+    "no se usan diálogos"
+   ],
+   "answer": 0,
+   "why": "Los personajes se conocen por sus palabras."
+  },
+  {
+   "q": "_¡No me lo puedo creer!_ en un diálogo es una…",
+   "options": [
+    "expresión exclamativa",
+    "referencia al contexto",
+    "acotación",
+    "apelación al oyente"
+   ],
+   "answer": 0,
+   "why": "Transmite la expresividad de la lengua oral."
+  },
+  {
+   "q": "_Ayer estuve aquí_ contiene referencias al…",
+   "options": [
+    "contexto",
+    "código",
+    "canal",
+    "narrador"
+   ],
+   "answer": 0,
+   "why": "_Ayer_ y _aquí_ sitúan en tiempo y lugar."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Guion corto (-) o largo (–)?",
+   "a": "En los diálogos se usa el **guion largo** (–). En el teclado del ordenador a veces sale corto; en el folio, hazlo un poco más largo."
+  },
+  {
+   "q": "¿Pensar es un verbo dicendi?",
+   "a": "Sí, tu libro lo incluye: _responder, pensar, expresar, exclamar…_ Introduce lo que el personaje «se dice» a sí mismo."
+  },
+  {
+   "q": "¿Cómo sé si es estilo directo o indirecto?",
+   "a": "**Directo**: guiones y las palabras exactas del personaje (_–Tengo hambre_). **Indirecto**: el narrador lo cuenta con _que_ (_dijo que tenía hambre_), sin guiones."
+  }
+ ]
+}

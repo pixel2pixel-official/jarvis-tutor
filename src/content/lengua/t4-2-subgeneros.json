@@ -1,0 +1,410 @@
+{
+ "id": "lengua-t4-2-subgeneros",
+ "subject": "lengua",
+ "unit": "Tema 4 · 2",
+ "order": 42,
+ "title": "Los subgéneros líricos",
+ "source": "Vicens Vives · Comunidad en Red · Tema 4, págs. 92-95",
+ "intro": "¡Hora de conocer los **tipos de poema**! Canción, elegía, epístola, romance y soneto.",
+ "steps": [
+  {
+   "title": "¿Qué son los subgéneros líricos?",
+   "mood": "contento",
+   "say": "Cinco tipos de poema, cada uno con su personalidad. 🎨",
+   "body": "> Los **subgéneros líricos** son los grupos en que se clasifican los poemas según su **forma** y la **finalidad** con que se escribieron.\nAl principio la lírica se **cantaba** con una lira. Con el tiempo aparecieron poemas para **recitar** sin música o para **leer en silencio**.\nVamos a ver cinco: **canción, elegía, epístola, romance y soneto**.",
+   "svg": "<svg viewBox=\"0 0 540 90\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><rect x=\"5\" y=\"10\" width=\"100\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"55.0\" y=\"42.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Canción</text><text x=\"55.0\" y=\"58.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">se canta</text><rect x=\"112\" y=\"10\" width=\"100\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"162.0\" y=\"42.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Elegía</text><text x=\"162.0\" y=\"58.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">lamenta</text><rect x=\"219\" y=\"10\" width=\"100\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"269.0\" y=\"42.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Epístola</text><text x=\"269.0\" y=\"58.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">carta</text><rect x=\"326\" y=\"10\" width=\"100\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"376.0\" y=\"42.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Romance</text><text x=\"376.0\" y=\"58.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">8 sílabas</text><rect x=\"433\" y=\"10\" width=\"100\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"483.0\" y=\"42.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">Soneto</text><text x=\"483.0\" y=\"58.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">14 versos</text></svg>"
+  },
+  {
+   "title": "Antes, dos herramientas: sílabas y rima",
+   "mood": "pensativo",
+   "say": "Consonante = rima total. Asonante = solo las vocales. 🎯",
+   "body": "Para reconocer algunos poemas hay que **medir** los versos y mirar la **rima**:\n- **Medir**: contamos las sílabas del verso. _Fon-te-fri-da-Fon-te-fri-da_ → **8** sílabas (octosílabo). Truco: si una palabra acaba en vocal y la siguiente empieza por vocal, se cuentan **juntas** (_de a-mor_ se cuenta _dea-mor_: 2 sílabas).\n- **Rima consonante**: coinciden **vocales y consonantes** desde la última vocal tónica: _Violante_ / _delante_, _aprieto_ / _soneto_.\n- **Rima asonante**: coinciden **solo las vocales**: _amor_ / _consolación_ (o), _agua_ / _nevada_ (a-a)."
+  },
+  {
+   "title": "La canción",
+   "mood": "riendo",
+   "say": "Las canciones que escuchas tienen estribillo… ¡como las de hace 600 años! 🎧",
+   "body": "> Una **canción** es cualquier texto poético que se pueda **cantar**.\nDesde la Edad Media hasta hoy mantiene estas características:\n- Contenido en **estrofas**.\n- **Estribillos** (versos que se repiten).\n- **Paralelismos** (estructuras repetidas) y **anáforas** (palabras repetidas al principio).\n- **Antítesis** frecuentes (ideas opuestas).\nLas primeras canciones en lengua romance fueron el **zéjel**, las **cantigas gallegoportuguesas** y los **villancicos castellanos**. En el siglo XX escribieron canciones Juan Ramón Jiménez, Antonio Machado, Lorca y Bergamín, algunas con la **seguidilla** (estrofa popular)."
+  },
+  {
+   "title": "Canciones de tu libro",
+   "mood": "riendo",
+   "say": "¡A Lorca le dolía hasta el sombrero! Eso es amor. 😅",
+   "body": "**Canción medieval** (s. XV):\n= Mucho pica el sol: / más pica el amor. […] más pica el amor, / que hiere más recio.\n- Compara el amor con el sol: el amor «pica» (duele) **más**. Estribillo y paralelismo.\n**Seguidilla** (Bergamín):\n= Mis días son sombríos, / mis noches claras […] / el corazón helado / y el alma ardiendo.\n- **Antítesis**: días sombríos / noches claras; corazón helado / alma ardiendo.\n**Lorca**:\n= ¡Ay, qué trabajo me cuesta / quererte como te quiero! / Por tu amor me duele el aire, / el corazón / y el sombrero.\n- _Me duele el sombrero_ es una **metonimia** (le duele la cabeza, que está bajo el sombrero). _Esta tristeza de hilo blanco para hacer pañuelos_: los pañuelos se relacionan con el **llanto**."
+  },
+  {
+   "title": "La elegía y la epístola",
+   "mood": "triste",
+   "say": "Elegía = lamento. Epístola = carta con consejos. ✉️",
+   "body": "> La **elegía** es un poema en el que se **lamenta la pérdida** de un ser querido o una situación desgraciada.\n- Jorge Manrique (s. XV): _Coplas a la muerte de su padre_.\n- Lorca: «Llanto por Ignacio Sánchez Mejías», su amigo torero muerto en 1934. Usa muchos **paralelismos**: _¡Qué gran torero en la plaza! / ¡Qué buen serrano en la sierra! / ¡Qué blando con las espigas! / ¡Qué duro con las espuelas!_\n> La **epístola** es un poema en el que el autor se dirige a **alguien ausente** para contarle su vida o darle **consejos** (como una carta en verso).\n- Rudyard Kipling (Premio Nobel 1907), «If…» («Si…»): un padre aconseja a su **hijo**: _Si guardas en tu puesto la cabeza tranquila… ¡Serás un hombre, hijo mío!_"
+  },
+  {
+   "title": "El romance",
+   "mood": "sorprendido",
+   "say": "Rosalía + romances medievales = ¡la literatura nunca pasa de moda! 💃",
+   "body": "> El **romance** es un poema de versos **octosílabos** (8 sílabas) que **riman en asonante los versos pares**; los impares quedan **sueltos** (sin rima).\nEs el subgénero más constante de la literatura española: nace en la **Edad Media** y se ha escrito en todas las épocas. ¡El disco _El mal querer_ de **Rosalía** está escrito en romances!\n«Romance de Fontefrida» (s. XV):\n= Fontefrida, Fontefrida, / Fontefrida y con **amor**, / do todas las avecicas / van tomar **consolación**, / sino es la tortolica, / que está viuda y con **dolor**.\n- Los pares acaban en **ó** → rima asonante.\n- En la Edad Media la **tórtola** simbolizaba el amor eterno al esposo muerto, y el **ruiseñor**, al seductor sin escrúpulos. La tórtola, viuda, no quiere consuelo: es **fiel** a su amor."
+  },
+  {
+   "title": "El soneto",
+   "mood": "guinando",
+   "say": "¡Un soneto sobre cómo hacer un soneto! Lope era un genio. 😎",
+   "body": "> El **soneto** es un poema de **14 versos endecasílabos** (11 sílabas) repartidos en **dos cuartetos** (4 versos) y **dos tercetos** (3 versos), con **rima consonante**.\nNació en **Italia** y pasó a la lírica española. Lope de Vega escribió un soneto que explica **cómo se hace un soneto**:\n= Un soneto me manda hacer Violante, (A) / que en mi vida me he visto en tanto aprieto; (B) / catorce versos dicen que es soneto: (B) / burla burlando van los tres delante. (A)\n- Va contando su progreso: termina el primer cuarteto, el segundo, entra en los tercetos… y acaba: _contad si son catorce, y está hecho_.\n- Esquema de rima: **ABBA ABBA CDC DCD**.",
+   "svg": "<svg viewBox=\"0 0 540 160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><rect x=\"10\" y=\"10\" width=\"120\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"70.0\" y=\"42.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">Cuarteto 1</text><text x=\"70.0\" y=\"58.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">ABBA</text><rect x=\"145\" y=\"10\" width=\"120\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"205.0\" y=\"42.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">Cuarteto 2</text><text x=\"205.0\" y=\"58.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">ABBA</text><rect x=\"280\" y=\"10\" width=\"120\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"340.0\" y=\"42.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">Terceto 1</text><text x=\"340.0\" y=\"58.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">CDC</text><rect x=\"415\" y=\"10\" width=\"120\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"475.0\" y=\"42.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">Terceto 2</text><text x=\"475.0\" y=\"58.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">DCD</text><text x=\"270\" y=\"110\" fill=\"#e0587a\" font-size=\"16\" text-anchor=\"middle\">SONETO = 14 versos de 11 sílabas</text><text x=\"270\" y=\"138\" fill=\"#ffd88a\" font-size=\"13\" text-anchor=\"middle\">4 + 4 + 3 + 3 · rima consonante</text></svg>"
+  },
+  {
+   "title": "Resumen",
+   "mood": "decidido",
+   "say": "¡Ya conoces cinco tipos de poema! A practicar. 💪",
+   "body": "- **Canción**: poema que se puede cantar (estrofas, estribillo, paralelismo, anáfora, antítesis).\n- **Elegía**: lamenta una pérdida (Manrique, Lorca).\n- **Epístola**: se dirige a alguien ausente (Kipling, «If…»).\n- **Romance**: octosílabos, rima **asonante** en los **pares**.\n- **Soneto**: 14 endecasílabos, 2 cuartetos + 2 tercetos, rima **consonante** (ABBA ABBA CDC DCD)."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l42-e1",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada **subgénero lírico** con su definición.",
+   "pairs": [
+    [
+     "Canción",
+     "Texto poético que se puede cantar"
+    ],
+    [
+     "Elegía",
+     "Lamenta la pérdida de un ser querido"
+    ],
+    [
+     "Epístola",
+     "Se dirige a alguien ausente para aconsejarle"
+    ],
+    [
+     "Romance",
+     "Versos octosílabos con rima asonante en los pares"
+    ],
+    [
+     "Soneto",
+     "14 versos endecasílabos en cuartetos y tercetos"
+    ]
+   ],
+   "hint": "Elegía = lamento. Epístola = carta. Romance = 8 sílabas. Soneto = 14 versos.",
+   "solution": [
+    "Canción → se canta.",
+    "Elegía → lamento.",
+    "Epístola → a alguien ausente.",
+    "Romance → octosílabos, asonante en pares.",
+    "Soneto → 14 endecasílabos."
+   ]
+  },
+  {
+   "id": "l42-e2",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa el **soneto**.",
+   "text": "El soneto tiene ___ versos de ___ sílabas, repartidos en dos cuartetos y dos ___.",
+   "answers": [
+    [
+     "14",
+     "catorce"
+    ],
+    [
+     "11",
+     "once"
+    ],
+    [
+     "tercetos"
+    ]
+   ],
+   "hint": "Lope lo dice: «catorce versos dicen que es soneto». Endecasílabo = 11.",
+   "solution": [
+    "**14** versos **endecasílabos** (11 sílabas): dos cuartetos y dos **tercetos**."
+   ]
+  },
+  {
+   "id": "l42-e3",
+   "type": "choice",
+   "level": 1,
+   "prompt": "En el romance, ¿qué versos riman y cómo?",
+   "options": [
+    "Los pares, en asonante",
+    "Todos, en consonante",
+    "Los impares, en consonante",
+    "Ninguno"
+   ],
+   "answer": 0,
+   "hint": "Mira Fontefrida: _amor, consolación, dolor_ (versos 2, 4, 6).",
+   "solution": [
+    "Riman los versos **pares**.",
+    "Coinciden solo las vocales → **asonante** ✓"
+   ]
+  },
+  {
+   "id": "l42-e4",
+   "type": "classify",
+   "level": 2,
+   "prompt": "¿Rima **consonante** o **asonante**?",
+   "groups": [
+    {
+     "name": "Consonante",
+     "items": [
+      "Violante / delante",
+      "aprieto / soneto",
+      "canción / corazón"
+     ]
+    },
+    {
+     "name": "Asonante",
+     "items": [
+      "amor / consolación",
+      "agua / nevada",
+      "perro / cielo"
+     ]
+    }
+   ],
+   "hint": "Consonante: coinciden vocales **y** consonantes desde la última vocal tónica. Asonante: solo vocales.",
+   "solution": [
+    "**Consonante**: _-ante, -eto, -ón_ coinciden enteras.",
+    "**Asonante**: solo vocales (_o_; _a-a_; _e-o_)."
+   ]
+  },
+  {
+   "id": "l42-e5",
+   "type": "choice",
+   "level": 1,
+   "prompt": "«Fontefrida»: ¿por qué la tórtola **no quiere consuelo**?",
+   "options": [
+    "Porque es fiel a su esposo muerto",
+    "Porque odia el agua clara",
+    "Porque quiere casarse con el ruiseñor",
+    "Porque está enferma"
+   ],
+   "answer": 0,
+   "hint": "Recuerda qué simbolizaba la tórtola en la Edad Media.",
+   "solution": [
+    "La tórtola está **viuda**.",
+    "Simboliza el **amor eterno** al esposo más allá de la muerte → rechaza al ruiseñor ✓"
+   ]
+  },
+  {
+   "id": "l42-e6",
+   "type": "choice",
+   "level": 1,
+   "prompt": "En «If…» de Kipling, ¿quién es el **destinatario**?",
+   "options": [
+    "Su hijo",
+    "Su esposa",
+    "Un rey",
+    "El lector de un periódico"
+   ],
+   "answer": 0,
+   "hint": "Mira el último verso: «¡Serás un hombre, …!».",
+   "solution": [
+    "_¡Serás un hombre, hijo mío!_ → se dirige a su **hijo** ✓",
+    "Por eso es una **epístola**: consejos a alguien ausente."
+   ]
+  },
+  {
+   "id": "l42-e7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "En la seguidilla «Mis días son sombríos, / mis noches claras», ¿qué recurso aparece?",
+   "options": [
+    "Antítesis",
+    "Metonimia",
+    "Rima consonante",
+    "Acotación"
+   ],
+   "answer": 0,
+   "hint": "Sombríos ↔ claras: ¿son ideas parecidas u opuestas?",
+   "solution": [
+    "_Días sombríos_ / _noches claras_: ideas **opuestas** → **antítesis** ✓"
+   ]
+  },
+  {
+   "id": "l42-e8",
+   "type": "classify",
+   "level": 1,
+   "prompt": "¿A qué subgénero pertenece cada fragmento?",
+   "groups": [
+    {
+     "name": "Canción",
+     "items": [
+      "Mucho pica el sol: / más pica el amor."
+     ]
+    },
+    {
+     "name": "Elegía",
+     "items": [
+      "¡Qué gran torero en la plaza! / ¡Qué buen serrano en la sierra!"
+     ]
+    },
+    {
+     "name": "Epístola",
+     "items": [
+      "Si guardas en tu puesto la cabeza tranquila…"
+     ]
+    },
+    {
+     "name": "Romance",
+     "items": [
+      "Fontefrida, Fontefrida, / Fontefrida y con amor"
+     ]
+    },
+    {
+     "name": "Soneto",
+     "items": [
+      "Un soneto me manda hacer Violante"
+     ]
+    }
+   ],
+   "hint": "Recuerda los autores: canción medieval, Lorca (llanto), Kipling (If), Fontefrida, Lope.",
+   "solution": [
+    "Canción medieval · Elegía de Lorca · Epístola de Kipling · Romance de Fontefrida · Soneto de Lope."
+   ]
+  },
+  {
+   "id": "l42-e9",
+   "type": "order",
+   "level": 1,
+   "prompt": "Ordena las partes del **soneto** de Lope.",
+   "items": [
+    "Primer cuarteto (ABBA)",
+    "Segundo cuarteto (ABBA)",
+    "Primer terceto (CDC)",
+    "Segundo terceto (DCD)"
+   ],
+   "hint": "Primero van los cuartetos (4 versos) y luego los tercetos (3).",
+   "solution": [
+    "Cuarteto 1 → cuarteto 2 → terceto 1 → terceto 2."
+   ]
+  },
+  {
+   "id": "l42-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 10,
+   "prompt": "✍️ En tu folio, escribe una **canción** breve (dos estrofas de cuatro versos) sobre algo que te guste, con un **estribillo** que se repita y al menos un **paralelismo** o **anáfora**.",
+   "checklist": [
+    "Hay **dos estrofas** de unos cuatro versos.",
+    "Hay un **estribillo** que se repite.",
+    "Hay una **anáfora** (palabra repetida al principio) o un **paralelismo**.",
+    "Habla de algo que te emociona (es lírica: sentimientos).",
+    "Los versos tienen ritmo (léela en voz alta)."
+   ],
+   "model": [
+    "Me gusta la tarde, / me gusta el mar, / me gusta la risa / de mi amistad.",
+    "Y canto, y canto, / y vuelvo a cantar.",
+    "Me gusta la lluvia, / me gusta el sol, / me gusta el sonido / de tu canción.",
+    "Y canto, y canto, / y vuelvo a cantar."
+   ],
+   "hint": "Empieza varios versos igual (_Me gusta…_) y repite dos versos como estribillo.",
+   "solution": [
+    "Mira el modelo: anáfora _Me gusta_ y estribillo _Y canto, y canto…_"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "Los **subgéneros líricos** se clasifican según…",
+   "options": [
+    "la forma y la finalidad con que se escribieron",
+    "el número de páginas",
+    "el autor",
+    "el año de publicación"
+   ],
+   "answer": 0,
+   "why": "Definición del libro."
+  },
+  {
+   "q": "Una característica de la **canción** es…",
+   "options": [
+    "los estribillos",
+    "tener 14 versos",
+    "no tener estrofas",
+    "estar siempre en prosa"
+   ],
+   "answer": 0,
+   "why": "Estrofas, estribillos, paralelismos, anáforas y antítesis."
+  },
+  {
+   "q": "La **elegía**…",
+   "options": [
+    "lamenta la pérdida de un ser querido o una desgracia",
+    "da consejos a un hijo",
+    "tiene 14 versos",
+    "se canta en las fiestas"
+   ],
+   "answer": 0,
+   "why": "Es un poema de lamento."
+  },
+  {
+   "q": "El **romance** tiene versos de…",
+   "options": [
+    "8 sílabas (octosílabos)",
+    "11 sílabas",
+    "14 sílabas",
+    "5 sílabas"
+   ],
+   "answer": 0,
+   "why": "Octosílabos con rima asonante en los pares."
+  },
+  {
+   "q": "El **soneto** nace en…",
+   "options": [
+    "Italia",
+    "Francia",
+    "Inglaterra",
+    "Valencia"
+   ],
+   "answer": 0,
+   "why": "De Italia pasó a la lírica española."
+  },
+  {
+   "q": "La **rima asonante**…",
+   "options": [
+    "coincide solo en las vocales",
+    "coincide en vocales y consonantes",
+    "no existe en español",
+    "solo está en los sonetos"
+   ],
+   "answer": 0,
+   "why": "Ej.: amor / consolación."
+  },
+  {
+   "q": "La **epístola** es un poema…",
+   "options": [
+    "dirigido a alguien ausente",
+    "que se representa en un teatro",
+    "sin destinatario",
+    "que cuenta una batalla"
+   ],
+   "answer": 0,
+   "why": "Es como una carta en verso."
+  },
+  {
+   "q": "Esquema de rima del soneto de Lope:",
+   "options": [
+    "ABBA ABBA CDC DCD",
+    "AAAA BBBB CCC DDD",
+    "ABAB ABAB CDE CDE",
+    "abab cdcd"
+   ],
+   "answer": 0,
+   "why": "Dos cuartetos ABBA y tercetos CDC DCD."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Cómo cuento las sílabas de un verso?",
+   "a": "Separa el verso en sílabas y cuéntalas. Si una palabra termina en vocal y la siguiente empieza por vocal, júntalas (sinalefa). En 2.º ESO basta con saber que el romance tiene **8** y el soneto **11**."
+  },
+  {
+   "q": "¿Qué es un verso suelto?",
+   "a": "Un verso que **no rima**. En el romance, los versos **impares** quedan sueltos."
+  },
+  {
+   "q": "¿Qué diferencia hay entre estribillo y anáfora?",
+   "a": "El **estribillo** es un verso (o varios) que se repite entero. La **anáfora** repite una o varias **palabras al principio** de versos seguidos (_Me gusta… / Me gusta…_)."
+  }
+ ]
+}
