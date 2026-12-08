@@ -1,0 +1,361 @@
+{
+ "id": "fyq-t1-1-materia-notacion",
+ "subject": "fisica-quimica",
+ "unit": "La materia · 1",
+ "order": 11,
+ "title": "La materia y la notación científica",
+ "source": "Apuntes de clase (Oxford GENiOX) · apartados 1-2",
+ "intro": "¡Empezamos Física y Química! Hoy: **qué es la materia** y cómo escribir números gigantes y diminutos con la **notación científica**.",
+ "steps": [
+  {
+   "title": "¿Qué es la materia?",
+   "mood": "contento",
+   "say": "Hasta tú eres materia: ocupas espacio, tienes inercia y atraes cosas (un poquito). 😄",
+   "body": "Mira a tu alrededor: paredes, muebles, tu móvil, los árboles, el mar, la Luna, el Sol… **todo es materia**.\nLa mejor forma de definirla es por sus **tres propiedades**:\n- Tiene **dimensiones**: ocupa un espacio (un ladrillo, un globo, un vaso).\n- Tiene **inercia**: cuesta ponerla en movimiento o pararla (empujar una canica o un coche).\n- Produce **gravitación**: atrae a otros cuerpos (el Sol atrae a los planetas).\n> Si algo ocupa espacio, cuesta moverlo y atrae a otras cosas… ¡es materia!",
+   "svg": "<svg viewBox=\"0 0 540 160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#25a58a\"/></marker></defs><rect x=\"195\" y=\"8\" width=\"150\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#25a58a\" stroke-width=\"2\"/><text x=\"270.0\" y=\"33.0\" fill=\"#25a58a\" font-size=\"15\" text-anchor=\"middle\">MATERIA</text><line x1=\"240\" y1=\"50\" x2=\"100\" y2=\"78\" stroke=\"#25a58a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"270\" y1=\"50\" x2=\"270\" y2=\"78\" stroke=\"#25a58a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"300\" y1=\"50\" x2=\"440\" y2=\"78\" stroke=\"#25a58a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"20\" y=\"80\" width=\"160\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"100.0\" y=\"112.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">Dimensiones</text><text x=\"100.0\" y=\"128.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">ocupa espacio</text><rect x=\"190\" y=\"80\" width=\"160\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"270.0\" y=\"112.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">Inercia</text><text x=\"270.0\" y=\"128.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">cuesta moverla</text><rect x=\"360\" y=\"80\" width=\"160\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"440.0\" y=\"112.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">Gravitación</text><text x=\"440.0\" y=\"128.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">atrae a otra</text></svg>"
+  },
+  {
+   "title": "Cuerpos y sistemas materiales",
+   "mood": "pensativo",
+   "say": "Truco: si al sacarlo del recipiente sigue teniendo la misma forma, es un **cuerpo material**. 🪨",
+   "body": "No toda la materia tiene una forma clara:\n> **Cuerpo material**: forma de materia con **límites propios definidos**. Ej.: una mesa, una roca, un lápiz.\n> **Sistema material**: forma de materia **sin forma propia** o con **límites imprecisos**, por su naturaleza o por ser muy extensa. Ej.: una nube, el aire, la arena de una playa, el agua del océano.\n¡Ojo con el **agua de un vaso**! Tiene límites claros, pero **no son suyos**: se los pone el vaso. Por eso **no** es un cuerpo material."
+  },
+  {
+   "title": "Del núcleo de un átomo al universo",
+   "mood": "sorprendido",
+   "say": "Escribir 26 ceros sin equivocarte es casi imposible. La notación científica es tu salvavidas. 🛟",
+   "body": "Conocemos tamaños muy distintos gracias a:\n- La **observación directa**, con microscopios (ópticos, electrónicos, de efecto túnel) y grandes telescopios.\n- La **observación indirecta**, usando modelos y leyes científicas.\nEl universo conocido va desde:\n= Núcleo atómico ≈ 0,000 000 000 000 001 m\n= Diámetro del universo ≈ 100 000 000 000 000 000 000 000 000 m\n¡Contar tantos ceros es un lío! Por eso usamos la **notación científica**: escribir los números con **potencias de diez**.",
+   "svg": "<svg viewBox=\"0 0 540 120\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><line x1=\"20\" y1=\"50\" x2=\"520\" y2=\"50\" stroke=\"#25a58a\" stroke-width=\"3\"/><circle cx=\"30\" cy=\"50\" r=\"6\" fill=\"#25a58a\"/><text x=\"30\" y=\"30\" fill=\"#ffd88a\" font-size=\"13\" text-anchor=\"middle\">10⁻¹⁵ m</text><text x=\"30\" y=\"78\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">núcleo atómico</text><circle cx=\"126\" cy=\"50\" r=\"6\" fill=\"#25a58a\"/><text x=\"126\" y=\"30\" fill=\"#ffd88a\" font-size=\"13\" text-anchor=\"middle\">10⁻⁵ m</text><text x=\"126\" y=\"78\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">célula</text><circle cx=\"222\" cy=\"50\" r=\"6\" fill=\"#25a58a\"/><text x=\"222\" y=\"30\" fill=\"#ffd88a\" font-size=\"13\" text-anchor=\"middle\">1 m</text><text x=\"222\" y=\"78\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">niña</text><circle cx=\"318\" cy=\"50\" r=\"6\" fill=\"#25a58a\"/><text x=\"318\" y=\"30\" fill=\"#ffd88a\" font-size=\"13\" text-anchor=\"middle\">10⁹ m</text><text x=\"318\" y=\"78\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">Sol</text><circle cx=\"414\" cy=\"50\" r=\"6\" fill=\"#25a58a\"/><text x=\"414\" y=\"30\" fill=\"#ffd88a\" font-size=\"13\" text-anchor=\"middle\">10²⁰ m</text><text x=\"414\" y=\"78\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">galaxia</text><circle cx=\"510\" cy=\"50\" r=\"6\" fill=\"#25a58a\"/><text x=\"510\" y=\"30\" fill=\"#ffd88a\" font-size=\"13\" text-anchor=\"middle\">10²⁶ m</text><text x=\"510\" y=\"78\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">universo</text><text x=\"270\" y=\"108\" fill=\"#e9e9e9\" font-size=\"11\" text-anchor=\"middle\">cada marca es MUCHÍSIMAS veces más grande que la anterior</text></svg>"
+  },
+  {
+   "title": "Potencias de diez positivas",
+   "mood": "decidido",
+   "say": "Números grandes → exponente **positivo**. ¡Cuenta las cifras detrás de la primera! 🔢",
+   "body": "Si multiplicas el 1 cuatro veces por 10:\n= $1 \\cdot 10 \\cdot 10 \\cdot 10 \\cdot 10 = 10\\,000 = 10^{4}$\nEl **número de ceros** detrás del 1 es el **exponente**.\nCon otros números:\n= $35\\,000 = 3{,}5 \\cdot 10^{4}$\n**Receta** para números mayores que 10:\n- **1.** Escribe la **primera cifra**, una **coma** y el resto de cifras como decimales: $3{,}5$\n- **2.** **Cuenta** cuántas cifras hay a la derecha de la primera: en 35 000 hay **4** (5, 0, 0, 0).\n- **3.** Ese número es el **exponente**: $3{,}5 \\cdot 10^{4}$\n= $3\\,284\\,000\\,000\\,000 = 3{,}284 \\cdot 10^{12}$ (12 cifras detrás del 3)"
+  },
+  {
+   "title": "Potencias de diez negativas",
+   "mood": "pensativo",
+   "say": "Números pequeñitos → exponente **negativo**. ¡No olvides el cero de antes de la coma! ⚠️",
+   "body": "Si divides el 1 cuatro veces entre 10:\n= $\\dfrac{1}{10 \\cdot 10 \\cdot 10 \\cdot 10} = 0{,}0001 = 10^{-4}$\nLos números **entre 0 y 1** se escriben con exponente **negativo**.\n**Receta**:\n- **1.** Busca la **primera cifra que no sea cero** y ponla como unidad con el resto de decimales: en 0,000053 → $5{,}3$\n- **2.** **Cuenta los ceros** que hay a su **izquierda**, ¡incluido el de antes de la coma!: 0,0000**5**3 → 5 ceros.\n- **3.** El exponente es ese número **en negativo**: $5{,}3 \\cdot 10^{-5}$\n= $0{,}000\\,000\\,000\\,038 = 3{,}8 \\cdot 10^{-11}$ (11 ceros)"
+  },
+  {
+   "title": "Ida y vuelta",
+   "mood": "guinando",
+   "say": "Es como un ascensor: + sube, − baja. 🛗",
+   "body": "También hay que saber hacerlo **al revés**:\n- $2{,}5 \\cdot 10^{3}$ → mueve la coma **3 lugares a la derecha** → **2 500**\n- $4 \\cdot 10^{-2}$ → mueve la coma **2 lugares a la izquierda** → **0,04**\n> Exponente positivo: la coma va a la **derecha** (el número crece). Exponente negativo: la coma va a la **izquierda** (el número se hace pequeño)."
+  },
+  {
+   "title": "Órdenes de magnitud",
+   "mood": "sorprendido",
+   "say": "Un orden de magnitud = 10 veces más. Dos = 100 veces. ¡Cinco = 100 000 veces! 🚀",
+   "body": "Para comparar tamaños, **dividimos** uno entre otro y miramos el **exponente**.\n- En el diámetro del Sol caben unas **100 Tierras**: $100 = 10^{2}$ → el Sol es **2 órdenes de magnitud** mayor que la Tierra.\n- Una niña de 1 m y una célula de $10^{-5}$ m:\n= $\\dfrac{1}{10^{-5}} = 10^{5}$\n→ la niña es **5 órdenes de magnitud** mayor que sus células.\n> Un cuerpo es tantos **órdenes de magnitud** mayor que otro como indica el **exponente** de la potencia de diez que sale al dividir sus tamaños."
+  },
+  {
+   "title": "Resumen",
+   "mood": "decidido",
+   "say": "¡Primer bloque de Física y Química listo! A practicar. 💪",
+   "body": "- **Materia**: tiene dimensiones, inercia y gravitación.\n- **Cuerpo material**: límites propios (mesa). **Sistema material**: sin forma propia o límites imprecisos (nube, agua de un vaso).\n- **Notación científica**: número entre 1 y 10 × potencia de 10.\n- Mayor que 10 → exponente **positivo** = cifras detrás de la primera.\n- Entre 0 y 1 → exponente **negativo** = ceros a la izquierda (con el de la coma).\n- **Órdenes de magnitud**: exponente del cociente de dos tamaños."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "q1-e1",
+   "type": "choice",
+   "level": 1,
+   "prompt": "¿Cuáles son las **tres propiedades** con las que se define la materia?",
+   "options": [
+    "Dimensiones, inercia y gravitación",
+    "Color, olor y sabor",
+    "Masa, peso y velocidad",
+    "Sólido, líquido y gaseoso"
+   ],
+   "answer": 0,
+   "hint": "Una es ocupar espacio, otra es la dificultad para moverla y la otra tiene que ver con atraer.",
+   "solution": [
+    "La materia **ocupa espacio** (dimensiones), **cuesta moverla** (inercia) y **atrae** a otros cuerpos (gravitación) ✓"
+   ]
+  },
+  {
+   "id": "q1-e2",
+   "type": "classify",
+   "level": 1,
+   "prompt": "¿**Cuerpo material** o **sistema material**?",
+   "groups": [
+    {
+     "name": "Cuerpo material",
+     "items": [
+      "Una mesa",
+      "Una roca",
+      "Un lápiz"
+     ]
+    },
+    {
+     "name": "Sistema material",
+     "items": [
+      "El agua de un vaso",
+      "Una nube",
+      "La arena de una playa",
+      "El aire de tu habitación"
+     ]
+    }
+   ],
+   "hint": "Cuerpo material = límites **propios** y definidos. Si no tiene forma propia o sus límites son imprecisos → sistema.",
+   "solution": [
+    "**Cuerpos materiales**: mesa, roca, lápiz (forma propia).",
+    "**Sistemas materiales**: agua del vaso (la forma se la da el vaso), nube, arena, aire (límites imprecisos)."
+   ]
+  },
+  {
+   "id": "q1-e3",
+   "type": "numeric",
+   "level": 1,
+   "prompt": "Escribe en notación científica: $35\\,000 = 3{,}5 \\cdot 10^{n}$. ¿Cuánto vale $n$?",
+   "answer": 4,
+   "label": "n =",
+   "hint": "Cuenta las cifras que hay **a la derecha de la primera** (el 3).",
+   "solution": [
+    "= $35\\,000$",
+    "Detrás del 3 hay **4** cifras: 5, 0, 0, 0.",
+    "= $35\\,000 = 3{,}5 \\cdot 10^{4}$",
+    "$n = 4$ ✓"
+   ],
+   "folio": true
+  },
+  {
+   "id": "q1-e4",
+   "type": "numeric",
+   "level": 2,
+   "prompt": "$3\\,284\\,000\\,000\\,000 = 3{,}284 \\cdot 10^{n}$. ¿Cuánto vale $n$?",
+   "answer": 12,
+   "label": "n =",
+   "hint": "Cuenta todas las cifras que hay detrás del primer 3.",
+   "solution": [
+    "Detrás del 3 hay **12** cifras (2, 8, 4 y nueve ceros).",
+    "= $3{,}284 \\cdot 10^{12}$",
+    "$n = 12$ ✓"
+   ],
+   "folio": true
+  },
+  {
+   "id": "q1-e5",
+   "type": "numeric",
+   "level": 1,
+   "prompt": "Escribe como potencia de diez: $0{,}0001 = 10^{n}$. ¿Cuánto vale $n$?",
+   "answer": -4,
+   "label": "n =",
+   "hint": "Es menor que 1 → exponente **negativo**. Cuenta los ceros a la izquierda del 1, ¡incluido el de antes de la coma!",
+   "solution": [
+    "= $0{,}0001$",
+    "Ceros a la izquierda del 1: **4** (0,000).",
+    "Como es menor que 1, el exponente es negativo.",
+    "= $0{,}0001 = 10^{-4}$, $n = -4$ ✓"
+   ],
+   "why": "Los números entre 0 y 1 llevan exponente negativo: no olvides el signo menos.",
+   "folio": true
+  },
+  {
+   "id": "q1-e6",
+   "type": "numeric",
+   "level": 2,
+   "prompt": "$0{,}000\\,053 = 5{,}3 \\cdot 10^{n}$. ¿Cuánto vale $n$?",
+   "answer": -5,
+   "label": "n =",
+   "hint": "Busca la primera cifra que no es cero (el 5) y cuenta los ceros que tiene a su izquierda.",
+   "solution": [
+    "La primera cifra distinta de cero es el **5**.",
+    "A su izquierda hay **5** ceros (contando el de antes de la coma).",
+    "= $0{,}000\\,053 = 5{,}3 \\cdot 10^{-5}$",
+    "$n = -5$ ✓"
+   ],
+   "folio": true
+  },
+  {
+   "id": "q1-e7",
+   "type": "match",
+   "level": 2,
+   "prompt": "Une cada número con su **notación científica**.",
+   "pairs": [
+    [
+     "5 000",
+     "5 · 10³"
+    ],
+    [
+     "0,005",
+     "5 · 10⁻³"
+    ],
+    [
+     "520 000",
+     "5,2 · 10⁵"
+    ],
+    [
+     "0,000 52",
+     "5,2 · 10⁻⁴"
+    ]
+   ],
+   "hint": "Mayor que 10 → exponente positivo. Menor que 1 → negativo.",
+   "solution": [
+    "5 000 → 3 cifras detrás del 5 → **5 · 10³**",
+    "0,005 → 3 ceros a la izquierda → **5 · 10⁻³**",
+    "520 000 → 5 cifras detrás del 5 → **5,2 · 10⁵**",
+    "0,000 52 → 4 ceros a la izquierda → **5,2 · 10⁻⁴**"
+   ]
+  },
+  {
+   "id": "q1-e8",
+   "type": "numeric",
+   "level": 1,
+   "prompt": "Escribe en forma decimal (sin potencias): $2{,}5 \\cdot 10^{3}$",
+   "answer": 2500,
+   "label": "Resultado",
+   "hint": "Exponente positivo: mueve la coma 3 lugares a la **derecha** (rellena con ceros).",
+   "solution": [
+    "= $2{,}5 \\cdot 10^{3}$",
+    "Movemos la coma 3 lugares a la derecha: 2,5 → 25 → 250 → 2 500",
+    "= **2 500** ✓"
+   ],
+   "folio": true
+  },
+  {
+   "id": "q1-e9",
+   "type": "numeric",
+   "level": 2,
+   "prompt": "Una niña mide 1 m y una célula $10^{-5}$ m. ¿Cuántos **órdenes de magnitud** es mayor la niña que la célula?",
+   "answer": 5,
+   "label": "Órdenes =",
+   "hint": "Divide los tamaños: $\\dfrac{1}{10^{-5}}$ y mira el exponente.",
+   "solution": [
+    "= $\\dfrac{1}{10^{-5}} = 10^{5}$",
+    "El exponente es **5**: la niña es 5 órdenes de magnitud mayor ✓"
+   ],
+   "folio": true
+  },
+  {
+   "id": "q1-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 7,
+   "prompt": "✍️ En tu folio: **a)** escribe en notación científica el tamaño del núcleo atómico (0,000 000 000 000 001 m) y el diámetro del universo (100 000 000 000 000 000 000 000 000 m). **b)** Explica con tus palabras la diferencia entre **cuerpo material** y **sistema material**, con un ejemplo de cada uno.",
+   "checklist": [
+    "Núcleo atómico: $10^{-15}$ m (15 ceros a la izquierda del 1, con el de la coma).",
+    "Universo: $10^{26}$ m (26 ceros detrás del 1).",
+    "Explicas que el cuerpo material tiene **límites propios** y el sistema no tiene forma propia o sus límites son imprecisos.",
+    "Pones un ejemplo correcto de cada uno.",
+    "Mencionas (si quieres) el caso del agua del vaso."
+   ],
+   "model": [
+    "a) Núcleo atómico: 0,000 000 000 000 001 m = 10⁻¹⁵ m. Universo: 10²⁶ m.",
+    "b) Un cuerpo material tiene límites propios y definidos, como una piedra. Un sistema material no tiene forma propia o sus límites son imprecisos, como una nube o el agua de una botella, que toma la forma del recipiente."
+   ],
+   "hint": "Para el universo cuenta los ceros detrás del 1; para el núcleo, los ceros a la izquierda del 1 (incluido el de antes de la coma).",
+   "solution": [
+    "a) $10^{-15}$ m y $10^{26}$ m. b) Cuerpo: límites propios (piedra). Sistema: sin forma propia o límites imprecisos (nube, agua de una botella)."
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "La materia se define por tener…",
+   "options": [
+    "dimensiones, inercia y gravitación",
+    "color y olor",
+    "solo masa",
+    "solo volumen"
+   ],
+   "answer": 0,
+   "why": "Son las tres propiedades de la materia."
+  },
+  {
+   "q": "El agua contenida en un vaso es…",
+   "options": [
+    "un sistema material, porque sus límites los pone el vaso",
+    "un cuerpo material",
+    "no es materia",
+    "un orden de magnitud"
+   ],
+   "answer": 0,
+   "why": "Sus límites no son propios."
+  },
+  {
+   "q": "$4\\,000\\,000$ en notación científica es…",
+   "options": [
+    "$4 \\cdot 10^{6}$",
+    "$4 \\cdot 10^{5}$",
+    "$4 \\cdot 10^{-6}$",
+    "$40 \\cdot 10^{5}$"
+   ],
+   "answer": 0,
+   "why": "Hay 6 cifras detrás del 4."
+  },
+  {
+   "q": "$0{,}003$ en notación científica es…",
+   "options": [
+    "$3 \\cdot 10^{-3}$",
+    "$3 \\cdot 10^{3}$",
+    "$3 \\cdot 10^{-2}$",
+    "$0{,}3 \\cdot 10^{-2}$"
+   ],
+   "answer": 0,
+   "why": "3 ceros a la izquierda del 3 (con el de la coma)."
+  },
+  {
+   "q": "Un exponente **negativo** indica un número…",
+   "options": [
+    "entre 0 y 1",
+    "mayor que 10",
+    "negativo",
+    "enorme"
+   ],
+   "answer": 0,
+   "why": "Los números entre 0 y 1 llevan exponente negativo."
+  },
+  {
+   "q": "Si A es $10^{3}$ veces mayor que B, A es…",
+   "options": [
+    "3 órdenes de magnitud mayor",
+    "30 órdenes de magnitud mayor",
+    "1 000 órdenes de magnitud mayor",
+    "igual de grande"
+   ],
+   "answer": 0,
+   "why": "El exponente indica los órdenes de magnitud."
+  },
+  {
+   "q": "$7{,}1 \\cdot 10^{2}$ en forma decimal es…",
+   "options": [
+    "710",
+    "71",
+    "7 100",
+    "0,071"
+   ],
+   "answer": 0,
+   "why": "La coma se mueve 2 lugares a la derecha."
+  },
+  {
+   "q": "¿Qué instrumento permite observar directamente cosas muy pequeñas?",
+   "options": [
+    "El microscopio electrónico",
+    "El termómetro",
+    "La balanza",
+    "La regla"
+   ],
+   "answer": 0,
+   "why": "Los microscopios (ópticos, electrónicos, de efecto túnel) permiten la observación directa."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Por qué el número de delante tiene que estar entre 1 y 10?",
+   "a": "Es el convenio de la notación científica: una sola cifra (distinta de cero) antes de la coma. Así todos escribimos igual: $3{,}5 \\cdot 10^{4}$ y no $35 \\cdot 10^{3}$ (que vale lo mismo, pero no está en notación científica)."
+  },
+  {
+   "q": "¿Cómo escribo las potencias en la calculadora?",
+   "a": "Busca la tecla **EXP** o **×10ˣ**. Para $3{,}5 \\cdot 10^{4}$ teclea 3,5 EXP 4. Para exponentes negativos usa la tecla **(−)** antes del 4."
+  },
+  {
+   "q": "¿Un exponente negativo significa que el número es negativo?",
+   "a": "¡No! $10^{-3} = 0{,}001$, que es positivo pero muy pequeño. El signo menos del exponente solo dice que dividimos entre 10."
+  }
+ ]
+}

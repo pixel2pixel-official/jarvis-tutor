@@ -1,0 +1,370 @@
+{
+ "id": "fyq-t1-2-unidades",
+ "subject": "fisica-quimica",
+ "unit": "La materia · 2",
+ "order": 12,
+ "title": "Múltiplos, submúltiplos y conversión de unidades",
+ "source": "Apuntes de clase (Oxford GENiOX) · apartado 3",
+ "intro": "Kilo, mega, giga, mili, micro, nano… Hoy aprendemos los **prefijos** y a **convertir unidades** con la escalera. 🪜",
+ "steps": [
+  {
+   "title": "¿Por qué no usar siempre metros?",
+   "mood": "pensativo",
+   "say": "Elegir bien la unidad es como elegir la talla de ropa: ¡que encaje! 👕",
+   "body": "¿Tiene sentido decir que Barcelona está a **830 000 m** de París? ¿Y que las pistas de un DVD están separadas **0,000 000 74 m**? 🤯\nAlgunas unidades del **Sistema Internacional (SI)** son demasiado pequeñas o demasiado grandes para ciertas medidas. Por eso usamos **múltiplos** (para cosas grandes) y **submúltiplos** (para cosas pequeñas).\n- Barcelona–París: mejor **830 km**.\n- Pistas del DVD: mejor **0,74 μm** (micrómetros).\nCada prefijo (kilo, mili, micro…) es una **potencia de diez**."
+  },
+  {
+   "title": "Prefijos de los múltiplos",
+   "mood": "sorprendido",
+   "say": "¡Gigas, megas y teras! Los usas cada día con el móvil. 📱",
+   "body": "Multiplican la unidad (hacen la unidad **más grande**):\n- **exa** (E) = $10^{18}$\n- **peta** (P) = $10^{15}$\n- **tera** (T) = $10^{12}$\n- **giga** (G) = $10^{9}$\n- **mega** (M) = $10^{6}$\n- **kilo** (k) = $10^{3}$\n- **hecto** (h) = $10^{2}$\n- **deca** (da) = $10$\n> Ya los conoces de la vida real: un disco de 1 **tera**byte, 5 **giga**s de datos, 3 **mega**píxeles, 2 **kilo**s de naranjas."
+  },
+  {
+   "title": "Prefijos de los submúltiplos",
+   "mood": "guinando",
+   "say": "Truco: a partir de mili, los saltos van de **3 en 3**: mili, micro, nano, pico… 🪜",
+   "body": "Dividen la unidad (hacen la unidad **más pequeña**):\n- **deci** (d) = $10^{-1}$\n- **centi** (c) = $10^{-2}$\n- **mili** (m) = $10^{-3}$\n- **micro** (μ) = $10^{-6}$\n- **nano** (n) = $10^{-9}$\n- **pico** (p) = $10^{-12}$\n- **femto** (f) = $10^{-15}$\n- **atto** (a) = $10^{-18}$\n> ¡Cuidado! **m** minúscula es **mili** (y también metro), y **M** mayúscula es **mega**. Una letra cambia mil millones de veces el valor."
+  },
+  {
+   "title": "La escalera de unidades",
+   "mood": "decidido",
+   "say": "Bajar la escalera → el número crece. Subir → el número se hace pequeño. 🪜",
+   "body": "Imagina las unidades como una **escalera**: cada escalón vale **10 veces** el de abajo.\n= kilo · hecto · deca · UNIDAD · deci · centi · mili · · micro · · nano\n(entre mili, micro, nano… hay escalones «invisibles»: van de 3 en 3).\n- Para **bajar** (de unidad grande a pequeña): multiplica por $10^{n}$, siendo $n$ el número de escalones que bajas.\n- Para **subir** (de unidad pequeña a grande): multiplica por $10^{-n}$, siendo $n$ el número de escalones que subes.\n> El número por el que multiplicas se llama **factor de conversión**: es la potencia de diez (positiva o negativa) que convierte una unidad en otra.",
+   "svg": "<svg viewBox=\"0 0 540 210\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#25a58a\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"66\" height=\"180\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"53\" y=\"42\" fill=\"#ffd88a\" font-size=\"16\" text-anchor=\"middle\">k</text><text x=\"53\" y=\"60\" fill=\"#fbf7ef\" font-size=\"11\" text-anchor=\"middle\">kilo</text><rect x=\"92\" y=\"42\" width=\"66\" height=\"158\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" fill=\"#ffd88a\" font-size=\"16\" text-anchor=\"middle\">h</text><text x=\"125\" y=\"82\" fill=\"#fbf7ef\" font-size=\"11\" text-anchor=\"middle\">hecto</text><rect x=\"164\" y=\"64\" width=\"66\" height=\"136\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"197\" y=\"86\" fill=\"#ffd88a\" font-size=\"16\" text-anchor=\"middle\">da</text><text x=\"197\" y=\"104\" fill=\"#fbf7ef\" font-size=\"11\" text-anchor=\"middle\">deca</text><rect x=\"236\" y=\"86\" width=\"66\" height=\"114\" fill=\"none\" stroke=\"#25a58a\" stroke-width=\"2\"/><text x=\"269\" y=\"108\" fill=\"#25a58a\" font-size=\"16\" text-anchor=\"middle\">u</text><text x=\"269\" y=\"126\" fill=\"#fbf7ef\" font-size=\"11\" text-anchor=\"middle\">unidad</text><rect x=\"308\" y=\"108\" width=\"66\" height=\"92\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"341\" y=\"130\" fill=\"#ffd88a\" font-size=\"16\" text-anchor=\"middle\">d</text><text x=\"341\" y=\"148\" fill=\"#fbf7ef\" font-size=\"11\" text-anchor=\"middle\">deci</text><rect x=\"380\" y=\"130\" width=\"66\" height=\"70\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"413\" y=\"152\" fill=\"#ffd88a\" font-size=\"16\" text-anchor=\"middle\">c</text><text x=\"413\" y=\"170\" fill=\"#fbf7ef\" font-size=\"11\" text-anchor=\"middle\">centi</text><rect x=\"452\" y=\"152\" width=\"66\" height=\"48\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"485\" y=\"174\" fill=\"#ffd88a\" font-size=\"16\" text-anchor=\"middle\">m</text><text x=\"485\" y=\"192\" fill=\"#fbf7ef\" font-size=\"11\" text-anchor=\"middle\">mili</text><text x=\"290\" y=\"34\" fill=\"#25a58a\" font-size=\"13\">bajar ↘ ×10 por escalón</text><text x=\"290\" y=\"54\" fill=\"#ffd88a\" font-size=\"13\">subir ↖ ÷10 por escalón</text></svg>"
+  },
+  {
+   "title": "Ejemplos resueltos",
+   "mood": "pensativo",
+   "say": "Cuenta los escalones con el dedo. ¡Funciona siempre! ☝️",
+   "body": "**1 kg a microgramos (μg)**:\n- De kilo a unidad: 3 escalones; de unidad a mili: 3; de mili a micro: 3 → **9 escalones hacia abajo**.\n= $1\\ \\text{kg} = 1 \\cdot 10^{9}\\ \\mu\\text{g}$\n**$10^{10}$ nm a hectómetros (hm)**:\n- De nano a micro: 3; a mili: 3; a unidad: 3; a hecto: 2 → **11 escalones hacia arriba**.\n= $10^{10}\\ \\text{nm} = 10^{10} \\cdot 10^{-11}\\ \\text{hm} = 10^{-1}\\ \\text{hm} = 0{,}1\\ \\text{hm}$\n**3 km a metros**: bajar 3 → $3 \\cdot 10^{3} = 3\\,000$ m."
+  },
+  {
+   "title": "Multiplicar y dividir potencias",
+   "mood": "decidido",
+   "say": "Multiplicar = sumar exponentes. Dividir = restarlos. ✖️➗",
+   "body": "Para usar los factores de conversión necesitas dos reglas (con la **misma base**, el 10):\n- **Multiplicar** → los exponentes se **suman**:\n= $10^{6} \\cdot 10^{-8} = 10^{6+(-8)} = 10^{-2}$\n- **Dividir** → los exponentes se **restan**:\n= $\\dfrac{10^{6}}{10^{-8}} = 10^{6-(-8)} = 10^{14}$\n> ¡Atención a los signos! Restar un número negativo es **sumar**: $6 - (-8) = 14$."
+  },
+  {
+   "title": "Resumen",
+   "mood": "riendo",
+   "say": "¡Ya eres una máquina de convertir unidades! 🤖",
+   "body": "- **Múltiplos**: kilo $10^{3}$, mega $10^{6}$, giga $10^{9}$, tera $10^{12}$… \n- **Submúltiplos**: mili $10^{-3}$, micro $10^{-6}$, nano $10^{-9}$, pico $10^{-12}$…\n- **Bajar** en la escalera → × $10^{n}$. **Subir** → × $10^{-n}$.\n- **Factor de conversión**: potencia de diez por la que se multiplica para cambiar de unidad.\n- $10^{a} \\cdot 10^{b} = 10^{a+b}$ · $10^{a} / 10^{b} = 10^{a-b}$"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "q2-e1",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada prefijo con su **potencia de diez**.",
+   "pairs": [
+    [
+     "kilo",
+     "10³"
+    ],
+    [
+     "mega",
+     "10⁶"
+    ],
+    [
+     "giga",
+     "10⁹"
+    ],
+    [
+     "mili",
+     "10⁻³"
+    ],
+    [
+     "micro",
+     "10⁻⁶"
+    ],
+    [
+     "nano",
+     "10⁻⁹"
+    ]
+   ],
+   "hint": "Múltiplos → exponente positivo. Submúltiplos → negativo. Van de 3 en 3.",
+   "solution": [
+    "kilo 10³ · mega 10⁶ · giga 10⁹ · mili 10⁻³ · micro 10⁻⁶ · nano 10⁻⁹"
+   ]
+  },
+  {
+   "id": "q2-e2",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada prefijo con su **símbolo**.",
+   "pairs": [
+    [
+     "kilo",
+     "k"
+    ],
+    [
+     "hecto",
+     "h"
+    ],
+    [
+     "deca",
+     "da"
+    ],
+    [
+     "deci",
+     "d"
+    ],
+    [
+     "centi",
+     "c"
+    ],
+    [
+     "micro",
+     "μ"
+    ],
+    [
+     "mega",
+     "M"
+    ]
+   ],
+   "hint": "Ojo: mega lleva **M** mayúscula; deca, **da**; micro, la letra griega **μ**.",
+   "solution": [
+    "kilo k · hecto h · deca da · deci d · centi c · micro μ · mega M"
+   ]
+  },
+  {
+   "id": "q2-e3",
+   "type": "numeric",
+   "level": 1,
+   "prompt": "Calcula: $10^{6} \\cdot 10^{-8} = 10^{n}$. ¿Cuánto vale $n$?",
+   "answer": -2,
+   "label": "n =",
+   "hint": "Al **multiplicar** potencias de la misma base, los exponentes se **suman**.",
+   "solution": [
+    "= $10^{6} \\cdot 10^{-8} = 10^{6+(-8)}$",
+    "= $10^{-2}$",
+    "$n = -2$ ✓"
+   ],
+   "folio": true
+  },
+  {
+   "id": "q2-e4",
+   "type": "numeric",
+   "level": 2,
+   "prompt": "Calcula: $\\dfrac{10^{6}}{10^{-8}} = 10^{n}$. ¿Cuánto vale $n$?",
+   "answer": 14,
+   "label": "n =",
+   "hint": "Al **dividir**, los exponentes se **restan**. Cuidado: restar un negativo es sumar.",
+   "solution": [
+    "= $10^{6-(-8)}$",
+    "= $10^{6+8} = 10^{14}$",
+    "$n = 14$ ✓"
+   ],
+   "why": "6 − (−8) = 6 + 8 = 14. ¡Menos por menos es más!",
+   "folio": true
+  },
+  {
+   "id": "q2-e5",
+   "type": "numeric",
+   "level": 1,
+   "prompt": "¿Cuántos microgramos tiene 1 kilogramo? $1\\ \\text{kg} = 10^{n}\\ \\mu\\text{g}$. ¿Cuánto vale $n$?",
+   "answer": 9,
+   "label": "n =",
+   "hint": "Cuenta los escalones hacia abajo: kilo → unidad → mili → micro.",
+   "solution": [
+    "kilo → unidad: 3 escalones",
+    "unidad → mili: 3 escalones",
+    "mili → micro: 3 escalones",
+    "Total: **9** escalones hacia abajo → $1\\ \\text{kg} = 10^{9}\\ \\mu\\text{g}$ ✓"
+   ],
+   "folio": true
+  },
+  {
+   "id": "q2-e6",
+   "type": "numeric",
+   "level": 3,
+   "prompt": "Expresa $10^{10}$ nm en hectómetros (hm).",
+   "answer": 0.1,
+   "label": "Resultado",
+   "hint": "De nano a hecto se **sube**: cuenta los escalones y multiplica por $10^{-n}$.",
+   "solution": [
+    "nano → micro → mili → unidad: 9 escalones; unidad → hecto: 2 → **11** escalones hacia arriba.",
+    "= $10^{10} \\cdot 10^{-11} = 10^{-1}$",
+    "= $0{,}1$ hm ✓"
+   ],
+   "unit": "hm",
+   "folio": true
+  },
+  {
+   "id": "q2-e7",
+   "type": "numeric",
+   "level": 1,
+   "prompt": "Expresa 3 km en metros.",
+   "answer": 3000,
+   "label": "Resultado",
+   "hint": "De kilo a unidad se **bajan** 3 escalones → × $10^{3}$.",
+   "solution": [
+    "= $3\\ \\text{km} = 3 \\cdot 10^{3}\\ \\text{m}$",
+    "= **3 000 m** ✓"
+   ],
+   "unit": "m",
+   "folio": true
+  },
+  {
+   "id": "q2-e8",
+   "type": "numeric",
+   "level": 2,
+   "prompt": "Expresa 250 mg en gramos.",
+   "answer": 0.25,
+   "label": "Resultado",
+   "hint": "De mili a unidad se **suben** 3 escalones → × $10^{-3}$.",
+   "solution": [
+    "= $250 \\cdot 10^{-3}\\ \\text{g}$",
+    "= **0,25 g** ✓"
+   ],
+   "unit": "g",
+   "folio": true
+  },
+  {
+   "id": "q2-e9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Para pasar de una unidad **mayor** a otra **menor** (por ejemplo, de km a cm)…",
+   "options": [
+    "se multiplica por $10^{n}$, siendo $n$ los escalones que se bajan",
+    "se multiplica por $10^{-n}$",
+    "se divide entre 2",
+    "se suma $n$"
+   ],
+   "answer": 0,
+   "hint": "Si la unidad es más pequeña, caben **más**: el número debe crecer.",
+   "solution": [
+    "Bajamos en la escalera → el número crece → multiplicamos por $10^{n}$ ✓"
+   ],
+   "why": "De mayor a menor el número crece: factor $10^{n}$ con exponente positivo."
+  },
+  {
+   "id": "q2-e10",
+   "type": "write",
+   "level": 3,
+   "folio": true,
+   "lines": 7,
+   "prompt": "✍️ En tu folio: **a)** Barcelona y París están a unos **830 km**. Exprésalo en metros con notación científica. **b)** Las pistas de un DVD están separadas **0,74 μm**. Exprésalo en metros con notación científica. **c)** ¿Por qué no usamos siempre el metro?",
+   "checklist": [
+    "a) $830\\ \\text{km} = 830 \\cdot 10^{3}\\ \\text{m} = 8{,}3 \\cdot 10^{5}$ m.",
+    "b) $0{,}74\\ \\mu\\text{m} = 0{,}74 \\cdot 10^{-6}\\ \\text{m} = 7{,}4 \\cdot 10^{-7}$ m.",
+    "Los números de delante están entre 1 y 10.",
+    "c) Explicas que el metro es demasiado grande o pequeño para esas medidas y que con prefijos los números son más cómodos."
+   ],
+   "model": [
+    "a) 830 km = 830 · 10³ m = 8,3 · 10⁵ m",
+    "b) 0,74 μm = 0,74 · 10⁻⁶ m = 7,4 · 10⁻⁷ m",
+    "c) Porque saldrían números con muchísimos ceros, difíciles de leer y de escribir. Con km y μm los números son pequeños y cómodos."
+   ],
+   "hint": "a) kilo = $10^{3}$; luego deja una sola cifra antes de la coma. b) micro = $10^{-6}$.",
+   "solution": [
+    "a) $8{,}3 \\cdot 10^{5}$ m · b) $7{,}4 \\cdot 10^{-7}$ m · c) para evitar números con muchísimos ceros."
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "El prefijo **kilo** equivale a…",
+   "options": [
+    "$10^{3}$",
+    "$10^{-3}$",
+    "$10^{6}$",
+    "$10^{2}$"
+   ],
+   "answer": 0,
+   "why": "kilo = mil."
+  },
+  {
+   "q": "El prefijo **micro** (μ) equivale a…",
+   "options": [
+    "$10^{-6}$",
+    "$10^{6}$",
+    "$10^{-3}$",
+    "$10^{-9}$"
+   ],
+   "answer": 0,
+   "why": "micro = una millonésima."
+  },
+  {
+   "q": "El símbolo de **mega** es…",
+   "options": [
+    "M",
+    "m",
+    "mg",
+    "Mg"
+   ],
+   "answer": 0,
+   "why": "Mega se escribe con M mayúscula."
+  },
+  {
+   "q": "$10^{4} \\cdot 10^{3}$ =",
+   "options": [
+    "$10^{7}$",
+    "$10^{12}$",
+    "$10^{1}$",
+    "$20^{7}$"
+   ],
+   "answer": 0,
+   "why": "Al multiplicar se suman los exponentes."
+  },
+  {
+   "q": "$\\dfrac{10^{5}}{10^{2}}$ =",
+   "options": [
+    "$10^{3}$",
+    "$10^{7}$",
+    "$10^{10}$",
+    "$10^{2{,}5}$"
+   ],
+   "answer": 0,
+   "why": "Al dividir se restan los exponentes."
+  },
+  {
+   "q": "El **factor de conversión** es…",
+   "options": [
+    "la potencia de diez por la que se multiplica para cambiar de unidad",
+    "la unidad del SI",
+    "un tipo de balanza",
+    "el número de cifras de un número"
+   ],
+   "answer": 0,
+   "why": "Definición de los apuntes."
+  },
+  {
+   "q": "5 m equivalen a…",
+   "options": [
+    "500 cm",
+    "50 cm",
+    "0,5 cm",
+    "5 000 cm"
+   ],
+   "answer": 0,
+   "why": "De metro a centímetro se bajan 2 escalones: × 10²."
+  },
+  {
+   "q": "Para pasar de unidad **menor** a **mayor** se multiplica por…",
+   "options": [
+    "$10^{-n}$",
+    "$10^{n}$",
+    "$n$",
+    "$2n$"
+   ],
+   "answer": 0,
+   "why": "Subir en la escalera hace el número más pequeño."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Por qué de mili a micro hay 3 escalones?",
+   "a": "Porque mili es $10^{-3}$ y micro $10^{-6}$: la diferencia de exponentes es 3. En la escalera hay escalones «sin nombre» entre ellos."
+  },
+  {
+   "q": "¿Cómo sé si subo o bajo?",
+   "a": "Mira la escalera: arriba están los múltiplos (kilo, mega…) y abajo los submúltiplos (mili, micro…). De arriba a abajo → **bajas** → el número crece."
+  },
+  {
+   "q": "¿Por qué cuando la unidad se hace más pequeña el número se hace más grande?",
+   "a": "Porque caben más unidades pequeñas. 1 metro = 100 centímetros: el centímetro es más pequeño, así que necesitas **más** para medir lo mismo."
+  }
+ ]
+}

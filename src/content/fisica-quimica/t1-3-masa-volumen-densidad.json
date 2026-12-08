@@ -1,0 +1,383 @@
+{
+ "id": "fyq-t1-3-masa-volumen-densidad",
+ "subject": "fisica-quimica",
+ "unit": "La materia · 3",
+ "order": 13,
+ "title": "Masa, volumen y densidad",
+ "source": "Apuntes de clase (Oxford GENiOX) · apartado 4",
+ "intro": "¿Pesa más un kilo de paja o un kilo de hierro? 😏 Hoy vemos **masa, volumen y densidad**, y resolveremos problemas con folio y lápiz.",
+ "steps": [
+  {
+   "title": "Masa, volumen y densidad",
+   "mood": "pensativo",
+   "say": "Un globo enorme pesa menos que una canica de acero. ¿Por qué? ¡Hoy lo descubrimos! 🎈",
+   "body": "¿Pesa más un kilo de paja o un kilo de hierro? 😏 ¡Lo mismo! Pero el kilo de paja ocupa muchísimo más.\nLos objetos **más grandes no siempre son más pesados**. Por eso hay que distinguir:\n- La **masa**: cuánta materia hay (relacionada con el peso).\n- El **volumen**: cuánto espacio ocupa (el tamaño).\n- Y juntando las dos, la **densidad**."
+  },
+  {
+   "title": "La masa",
+   "mood": "decidido",
+   "say": "Más masa = más difícil de mover y más fuerza de atracción. 🚂",
+   "body": "> La **masa** se relaciona con la **cantidad de materia**, y su valor mide la **inercia** de un cuerpo y la **acción gravitatoria** que ejerce. Unidad SI: **kilogramo (kg)**.\n- **Medida de la inercia**: un cuerpo de 10 kg tiene el **doble** de inercia que uno de 5 kg: para moverlos igual hay que empujar el primero con el **doble de fuerza**. (Una locomotora arrastra 200 t; para 400 t hacen falta dos.)\n- **Medida de la gravitación**: Júpiter tiene unas **310 veces** más masa que la Tierra, así que a mitad de camino entre los dos, Júpiter te atraería con una fuerza 310 veces mayor."
+  },
+  {
+   "title": "¡Masa no es lo mismo que peso!",
+   "mood": "riendo",
+   "say": "En la Luna pesarías unas 6 veces menos… ¡pero no habrías adelgazado nada! 🌙",
+   "body": "Es un error muy frecuente:\n- El **peso** es la **fuerza** con la que la Tierra (u otro astro) **atrae** un cuerpo.\n- La **masa** mide su **inercia** (la cantidad de materia).\nUn astronauta en el espacio, en ingravidez, **no pesa**… ¡pero su masa es exactamente la misma! Y en la Luna pesaría menos que en la Tierra, pero tendría la misma masa.\n> La masa **no cambia** aunque cambies de planeta. El peso **sí**."
+  },
+  {
+   "title": "El volumen",
+   "mood": "sorprendido",
+   "say": "En volumen, cada escalón de la escalera vale **1 000**, no 10. ⚠️",
+   "body": "> El **volumen** de un cuerpo es el **espacio que ocupa**. Unidad SI: **metro cúbico (m³)**, el volumen de un cubo de 1 m de lado.\nComo el m³ es muy grande, usamos múltiplos y submúltiplos:\n- km³ = $10^{9}$ m³ · hm³ = $10^{6}$ m³ · dam³ = $10^{3}$ m³\n- **m³** = 1 m³\n- dm³ = $10^{-3}$ m³ · cm³ = $10^{-6}$ m³ · mm³ = $10^{-9}$ m³\n¿Por qué van de **3 en 3**? Porque el volumen es una longitud **al cubo**:\n= $1\\ \\text{dam}^{3} = (10\\ \\text{m})^{3} = 10^{3}\\ \\text{m}^{3}$\n= $1\\ \\text{dm}^{3} = (10^{-1}\\ \\text{m})^{3} = 10^{-3}\\ \\text{m}^{3}$"
+  },
+  {
+   "title": "Convertir unidades de volumen",
+   "mood": "pensativo",
+   "say": "Multiplica por 3 el número de saltos y ya tienes el exponente. 🎯",
+   "body": "Usamos la misma escalera, pero cada salto vale el **triple** de exponente:\n- De unidad **superior a inferior** (bajar): × $10^{3 \\cdot n}$\n- De unidad **inferior a superior** (subir): × $10^{-3 \\cdot n}$\n($n$ = número de saltos)\nEjemplos:\n= $2\\ \\text{m}^{3} \\to \\text{dm}^{3}$: bajar 1 salto → $2 \\cdot 10^{3} = 2\\,000\\ \\text{dm}^{3}$\n= $5\\,000\\ \\text{cm}^{3} \\to \\text{dm}^{3}$: subir 1 salto → $5\\,000 \\cdot 10^{-3} = 5\\ \\text{dm}^{3}$"
+  },
+  {
+   "title": "Volumen y capacidad",
+   "mood": "contento",
+   "say": "Una botella de agua de 1,5 L ocupa 1,5 dm³. ¡Así de fácil! 🧃",
+   "body": "Los recipientes que contienen líquidos o gases tienen **capacidad**, que se mide en **litros (L)**.\nSi mides un brik de leche de 1 L (en decímetros) y calculas su volumen, ¡te sale **1 dm³**!\n> Un volumen de **1 dm³** tiene una capacidad de **1 L**: $1\\ \\text{L} = 1\\ \\text{dm}^{3}$\nEquivalencias:\n- 1 dm³ = **1 L**\n- 1 cm³ = **1 mL**\n- 1 m³ = **1 000 L**"
+  },
+  {
+   "title": "La densidad",
+   "mood": "decidido",
+   "say": "Densidad = cuánta materia hay «apretada» en cada trocito de espacio. 📦",
+   "body": "Volúmenes iguales de sustancias distintas **no tienen la misma masa**: un vaso de mercurio pesa muchísimo más que un vaso de aceite.\n> La **densidad** de una sustancia es la relación entre su **masa** y el **volumen** que ocupa:\n= $d = \\dfrac{m}{V}$\n- Si coges más cantidad, aumentan la masa y el volumen… pero la **densidad no cambia**.\n> La densidad es una **propiedad característica** de cada sustancia: no depende de la cantidad. ¡Sirve para identificar sustancias!",
+   "svg": "<svg viewBox=\"0 0 540 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><rect x=\"40\" y=\"40\" width=\"90\" height=\"90\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><g fill=\"#25a58a\"><circle cx=\"55\" cy=\"55\" r=\"5\"/><circle cx=\"75\" cy=\"55\" r=\"5\"/><circle cx=\"95\" cy=\"55\" r=\"5\"/><circle cx=\"115\" cy=\"55\" r=\"5\"/><circle cx=\"55\" cy=\"75\" r=\"5\"/><circle cx=\"75\" cy=\"75\" r=\"5\"/><circle cx=\"95\" cy=\"75\" r=\"5\"/><circle cx=\"115\" cy=\"75\" r=\"5\"/><circle cx=\"55\" cy=\"95\" r=\"5\"/><circle cx=\"75\" cy=\"95\" r=\"5\"/><circle cx=\"95\" cy=\"95\" r=\"5\"/><circle cx=\"115\" cy=\"95\" r=\"5\"/><circle cx=\"55\" cy=\"115\" r=\"5\"/><circle cx=\"75\" cy=\"115\" r=\"5\"/><circle cx=\"95\" cy=\"115\" r=\"5\"/><circle cx=\"115\" cy=\"115\" r=\"5\"/></g><rect x=\"230\" y=\"40\" width=\"90\" height=\"90\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><g fill=\"#ffd88a\"><circle cx=\"250\" cy=\"60\" r=\"5\"/><circle cx=\"295\" cy=\"60\" r=\"5\"/><circle cx=\"250\" cy=\"105\" r=\"5\"/><circle cx=\"295\" cy=\"105\" r=\"5\"/></g><text x=\"85\" y=\"155\" fill=\"#25a58a\" font-size=\"13\" text-anchor=\"middle\">más masa → más densa</text><text x=\"275\" y=\"155\" fill=\"#ffd88a\" font-size=\"13\" text-anchor=\"middle\">menos masa → menos densa</text><text x=\"440\" y=\"80\" fill=\"#fbf7ef\" font-size=\"16\" text-anchor=\"middle\">mismo</text><text x=\"440\" y=\"100\" fill=\"#fbf7ef\" font-size=\"16\" text-anchor=\"middle\">volumen</text><text x=\"440\" y=\"130\" fill=\"#25a58a\" font-size=\"20\" text-anchor=\"middle\">d = m / V</text></svg>"
+  },
+  {
+   "title": "Unidades de densidad",
+   "mood": "sorprendido",
+   "say": "¡Una botella de litro de mercurio pesa como un niño pequeño! 😱",
+   "body": "Unidad de masa entre unidad de volumen:\n- Unidad SI: **kg/m³**.\n- Más usada: **g/cm³** (= g/mL), porque es la escala en la que trabajamos con sustancias.\nDensidades (g/cm³): **oro 19,35** · mercurio 13,6 · **plomo 11,4** · **hierro 7,8** · **aluminio 2,7** · **hormigón 2,4** · **agua 1,0** · aceite 0,9 · **gasolina 0,8** · **madera de roble 0,65**.\n**Cambio a kg/L** (doble cambio, arriba y abajo):\n= $13{,}6\\ \\dfrac{\\text{g}}{\\text{mL}} = 13{,}6\\ \\dfrac{10^{-3}\\ \\text{kg}}{10^{-3}\\ \\text{L}} = 13{,}6\\ \\text{kg/L}$\nUna botella de 1 L de mercurio pesa **13,6 kg**; de agua, **1 kg**; de aceite, **0,9 kg**.\n> Lo que es **menos denso que el agua flota** en ella (aceite, madera); lo que es **más denso se hunde** (hierro, piedra)."
+  },
+  {
+   "title": "Cómo resolver problemas de densidad",
+   "mood": "guinando",
+   "say": "Truco del triángulo: tapa lo que buscas: m arriba; d y V abajo. 🔺",
+   "body": "Siempre con estos pasos (en el folio):\n- **1. Datos**: escribe $m$, $V$ y $d$ con sus unidades.\n- **2. Fórmula**: $d = \\dfrac{m}{V}$. Si te piden la masa: $m = d \\cdot V$. Si te piden el volumen: $V = \\dfrac{m}{d}$.\n- **3. Sustituye** y calcula.\n- **4. Unidades** en el resultado.\nEjemplo: un trozo de metal de **54 g** ocupa **20 cm³**.\n= $d = \\dfrac{54\\ \\text{g}}{20\\ \\text{cm}^{3}} = 2{,}7\\ \\text{g/cm}^{3}$\nMirando la tabla: ¡es **aluminio**! 🔍"
+  },
+  {
+   "title": "Densidad no es viscosidad",
+   "mood": "pensativo",
+   "say": "Espeso no significa pesado. ¡La miel y el aceite te engañan! 🍯",
+   "body": "Mucha gente cree que el aceite es más denso que el agua… ¡pero **no**! El agua (1 g/cm³) es más densa que el aceite (0,9 g/cm³). Por eso el aceite **flota** sobre el agua.\nEl error viene de confundir densidad con **viscosidad**:\n> La **viscosidad** es la **resistencia a fluir**.\nEn una sartén el agua se desliza rápido y el aceite muy despacio: el aceite es **más viscoso**, pero **menos denso** que el agua."
+  },
+  {
+   "title": "Resumen",
+   "mood": "riendo",
+   "say": "¡Tema completado! Ahora a practicar con el folio a mano. ✏️",
+   "body": "- **Masa** ($m$): cantidad de materia; mide la inercia y la gravitación. Unidad SI: **kg**. ¡No es el peso!\n- **Volumen** ($V$): espacio que ocupa. Unidad SI: **m³**. En la escalera de volumen, cada salto = × $10^{3}$.\n- **Capacidad**: 1 L = 1 dm³ · 1 mL = 1 cm³ · 1 m³ = 1 000 L.\n- **Densidad**: $d = \\dfrac{m}{V}$. Unidad SI: **kg/m³** (y muy usada g/cm³). Es propiedad **característica**.\n- **Viscosidad**: resistencia a fluir (≠ densidad)."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "q3-e1",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Un astronauta de 70 kg viaja a la Luna. Allí…",
+   "options": [
+    "su masa sigue siendo 70 kg, pero pesa menos",
+    "su masa baja a unos 12 kg",
+    "su masa y su peso son iguales que en la Tierra",
+    "pierde la inercia"
+   ],
+   "answer": 0,
+   "hint": "La masa mide la cantidad de materia; el peso es la fuerza con la que te atrae el astro.",
+   "solution": [
+    "La **masa no cambia**: sigue teniendo 70 kg de materia.",
+    "El **peso** sí cambia: la Luna atrae menos que la Tierra ✓"
+   ],
+   "why": "Masa y peso no son lo mismo: la masa no depende del lugar."
+  },
+  {
+   "id": "q3-e2",
+   "type": "match",
+   "level": 1,
+   "prompt": "Une cada magnitud con su **unidad en el SI**.",
+   "pairs": [
+    [
+     "Masa",
+     "kg"
+    ],
+    [
+     "Volumen",
+     "m³"
+    ],
+    [
+     "Densidad",
+     "kg/m³"
+    ],
+    [
+     "Capacidad (unidad habitual)",
+     "L"
+    ]
+   ],
+   "hint": "La densidad es masa entre volumen…",
+   "solution": [
+    "Masa → **kg** · Volumen → **m³** · Densidad → **kg/m³** · Capacidad → **L** (litro)"
+   ]
+  },
+  {
+   "id": "q3-e3",
+   "type": "numeric",
+   "level": 1,
+   "prompt": "¿Cuántos m³ son 1 dam³?",
+   "answer": 1000,
+   "label": "Resultado",
+   "hint": "1 dam = 10 m. Eleva al cubo: $(10\\ \\text{m})^{3}$.",
+   "solution": [
+    "= $1\\ \\text{dam}^{3} = (10\\ \\text{m})^{3}$",
+    "= $10^{3}\\ \\text{m}^{3} = 1\\,000\\ \\text{m}^{3}$ ✓"
+   ],
+   "unit": "m³"
+  },
+  {
+   "id": "q3-e4",
+   "type": "numeric",
+   "level": 1,
+   "prompt": "Expresa 2 m³ en dm³.",
+   "answer": 2000,
+   "label": "Resultado",
+   "hint": "De m³ a dm³ se baja **1 salto** en la escalera de volumen → × $10^{3}$.",
+   "solution": [
+    "Bajamos 1 salto → × $10^{3 \\cdot 1}$",
+    "= $2 \\cdot 10^{3} = 2\\,000\\ \\text{dm}^{3}$ ✓"
+   ],
+   "unit": "dm³",
+   "folio": true
+  },
+  {
+   "id": "q3-e5",
+   "type": "numeric",
+   "level": 2,
+   "prompt": "Expresa 5 000 cm³ en litros.",
+   "answer": 5,
+   "label": "Resultado",
+   "hint": "Recuerda: 1 cm³ = 1 mL, y 1 000 mL = 1 L. O bien: de cm³ a dm³ se sube 1 salto.",
+   "solution": [
+    "= $5\\,000\\ \\text{cm}^{3} = 5\\,000 \\cdot 10^{-3}\\ \\text{dm}^{3} = 5\\ \\text{dm}^{3}$",
+    "Como 1 dm³ = 1 L → **5 L** ✓"
+   ],
+   "unit": "L",
+   "folio": true
+  },
+  {
+   "id": "q3-e6",
+   "type": "numeric",
+   "level": 1,
+   "prompt": "Un trozo de metal tiene una masa de **54 g** y ocupa **20 cm³**. ¿Cuál es su densidad?",
+   "answer": 2.7,
+   "label": "d =",
+   "hint": "Usa $d = \\dfrac{m}{V}$. Luego mira la tabla de densidades: ¿qué metal es?",
+   "solution": [
+    "Datos: $m = 54$ g; $V = 20$ cm³",
+    "= $d = \\dfrac{m}{V} = \\dfrac{54}{20}$",
+    "= $d = 2{,}7\\ \\text{g/cm}^{3}$ ✓",
+    "Es **aluminio** (tabla: 2,7 g/cm³)."
+   ],
+   "unit": "g/cm³",
+   "folio": true
+  },
+  {
+   "id": "q3-e7",
+   "type": "numeric",
+   "level": 2,
+   "prompt": "¿Qué masa tienen **10 cm³ de hierro**? (densidad del hierro: 7,8 g/cm³)",
+   "answer": 78,
+   "label": "m =",
+   "hint": "Despeja la masa: $m = d \\cdot V$.",
+   "solution": [
+    "Datos: $d = 7{,}8$ g/cm³; $V = 10$ cm³",
+    "= $m = d \\cdot V = 7{,}8 \\cdot 10$",
+    "= $m = 78$ g ✓"
+   ],
+   "unit": "g",
+   "folio": true
+  },
+  {
+   "id": "q3-e8",
+   "type": "numeric",
+   "level": 3,
+   "prompt": "Una pepita de oro tiene una masa de **193,5 g**. ¿Qué volumen ocupa? (densidad del oro: 19,35 g/cm³)",
+   "answer": 10,
+   "label": "V =",
+   "hint": "Despeja el volumen: $V = \\dfrac{m}{d}$.",
+   "solution": [
+    "Datos: $m = 193{,}5$ g; $d = 19{,}35$ g/cm³",
+    "= $V = \\dfrac{m}{d} = \\dfrac{193{,}5}{19{,}35}$",
+    "= $V = 10$ cm³ ✓"
+   ],
+   "unit": "cm³",
+   "folio": true
+  },
+  {
+   "id": "q3-e9",
+   "type": "classify",
+   "level": 1,
+   "prompt": "¿**Flota** o **se hunde** en agua (densidad 1 g/cm³)?",
+   "groups": [
+    {
+     "name": "Flota",
+     "items": [
+      "Gasolina (0,8)",
+      "Madera de roble (0,65)",
+      "Aceite (0,9)"
+     ]
+    },
+    {
+     "name": "Se hunde",
+     "items": [
+      "Hierro (7,8)",
+      "Aluminio (2,7)",
+      "Hormigón (2,4)",
+      "Oro (19,35)"
+     ]
+    }
+   ],
+   "hint": "Compara cada densidad con la del agua: menor que 1 → flota; mayor que 1 → se hunde.",
+   "solution": [
+    "**Flotan** (d < 1): gasolina, madera de roble, aceite.",
+    "**Se hunden** (d > 1): hierro, aluminio, hormigón, oro."
+   ]
+  },
+  {
+   "id": "q3-e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 8,
+   "prompt": "✍️ En tu folio, explícale a un amigo que cree que «el aceite es más denso que el agua porque es más espeso»: **a)** qué es la densidad y qué es la viscosidad; **b)** quién tiene razón, con los datos de densidad; **c)** una prueba que puede hacer en casa.",
+   "checklist": [
+    "Defines **densidad** como masa entre volumen ($d = m/V$).",
+    "Defines **viscosidad** como resistencia a fluir.",
+    "Usas los datos: agua 1 g/cm³ y aceite 0,9 g/cm³ → el agua es más densa.",
+    "Propones una prueba: echar aceite en un vaso con agua (flota) o verterlos en una sartén.",
+    "Concluyes: el aceite es **más viscoso** pero **menos denso**."
+   ],
+   "model": [
+    "a) La densidad es la masa que hay en cada unidad de volumen (d = m/V). La viscosidad es la resistencia de un líquido a fluir.",
+    "b) Tu amigo se equivoca: el agua tiene 1 g/cm³ y el aceite 0,9 g/cm³, así que el agua es más densa.",
+    "c) Si echas aceite en un vaso de agua, el aceite queda arriba (flota) porque es menos denso. Y en una sartén el aceite corre más despacio porque es más viscoso.",
+    "Conclusión: el aceite es más viscoso, pero menos denso que el agua."
+   ],
+   "hint": "Piensa en la sartén (viscosidad) y en un vaso de agua con aceite (densidad).",
+   "solution": [
+    "Densidad = m/V; viscosidad = resistencia a fluir. Agua 1 g/cm³ > aceite 0,9 g/cm³: el aceite flota. Más viscoso ≠ más denso."
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "La **masa** de un cuerpo…",
+   "options": [
+    "mide su inercia y su acción gravitatoria",
+    "es la fuerza con que lo atrae la Tierra",
+    "cambia si vas a la Luna",
+    "se mide en m³"
+   ],
+   "answer": 0,
+   "why": "El peso es la fuerza; la masa mide la inercia."
+  },
+  {
+   "q": "El **peso** es…",
+   "options": [
+    "la fuerza con la que un astro atrae a un cuerpo",
+    "la cantidad de materia",
+    "lo mismo que la masa",
+    "el espacio que ocupa un cuerpo"
+   ],
+   "answer": 0,
+   "why": "Definición del apunte."
+  },
+  {
+   "q": "La unidad del **volumen** en el SI es…",
+   "options": [
+    "el metro cúbico (m³)",
+    "el litro (L)",
+    "el centímetro cúbico (cm³)",
+    "el kilogramo (kg)"
+   ],
+   "answer": 0,
+   "why": "Ojo: en el resumen de tus apuntes pone cm³ por error; es el m³."
+  },
+  {
+   "q": "1 L equivale a…",
+   "options": [
+    "1 dm³",
+    "1 cm³",
+    "1 m³",
+    "10 dm³"
+   ],
+   "answer": 0,
+   "why": "Un brik de 1 L mide 1 dm³."
+  },
+  {
+   "q": "1 m³ equivale a…",
+   "options": [
+    "1 000 L",
+    "100 L",
+    "10 L",
+    "1 L"
+   ],
+   "answer": 0,
+   "why": "1 m³ = 1 000 dm³ = 1 000 L."
+  },
+  {
+   "q": "La fórmula de la **densidad** es…",
+   "options": [
+    "$d = \\dfrac{m}{V}$",
+    "$d = m \\cdot V$",
+    "$d = \\dfrac{V}{m}$",
+    "$d = m + V$"
+   ],
+   "answer": 0,
+   "why": "Masa entre volumen."
+  },
+  {
+   "q": "Si cortas un trozo de hierro por la mitad, su densidad…",
+   "options": [
+    "no cambia",
+    "se reduce a la mitad",
+    "se duplica",
+    "desaparece"
+   ],
+   "answer": 0,
+   "why": "La densidad es una propiedad característica: no depende de la cantidad."
+  },
+  {
+   "q": "El aceite flota sobre el agua porque…",
+   "options": [
+    "es menos denso que el agua",
+    "es más viscoso",
+    "es más denso",
+    "no tiene masa"
+   ],
+   "answer": 0,
+   "why": "Densidad del aceite 0,9 g/cm³ < agua 1 g/cm³."
+  }
+ ],
+ "faq": [
+  {
+   "q": "En el resumen de mis apuntes pone que la unidad SI del volumen es el cm³. ¿Es así?",
+   "a": "No, es una errata del documento: la unidad del SI del volumen es el **metro cúbico (m³)**, como dice el apartado 4.2. El cm³ es un submúltiplo muy usado."
+  },
+  {
+   "q": "¿Cómo me acuerdo de despejar la fórmula?",
+   "a": "Triángulo mágico: pon **m** arriba y **d** y **V** abajo. Tapa lo que buscas: si tapas $m$ queda $d \\cdot V$; si tapas $d$ queda $m / V$; si tapas $V$ queda $m / d$."
+  },
+  {
+   "q": "¿Por qué en volumen los saltos son de 1 000 y no de 10?",
+   "a": "Porque el volumen tiene tres dimensiones (largo × ancho × alto). Si cada lado se multiplica por 10, el volumen se multiplica por $10 \\cdot 10 \\cdot 10 = 1\\,000$."
+  },
+  {
+   "q": "¿g/cm³ y g/mL es lo mismo?",
+   "a": "Sí, porque 1 cm³ = 1 mL. Y también es lo mismo que kg/L. El agua: 1 g/cm³ = 1 g/mL = 1 kg/L."
+  }
+ ]
+}
