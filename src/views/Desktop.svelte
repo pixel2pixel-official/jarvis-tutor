@@ -8,6 +8,7 @@
   import Practice from './Practice.svelte';
   import Test from './Test.svelte';
   import Faq from './Faq.svelte';
+  import Video from './Video.svelte';
   import Logros from './Logros.svelte';
   import Motivation from './Motivation.svelte';
   import { SUBJECTS, NEUTRAL, subjectById, iconRects, type Subject } from '../content/subjects';
@@ -23,7 +24,7 @@
 
   const NAME = (import.meta.env.VITE_ALUMNA as string | undefined)?.trim() ?? '';
 
-  type View = 'home' | 'desk' | 'subject' | 'lesson' | 'practice' | 'test' | 'faq' | 'review' | 'logros';
+  type View = 'home' | 'desk' | 'subject' | 'lesson' | 'practice' | 'test' | 'faq' | 'review' | 'logros' | 'video';
   type Mode = 'learn' | 'practice' | 'faq' | null;
 
   let view = $state<View>('home');
@@ -146,6 +147,7 @@
       case 'lesson': return `Pizarra · ${topic?.title}`;
       case 'practice': return `Práctica · ${topic?.title}`;
       case 'test': return `Test · ${topic?.title}`;
+      case 'video': return `Vídeo · ${topic?.title}`;
       case 'faq': return topic ? `Dudas · ${topic.title}` : 'Dudas';
       case 'review': return 'Minitest de repaso';
       case 'logros': return 'Mis logros';
@@ -154,7 +156,7 @@
   });
   const info = $derived.by(() => {
     if (view === 'subject') return `${subjTopics.length} ${subjTopics.length === 1 ? 'tema' : 'temas'}  ·  2.º ESO`;
-    if (topic && ['lesson', 'practice', 'test', 'faq'].includes(view)) return `${subject?.name}  ·  ${topic.unit}`;
+    if (topic && ['lesson', 'practice', 'test', 'faq', 'video'].includes(view)) return `${subject?.name}  ·  ${topic.unit}`;
     return '';
   });
 
@@ -246,6 +248,7 @@
                       </button>
                       {#if !mode}
                         <div class="tacts">
+                          {#if t.video}<button class="btn small" onclick={() => goTopic(t, 'video')}>🎬 Vídeo</button>{/if}
                           <button class="btn small" onclick={() => goTopic(t, 'lesson')}>💡 Explicación</button>
                           {#if t.exercises.length}<button class="btn small" onclick={() => goTopic(t, 'practice')}>✏️ Practicar</button>{/if}
                           {#if t.test.length}<button class="btn small" onclick={() => goTopic(t, 'test')}>📝 Test</button>{/if}
@@ -262,7 +265,9 @@
               </div>
 
             {:else if view === 'lesson' && topic && subject}
-              <Lesson {topic} {subject} onpractice={() => open(topic!.exercises.length ? 'practice' : 'test')} ontest={() => open('test')} onfaq={() => open('faq')} />
+              <Lesson {topic} {subject} onvideo={() => open('video')} onpractice={() => open(topic!.exercises.length ? 'practice' : 'test')} ontest={() => open('test')} onfaq={() => open('faq')} />
+            {:else if view === 'video' && topic && subject && topic.video}
+              <Video {topic} {subject} onlesson={() => open('lesson')} ontest={() => open('test')} />
             {:else if view === 'practice' && topic && subject}
               <Practice {topic} {subject} ondone={() => { badges(); goSubject(subject!.id); }} ontest={() => open('test')} />
             {:else if view === 'test' && topic && subject}

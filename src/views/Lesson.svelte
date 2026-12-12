@@ -8,8 +8,8 @@
   import { track } from '../lib/track';
   import PrintButtons from '../lib/PrintButtons.svelte';
 
-  let { topic, subject, onpractice, ontest, onfaq }: {
-    topic: Topic; subject: Subject; onpractice: () => void; ontest: () => void; onfaq: () => void;
+  let { topic, subject, onpractice, ontest, onfaq, onvideo }: {
+    topic: Topic; subject: Subject; onpractice: () => void; ontest: () => void; onfaq: () => void; onvideo?: () => void;
   } = $props();
 
   let i = $state(0);
@@ -19,7 +19,7 @@
   const end = $derived(i >= total);
 
   const practiceLabel = $derived(
-    subject.kind === 'historia' ? 'Hacer el test' : subject.kind === 'ciencias' ? 'Ejercicios y test' : `Practicar (${topic.exercises.length} ejercicios)`,
+    subject.kind === 'historia' && !topic.exercises.length ? 'Hacer el test' : subject.kind === 'ciencias' ? 'Ejercicios y test' : `Practicar (${topic.exercises.length} ejercicios)`,
   );
 
   $effect(() => {
@@ -93,7 +93,7 @@
     <button class="btn" disabled={i === 0} onclick={() => go(-1)}>← Atrás</button>
     <button class="btn primary" disabled={end} onclick={() => go(1)}>Siguiente →</button>
   </div>
-  <div class="print"><PrintButtons {topic} /></div>
+  <div class="print">{#if topic.video && onvideo}<button class="btn small" onclick={onvideo}>🎬 Ver el vídeo</button>{/if}<PrintButtons {topic} /></div>
   {#if topic.demo}
     <p class="demo">Tema de ejemplo: la explicación es general y puede variar respecto a tu libro.</p>
   {:else if topic.source}
@@ -112,7 +112,7 @@
   .tutor :global(.bubble) { width: 100%; }
   .nav { grid-area: nav; align-self: start; }
   .demo { grid-area: demo; align-self: start; }
-  .print { grid-area: print; display: flex; justify-content: center; }
+  .print { grid-area: print; display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
   .board {
     background: var(--ink); color: var(--paper); border-radius: 10px; padding: 22px 28px 16px;
     border: 6px solid #3a342d; box-shadow: inset 0 0 0 2px #00000055, var(--shadow);

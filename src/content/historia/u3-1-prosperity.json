@@ -1,0 +1,1033 @@
+{
+ "id": "his-u3-1-prosperity",
+ "subject": "historia",
+ "unit": "Unit 3 · Middle Ages",
+ "order": 31,
+ "title": "Prosperity in Europe",
+ "source": "Libro Y8 B1 · Unit 3 «The High and Late Middle Ages» · 1. Prosperity in Europe",
+ "intro": "¡Unit 3! Viajamos a la **Edad Media** (siglos XI–XV). Primero: por qué Europa se hizo **más rica** y había **más gente**. Mira el 🎬 vídeo y luego la explicación.",
+ "steps": [
+  {
+   "title": "A time of revival",
+   "mood": "contento",
+   "say": "Del siglo XI al XIII Europa respira: menos invasiones, más comida y más comercio. ¡Dos causas, apúntalas!",
+   "body": "From the **11th to the 13th century** Europe had an important **revival** (= recovery).\n- There were **fewer attacks and invasions**.\n- It was a time of **prosperity** (= wealth) and **recovery**.\n\nTwo main factors helped:\n- **1. Improvements in agriculture**\n- **2. Increase in trade**\n> 🇪🇸 _revival_ = renacimiento, recuperación · _prosperity_ = prosperidad"
+  },
+  {
+   "title": "1. Improvements in agriculture",
+   "mood": "pensativo",
+   "say": "Truco para recordarlo: **3 campos, arado, molino y bosques**. Las cuatro mejoras = más comida.",
+   "body": "In the 11th and 12th centuries peasants had **more food**, thanks to new techniques:\n- **a. The three-field system** (12th century): a new **crop rotation** that replaced the two-field system. Peasants could **cultivate more land** each year.\n- **b. The heavy plough**: working the land was **much faster**.\n- **c. The water mill** replaced the windmill: much more **efficient**, it did the work of many people.\n- **d. Forests were cut down** to create **new land** for farming.\n> 🇪🇸 _three-field system_ = rotación trienal · _heavy plough_ = arado pesado · _water mill_ = molino de agua · _crops_ = cosechas"
+  },
+  {
+   "title": "More food → more people",
+   "mood": "sorprendido",
+   "say": "¡Casi el doble de gente en 300 años! Ese número suele caer en el examen: **42 → 73 millones**.",
+   "body": "More food was produced, so the **population grew** all around Europe.\n= 42 million (year 1000) → 73 million (year 1300)\n> ⭐ INTERESTING FACT: Europe almost **doubled** its population in 300 years!",
+   "svg": "<svg viewBox=\"0 0 540 210\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><text x=\"270\" y=\"28\" fill=\"#fbf7ef\" font-size=\"16\" text-anchor=\"middle\">Population of Europe</text><rect x=\"120\" y=\"120\" width=\"90\" height=\"62\" fill=\"#e0b84a\"/><text x=\"165\" y=\"110\" fill=\"#ffd88a\" font-size=\"18\" text-anchor=\"middle\">42 million</text><text x=\"165\" y=\"200\" fill=\"#fbf7ef\" font-size=\"14\" text-anchor=\"middle\">year 1000</text><rect x=\"330\" y=\"74\" width=\"90\" height=\"108\" fill=\"#25a58a\"/><text x=\"375\" y=\"64\" fill=\"#ffd88a\" font-size=\"18\" text-anchor=\"middle\">73 million</text><text x=\"375\" y=\"200\" fill=\"#fbf7ef\" font-size=\"14\" text-anchor=\"middle\">year 1300</text><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#e0587a\"/></marker></defs><line x1=\"220\" y1=\"120\" x2=\"320\" y2=\"90\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/></svg>"
+  },
+  {
+   "title": "2. Increase in trade",
+   "mood": "decidido",
+   "say": "Fíjate en la cadena: mejor agricultura → más comida → más gente → **más comercio**.",
+   "body": "More food meant people **lived longer** and **more children survived**.\nMore people → more **demands and needs** for products → **trade grew** a lot.\n\nTrade created **trade routes** across Europe. The two most important:\n- **The Mediterranean route** (Italy, Spain, Constantinople…)\n- **The Atlantic and Baltic route** (England, Flanders, Germany…)\n> 🇪🇸 _trade_ = comercio · _trade route_ = ruta comercial · _demand_ = demanda",
+   "svg": "<svg viewBox=\"0 0 540 150\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#e0587a\"/></marker></defs><rect x=\"10\" y=\"45\" width=\"110\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"65.0\" y=\"73.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">Better</text><text x=\"65.0\" y=\"89.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">agriculture</text><line x1=\"122\" y1=\"73\" x2=\"148\" y2=\"73\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"150\" y=\"45\" width=\"110\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"205.0\" y=\"78.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">More food</text><line x1=\"262\" y1=\"73\" x2=\"288\" y2=\"73\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"290\" y=\"45\" width=\"110\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"345.0\" y=\"78.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">More people</text><line x1=\"402\" y1=\"73\" x2=\"428\" y2=\"73\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><rect x=\"430\" y=\"45\" width=\"100\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#ffd88a\" stroke-width=\"2\"/><text x=\"480.0\" y=\"73.0\" fill=\"#ffd88a\" font-size=\"15\" text-anchor=\"middle\">More</text><text x=\"480.0\" y=\"89.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">TRADE</text></svg>"
+  },
+  {
+   "title": "Trade fairs",
+   "mood": "riendo",
+   "say": "Una feria medieval era como un gran mercado internacional. ¡Cuero, pieles, telas y especias!",
+   "body": "**Trade fairs** were really important.\nThey were places where **merchants met to buy and sell** products such as:\n- **leather** (cuero) · **fur** (pieles) · **textiles** (telas) · **spices** (especias)\n> 🇪🇸 _trade fair_ = feria comercial · _merchant_ = mercader, comerciante"
+  },
+  {
+   "title": "Summary",
+   "mood": "guinando",
+   "say": "¡Tema 1 listo! Ahora a practicar: hay ejercicios de unir, ordenar y uno para escribir en folio.",
+   "body": "- 11th–13th c.: **revival** and **prosperity**.\n- Agriculture: **three-field system**, **heavy plough**, **water mill**, **cutting forests**.\n- Population: **42 → 73 million** (1000 → 1300).\n- Trade: **Mediterranean route** and **Atlantic–Baltic route**; **trade fairs**.\n> 📒 Book activity: a **Venn diagram** comparing agriculture and trade in the Early and the High Middle Ages (you have it in the exercises)."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "p1",
+   "type": "choice",
+   "level": 1,
+   "prompt": "When did Europe experience an important **revival**?",
+   "options": [
+    "From the 11th to the 13th century",
+    "From the 5th to the 8th century",
+    "In the 15th century",
+    "In the 1st century"
+   ],
+   "answer": 0,
+   "hint": "Busca en el primer párrafo: \"From the … to the … century\".",
+   "solution": "From the **11th to the 13th century** (siglos XI–XIII)."
+  },
+  {
+   "id": "p2",
+   "type": "match",
+   "level": 1,
+   "prompt": "Match each new technique with what it did.",
+   "pairs": [
+    [
+     "Three-field system",
+     "More land cultivated each year"
+    ],
+    [
+     "Heavy plough",
+     "Working the land much faster"
+    ],
+    [
+     "Water mill",
+     "Did the work of many people"
+    ],
+    [
+     "Cutting down forests",
+     "New land for farming"
+    ]
+   ],
+   "hint": "Piensa en qué mejora cada uno: la tierra, la rapidez, el trabajo o el espacio.",
+   "solution": "Three-field → more land · Heavy plough → faster · Water mill → work of many people · Forests → new land."
+  },
+  {
+   "id": "p3",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Complete with numbers.",
+   "text": "Europe grew from ___ million people in the year 1000 to around ___ million in the year ___.",
+   "answers": [
+    "42",
+    "73",
+    "1300"
+   ],
+   "hint": "Es el INTERESTING FACT: 1000 → 1300.",
+   "solution": "**42** million → **73** million in **1300**."
+  },
+  {
+   "id": "p4",
+   "type": "choice",
+   "level": 1,
+   "prompt": "What did the **water mill** replace?",
+   "options": [
+    "The windmill",
+    "The heavy plough",
+    "The two-field system",
+    "The trade fairs"
+   ],
+   "answer": 0,
+   "hint": "Antes se usaba la fuerza del viento…",
+   "solution": "The water mill replaced the **windmill** (molino de viento)."
+  },
+  {
+   "id": "p5",
+   "type": "order",
+   "level": 1,
+   "prompt": "Put the chain of causes in order.",
+   "items": [
+    "Better agriculture",
+    "More food",
+    "Population grew",
+    "More demands and needs",
+    "Trade grew"
+   ],
+   "hint": "Empieza por el campo y termina en el comercio.",
+   "solution": "Better agriculture → more food → population grew → more demands → **trade grew**."
+  },
+  {
+   "id": "p6",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Classify: is it about **agriculture** or about **trade**?",
+   "groups": [
+    {
+     "name": "Agriculture",
+     "items": [
+      "Three-field system",
+      "Heavy plough",
+      "Water mill",
+      "Cutting forests"
+     ]
+    },
+    {
+     "name": "Trade",
+     "items": [
+      "Trade fairs",
+      "Mediterranean route",
+      "Atlantic and Baltic route",
+      "Merchants"
+     ]
+    }
+   ],
+   "hint": "Lo que pasa en el campo → agriculture. Lo que es comprar y vender → trade.",
+   "solution": "Agriculture: the 4 techniques. Trade: fairs, routes and merchants."
+  },
+  {
+   "id": "p7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Which were the **two most important trade routes**?",
+   "options": [
+    "The Mediterranean route and the Atlantic and Baltic route",
+    "The Silk Road and the Spice route",
+    "The Pacific route and the Indian route",
+    "The river route and the mountain route"
+   ],
+   "answer": 0,
+   "hint": "Una por el mar Mediterráneo, otra por el norte.",
+   "solution": "The **Mediterranean** route and the **Atlantic and Baltic** route."
+  },
+  {
+   "id": "p8",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Complete the sentence about trade fairs.",
+   "text": "Trade fairs were places where ___ met to buy and sell products such as leather, ___, textiles or ___.",
+   "answers": [
+    [
+     "merchants",
+     "merchant"
+    ],
+    [
+     "fur",
+     "furs"
+    ],
+    [
+     "spices",
+     "spice"
+    ]
+   ],
+   "hint": "Productos: cuero, pieles, telas y especias.",
+   "solution": "**merchants** · **fur** · **spices**"
+  },
+  {
+   "id": "p9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Why did **trade** grow?",
+   "options": [
+    "Because there were more people with more needs",
+    "Because there were more invasions",
+    "Because peasants stopped farming",
+    "Because the windmill was invented"
+   ],
+   "answer": 0,
+   "hint": "Más gente = más cosas que comprar.",
+   "solution": "More people → more **demands and needs** → trade grew."
+  },
+  {
+   "id": "p10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 8,
+   "prompt": "📒 Book activity (Venn diagram). In your notebook, draw two circles: **Early Middle Ages** and **High Middle Ages**. Write how agriculture and trade were in each period and what they have in common.",
+   "checklist": [
+    "Early: few techniques, little food, little trade, many invasions",
+    "High: three-field system, heavy plough, water mill, more land",
+    "High: population grew (42 → 73 million), trade routes and trade fairs",
+    "Common (middle): most people were peasants; Europe was feudal"
+   ],
+   "model": "EARLY: two-field system, windmill, many forests, invasions, little trade.\nHIGH: three-field system, heavy plough, water mill, forests cut down, more food, population grew, trade routes (Mediterranean, Atlantic–Baltic) and trade fairs.\nBOTH: most people lived in the countryside and worked the land.",
+   "hint": "En el centro (lo común) pon lo que no cambia: la mayoría seguían siendo campesinos.",
+   "solution": "Compara tu diagrama con el modelo."
+  }
+ ],
+ "test": [
+  {
+   "q": "Europe had a revival…",
+   "options": [
+    "from the 11th to the 13th century",
+    "in the 14th century",
+    "in the 5th century",
+    "from the 16th century"
+   ],
+   "answer": 0,
+   "why": "Siglos XI–XIII: menos invasiones y más prosperidad."
+  },
+  {
+   "q": "The three-field system was…",
+   "options": [
+    "a crop rotation system",
+    "a type of mill",
+    "a trade route",
+    "a kind of plough"
+   ],
+   "answer": 0,
+   "why": "Es una rotación de cultivos (rotación trienal)."
+  },
+  {
+   "q": "What made working the land much faster?",
+   "options": [
+    "The heavy plough",
+    "The trade fairs",
+    "The windmill",
+    "The spices"
+   ],
+   "answer": 0,
+   "why": "El arado pesado."
+  },
+  {
+   "q": "Why were forests cut down?",
+   "options": [
+    "To create new land for farming",
+    "To build ships for war",
+    "To stop invasions",
+    "To make paper"
+   ],
+   "answer": 0,
+   "why": "Más tierra para cultivar."
+  },
+  {
+   "q": "Population in the year 1300 was around…",
+   "options": [
+    "73 million",
+    "42 million",
+    "35 million",
+    "7 million"
+   ],
+   "answer": 0,
+   "why": "42 millones en el año 1000 → 73 millones en 1300."
+  },
+  {
+   "q": "Which is one of the two main trade routes?",
+   "options": [
+    "The Atlantic and Baltic route",
+    "The Pacific route",
+    "The Amazon route",
+    "The Sahara route"
+   ],
+   "answer": 0,
+   "why": "Mediterranean + Atlantic and Baltic."
+  },
+  {
+   "q": "At trade fairs merchants bought and sold…",
+   "options": [
+    "leather, fur, textiles and spices",
+    "cars and phones",
+    "only bread",
+    "only gold"
+   ],
+   "answer": 0,
+   "why": "Cuero, pieles, telas y especias."
+  },
+  {
+   "q": "More food meant…",
+   "options": [
+    "more children survived and people lived longer",
+    "fewer people",
+    "more invasions",
+    "less trade"
+   ],
+   "answer": 0,
+   "why": "Más comida → más población → más comercio."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Qué es exactamente la rotación trienal (three-field system)?",
+   "a": "Las tierras se dividían en **3 partes**: una con cereal de invierno, otra con cereal de primavera o legumbres, y la tercera **descansando** (en barbecho). Cada año se rotaban. Antes (two-field system) descansaba **la mitad** de la tierra; ahora solo **un tercio**, así se cultivaba más."
+  },
+  {
+   "q": "¿Por qué el molino de agua era mejor que el de viento?",
+   "a": "El agua del río fluye **siempre**, el viento no. Por eso el molino de agua trabajaba más horas y molía mucho más grano: hacía el trabajo de muchas personas."
+  },
+  {
+   "q": "¿Tengo que saberme las rutas en un mapa?",
+   "a": "Con saber sus nombres y la idea basta: la **Mediterranean route** (sur: Italia, España, Constantinopla) y la **Atlantic and Baltic route** (norte: Inglaterra, Flandes, Alemania, el Báltico). En el vídeo las ves dibujadas."
+  }
+ ],
+ "video": {
+  "title": "Prosperity in Europe",
+  "scenes": [
+   {
+    "say": "Welcome to the Middle Ages! From the eleventh to the thirteenth century, Europe had an important revival.",
+    "es": "¡Bienvenida a la Edad Media! Del siglo XI al XIII, Europa vivió una gran recuperación.",
+    "bg": "sky",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "sun",
+      "x": 410,
+      "y": 80,
+      "s": 3,
+      "a": "float",
+      "d": 0
+     },
+     {
+      "k": "sprite",
+      "id": "cloud",
+      "x": 90,
+      "y": 70,
+      "s": 3,
+      "a": "in-l",
+      "d": 0.3
+     },
+     {
+      "k": "sprite",
+      "id": "tree",
+      "x": 60,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 0.4
+     },
+     {
+      "k": "sprite",
+      "id": "house",
+      "x": 380,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 0.6
+     },
+     {
+      "k": "sprite",
+      "id": "peasant",
+      "x": 240,
+      "y": 215,
+      "s": 4,
+      "a": "walk-r",
+      "d": 0.2
+     },
+     {
+      "k": "text",
+      "t": "11th – 13th century",
+      "x": 240,
+      "y": 120,
+      "size": 24,
+      "a": "pop",
+      "d": 1.2,
+      "color": "#8a3b12"
+     }
+    ],
+    "title": "Unit 3 · Prosperity in Europe"
+   },
+   {
+    "say": "There were fewer attacks and invasions. People could work in peace.",
+    "es": "Hubo menos ataques e invasiones. La gente podía trabajar en paz.",
+    "bg": "sky",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "knight",
+      "x": 120,
+      "y": 215,
+      "s": 4,
+      "a": "out-l",
+      "d": 0.8
+     },
+     {
+      "k": "sprite",
+      "id": "peasant",
+      "x": 280,
+      "y": 215,
+      "s": 4,
+      "a": "bob",
+      "d": 0.5
+     },
+     {
+      "k": "sprite",
+      "id": "peasantW",
+      "x": 340,
+      "y": 215,
+      "s": 4,
+      "a": "bob",
+      "d": 0.8
+     },
+     {
+      "k": "bubble",
+      "t": "Peace at last!",
+      "x": 310,
+      "y": 112,
+      "w": 130,
+      "a": "pop",
+      "d": 1.4
+     }
+    ]
+   },
+   {
+    "say": "Peasants used new techniques. The three-field system, and the heavy plough, made farming much faster.",
+    "es": "Los campesinos usaron técnicas nuevas: la rotación trienal y el arado pesado hicieron el trabajo mucho más rápido.",
+    "bg": "field",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"20\" y=\"200\" width=\"140\" height=\"70\" fill=\"#d9b24a\"/><rect x=\"170\" y=\"200\" width=\"140\" height=\"70\" fill=\"#6fa24c\"/><rect x=\"320\" y=\"200\" width=\"140\" height=\"70\" fill=\"#8a6a3a\"/>",
+      "a": "fade",
+      "d": 0.2
+     },
+     {
+      "k": "text",
+      "t": "wheat",
+      "x": 90,
+      "y": 250,
+      "size": 14,
+      "a": "pop",
+      "d": 0.6
+     },
+     {
+      "k": "text",
+      "t": "beans",
+      "x": 240,
+      "y": 250,
+      "size": 14,
+      "a": "pop",
+      "d": 0.9
+     },
+     {
+      "k": "text",
+      "t": "rest",
+      "x": 390,
+      "y": 250,
+      "size": 14,
+      "a": "pop",
+      "d": 1.2
+     },
+     {
+      "k": "sprite",
+      "id": "wheat",
+      "x": 90,
+      "y": 200,
+      "s": 3,
+      "a": "grow",
+      "d": 0.6
+     },
+     {
+      "k": "sprite",
+      "id": "plough",
+      "x": 300,
+      "y": 198,
+      "s": 4,
+      "a": "walk-r",
+      "d": 1.8
+     },
+     {
+      "k": "sprite",
+      "id": "peasant",
+      "x": 360,
+      "y": 198,
+      "s": 4,
+      "a": "walk-r",
+      "d": 1.8
+     },
+     {
+      "k": "text",
+      "t": "three-field system",
+      "x": 240,
+      "y": 70,
+      "size": 20,
+      "a": "in-d",
+      "d": 0.3
+     }
+    ]
+   },
+   {
+    "say": "The water mill replaced the windmill. It did the work of many people!",
+    "es": "El molino de agua sustituyó al de viento. ¡Hacía el trabajo de muchas personas!",
+    "bg": "sky",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"0\" y=\"205\" width=\"480\" height=\"18\" fill=\"#3b78ae\"/><rect x=\"0\" y=\"209\" width=\"40\" height=\"3\" fill=\"#8fc0e8\"/>",
+      "a": "fade",
+      "d": 0
+     },
+     {
+      "k": "sprite",
+      "id": "mill",
+      "x": 240,
+      "y": 210,
+      "s": 6,
+      "a": "pop",
+      "d": 0.3
+     },
+     {
+      "k": "sprite",
+      "id": "peasant",
+      "x": 100,
+      "y": 215,
+      "s": 3,
+      "a": "pop",
+      "d": 1.2
+     },
+     {
+      "k": "sprite",
+      "id": "peasantW",
+      "x": 140,
+      "y": 215,
+      "s": 3,
+      "a": "pop",
+      "d": 1.4
+     },
+     {
+      "k": "sprite",
+      "id": "peasant",
+      "x": 180,
+      "y": 215,
+      "s": 3,
+      "a": "pop",
+      "d": 1.6
+     },
+     {
+      "k": "text",
+      "t": "= ",
+      "x": 205,
+      "y": 170,
+      "size": 26,
+      "a": "pop",
+      "d": 1.9
+     },
+     {
+      "k": "sprite",
+      "id": "bread",
+      "x": 380,
+      "y": 200,
+      "s": 3,
+      "a": "bob",
+      "d": 2.2
+     },
+     {
+      "k": "text",
+      "t": "water mill",
+      "x": 240,
+      "y": 60,
+      "size": 22,
+      "a": "in-d",
+      "d": 0.2
+     }
+    ]
+   },
+   {
+    "say": "People cut down forests to create new land for farming.",
+    "es": "Se talaron bosques para conseguir tierras nuevas de cultivo.",
+    "bg": "sky",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "tree",
+      "x": 90,
+      "y": 215,
+      "s": 5,
+      "a": "fall",
+      "d": 0
+     },
+     {
+      "k": "sprite",
+      "id": "stump",
+      "x": 200,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 0.8
+     },
+     {
+      "k": "sprite",
+      "id": "stump",
+      "x": 280,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 1.1
+     },
+     {
+      "k": "sprite",
+      "id": "peasant",
+      "x": 360,
+      "y": 215,
+      "s": 4,
+      "a": "shake",
+      "d": 0.4
+     },
+     {
+      "k": "sprite",
+      "id": "wheat",
+      "x": 240,
+      "y": 160,
+      "s": 3,
+      "a": "grow",
+      "d": 1.8
+     },
+     {
+      "k": "text",
+      "t": "new land!",
+      "x": 240,
+      "y": 80,
+      "size": 22,
+      "a": "pop",
+      "d": 2.0,
+      "color": "#2e7d32"
+     }
+    ]
+   },
+   {
+    "say": "More food meant more people. Europe grew from forty-two million people in the year one thousand to seventy-three million in thirteen hundred.",
+    "es": "Más comida = más gente. Europa pasó de 42 millones de personas en el año 1000 a 73 millones en el 1300.",
+    "bg": "parchment",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"40\" y=\"40\" width=\"400\" height=\"190\" rx=\"6\" fill=\"#fff8e6\" stroke=\"#2b2118\" stroke-width=\"2\"/>",
+      "a": "fade",
+      "d": 0
+     },
+     {
+      "k": "text",
+      "t": "1000",
+      "x": 140,
+      "y": 200,
+      "size": 16,
+      "a": "pop",
+      "d": 0.3
+     },
+     {
+      "k": "text",
+      "t": "1300",
+      "x": 340,
+      "y": 200,
+      "size": 16,
+      "a": "pop",
+      "d": 2.0
+     },
+     {
+      "k": "sprite",
+      "id": "peasant",
+      "x": 120,
+      "y": 180,
+      "s": 2,
+      "a": "pop",
+      "d": 0.6
+     },
+     {
+      "k": "sprite",
+      "id": "peasantW",
+      "x": 155,
+      "y": 180,
+      "s": 2,
+      "a": "pop",
+      "d": 0.8
+     },
+     {
+      "k": "text",
+      "t": "42 million",
+      "x": 140,
+      "y": 80,
+      "size": 20,
+      "a": "pop",
+      "d": 1.0,
+      "color": "#8a3b12"
+     },
+     {
+      "k": "sprite",
+      "id": "peasant",
+      "x": 290,
+      "y": 180,
+      "s": 2,
+      "a": "pop",
+      "d": 2.2
+     },
+     {
+      "k": "sprite",
+      "id": "peasantW",
+      "x": 320,
+      "y": 180,
+      "s": 2,
+      "a": "pop",
+      "d": 2.3
+     },
+     {
+      "k": "sprite",
+      "id": "merchant",
+      "x": 350,
+      "y": 180,
+      "s": 2,
+      "a": "pop",
+      "d": 2.4
+     },
+     {
+      "k": "sprite",
+      "id": "peasant",
+      "x": 380,
+      "y": 180,
+      "s": 2,
+      "a": "pop",
+      "d": 2.5
+     },
+     {
+      "k": "text",
+      "t": "73 million",
+      "x": 340,
+      "y": 80,
+      "size": 20,
+      "a": "pop",
+      "d": 2.8,
+      "color": "#2e7d32"
+     }
+    ],
+    "title": "More food = more people"
+   },
+   {
+    "say": "More people needed more products, so trade grew. Look at the two great routes: the Mediterranean route, and the Atlantic and Baltic route.",
+    "es": "Más gente necesitaba más productos y el comercio creció. Mira las dos grandes rutas: la mediterránea y la atlántica-báltica.",
+    "bg": "map",
+    "layers": [
+     {
+      "k": "map",
+      "a": "fade",
+      "d": 0,
+      "routes": [
+       {
+        "pts": [
+         "Valencia",
+         "Barcelona",
+         "Marseille",
+         "Genoa",
+         [
+          10.5,
+          41.5
+         ],
+         "Messina",
+         [
+          19,
+          37.6
+         ],
+         [
+          23.5,
+          38.6
+         ],
+         [
+          25.5,
+          40.2
+         ],
+         "Constantinople"
+        ],
+        "color": "#e0473a",
+        "d": 0.8,
+        "dur": 3
+       },
+       {
+        "pts": [
+         "Lisbon",
+         [
+          -10.5,
+          43.5
+         ],
+         [
+          -6,
+          48.3
+         ],
+         [
+          -1.5,
+          50.3
+         ],
+         "London",
+         "Bruges",
+         "Hamburg",
+         "Lubeck",
+         "Danzig",
+         "Riga"
+        ],
+        "color": "#f2c230",
+        "d": 3.5,
+        "dur": 3
+       }
+      ],
+      "pins": [
+       {
+        "at": "Venice",
+        "d": 1.5,
+        "label": "Venice"
+       },
+       {
+        "at": "Genoa",
+        "d": 1.2
+       },
+       {
+        "at": "Barcelona",
+        "d": 1.0,
+        "label": "Barcelona"
+       },
+       {
+        "at": "Bruges",
+        "d": 4.2,
+        "label": "Bruges"
+       },
+       {
+        "at": "Lubeck",
+        "d": 4.8,
+        "label": "Lübeck"
+       },
+       {
+        "at": "Constantinople",
+        "d": 3.0,
+        "label": "Constantinople"
+       }
+      ]
+     },
+     {
+      "k": "text",
+      "t": "Mediterranean route",
+      "x": 120,
+      "y": 262,
+      "size": 13,
+      "a": "pop",
+      "d": 1.0,
+      "color": "#e0473a",
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "t": "Atlantic & Baltic route",
+      "x": 300,
+      "y": 262,
+      "size": 13,
+      "a": "pop",
+      "d": 3.7,
+      "color": "#b88a00",
+      "anchor": "start"
+     }
+    ],
+    "title": "Trade routes",
+    "min": 8
+   },
+   {
+    "say": "Merchants met at trade fairs to buy and sell leather, fur, textiles and spices.",
+    "es": "Los mercaderes se reunían en las ferias para comprar y vender cuero, pieles, telas y especias.",
+    "bg": "town",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "stall",
+      "x": 120,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 0.2
+     },
+     {
+      "k": "sprite",
+      "id": "stall",
+      "x": 360,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 0.4
+     },
+     {
+      "k": "sprite",
+      "id": "merchant",
+      "x": 200,
+      "y": 215,
+      "s": 4,
+      "a": "walk-r",
+      "d": 0.4
+     },
+     {
+      "k": "sprite",
+      "id": "bourgeois",
+      "x": 290,
+      "y": 215,
+      "s": 4,
+      "a": "walk-l",
+      "d": 0.6,
+      "flip": true
+     },
+     {
+      "k": "bubble",
+      "t": "Fine spices!",
+      "x": 120,
+      "y": 80,
+      "w": 110,
+      "a": "pop",
+      "d": 1.6
+     },
+     {
+      "k": "bubble",
+      "t": "Fur and leather!",
+      "x": 360,
+      "y": 80,
+      "w": 130,
+      "a": "pop",
+      "d": 2.4
+     },
+     {
+      "k": "sprite",
+      "id": "coin",
+      "x": 245,
+      "y": 120,
+      "s": 2,
+      "a": "bob",
+      "d": 3.0
+     },
+     {
+      "k": "text",
+      "t": "TRADE FAIR",
+      "x": 240,
+      "y": 50,
+      "size": 22,
+      "a": "in-d",
+      "d": 0
+     }
+    ]
+   },
+   {
+    "say": "Remember: better farming, more food, more people, and more trade. Well done!",
+    "es": "Recuerda: mejor agricultura, más comida, más gente y más comercio. ¡Muy bien!",
+    "bg": "parchment",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"30\" y=\"50\" width=\"420\" height=\"170\" rx=\"6\" fill=\"#fff8e6\" stroke=\"#2b2118\" stroke-width=\"2\"/>",
+      "a": "fade",
+      "d": 0
+     },
+     {
+      "k": "text",
+      "t": "1. better farming",
+      "x": 240,
+      "y": 90,
+      "size": 18,
+      "a": "in-l",
+      "d": 0.3
+     },
+     {
+      "k": "text",
+      "t": "2. more food",
+      "x": 240,
+      "y": 125,
+      "size": 18,
+      "a": "in-l",
+      "d": 1.0
+     },
+     {
+      "k": "text",
+      "t": "3. more people",
+      "x": 240,
+      "y": 160,
+      "size": 18,
+      "a": "in-l",
+      "d": 1.7
+     },
+     {
+      "k": "text",
+      "t": "4. more TRADE",
+      "x": 240,
+      "y": 195,
+      "size": 20,
+      "a": "in-l",
+      "d": 2.4,
+      "color": "#8a3b12"
+     },
+     {
+      "k": "sprite",
+      "id": "crown",
+      "x": 420,
+      "y": 70,
+      "s": 2,
+      "a": "pulse",
+      "d": 3.0
+     }
+    ],
+    "title": "Summary"
+   }
+  ]
+ }
+}

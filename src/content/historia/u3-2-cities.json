@@ -1,0 +1,980 @@
+{
+ "id": "his-u3-2-cities",
+ "subject": "historia",
+ "unit": "Unit 3 · Middle Ages",
+ "order": 32,
+ "title": "The growth of medieval cities",
+ "source": "Libro Y8 B1 · Unit 3 «The High and Late Middle Ages» · 2. The growth of medieval cities (2.1, 2.2)",
+ "intro": "En el siglo XII mucha gente se fue del campo a la **ciudad**. ¿Por qué? ¿Cómo eran esas ciudades? Spoiler: **sucias**. 🐀",
+ "steps": [
+  {
+   "title": "Why did people move to the cities?",
+   "mood": "pensativo",
+   "say": "Son **4 razones**: sobraba gente en el campo, hacía falta trabajo en la ciudad, la ciudad protegía y allí eran más libres.",
+   "body": "In Feudalism most people lived in the **countryside**, protected by their **lord**. But around the **12th century** many people **moved to the cities**. Why?\n- **a.** Thanks to the new **agricultural advances**, not everyone had to work in the fields → they went to the city to work as **artisans** or **merchants**.\n- **b.** **Trade** needed more **craftsmen**, and trade fairs were held in cities (more **customers**).\n- **c.** Cities gave **protection** to merchants and had **weekly markets**.\n- **d.** Many peasants escaped from **serfdom**: in the city they were **freer** (they didn’t depend on the lord).\n> 🇪🇸 _countryside_ = campo · _artisan / craftsman_ = artesano · _serfdom_ = servidumbre · _lord_ = señor"
+  },
+  {
+   "title": "What were medieval cities like?",
+   "mood": "contento",
+   "say": "Imagínate un laberinto de calles estrechas, casas de madera pegadas… y una muralla alrededor.",
+   "body": "- **Narrow streets** without any particular structure.\n- Houses **close together**.\n- Only important buildings (**church**, **town hall**) were made of **stone**.\n- The rest were made of **wood** → **fires** were common and devastating.\n- The **market** was in an **open square**: most daily activity happened there.\n- The **church** = religious centre. The **town hall** = political power. Also: **university**, **hospital**, **guild houses**.\n- Cities were surrounded by **thick walls**.",
+   "svg": "<svg viewBox=\"0 0 540 250\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><rect x=\"20\" y=\"20\" width=\"500\" height=\"215\" rx=\"40\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"6\"/><text x=\"270\" y=\"16\" fill=\"#ffd88a\" font-size=\"13\" text-anchor=\"middle\">thick walls</text><rect x=\"250\" y=\"226\" width=\"40\" height=\"18\" fill=\"#e0587a\"/><text x=\"270\" y=\"248\" fill=\"#e0587a\" font-size=\"11\" text-anchor=\"middle\">gate</text><rect x=\"215\" y=\"95\" width=\"110\" height=\"70\" fill=\"none\" stroke=\"#ffd88a\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"270\" y=\"135\" fill=\"#ffd88a\" font-size=\"14\" text-anchor=\"middle\">market square</text><rect x=\"60\" y=\"60\" width=\"120\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"#9fd8ff\" stroke-width=\"2\"/><text x=\"120.0\" y=\"83.0\" fill=\"#9fd8ff\" font-size=\"15\" text-anchor=\"middle\">church</text><text x=\"120.0\" y=\"99.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">stone</text><rect x=\"360\" y=\"60\" width=\"120\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"#9fd8ff\" stroke-width=\"2\"/><text x=\"420.0\" y=\"83.0\" fill=\"#9fd8ff\" font-size=\"15\" text-anchor=\"middle\">town hall</text><text x=\"420.0\" y=\"99.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">stone</text><rect x=\"60\" y=\"160\" width=\"120\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"120.0\" y=\"183.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">wooden houses</text><text x=\"120.0\" y=\"199.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">fires!</text><rect x=\"360\" y=\"160\" width=\"120\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"420.0\" y=\"183.0\" fill=\"#fbf7ef\" font-size=\"13\" text-anchor=\"middle\">guild houses</text><text x=\"420.0\" y=\"199.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">university…</text></svg>"
+  },
+  {
+   "title": "Dirty and smelly!",
+   "mood": "enojado",
+   "say": "¡Puaj! Basura por la ventana, cerdos por la calle y ratas… Acuérdate de las ratas: saldrán otra vez en la **peste negra**.",
+   "body": "Cities were **unhealthy, dirty and smelly**:\n- There weren’t any **sewage systems** (alcantarillado).\n- People threw their **rubbish out of the windows**, and no one collected it.\n- **Chickens**, **pigs** and **rats** were in the streets.\n- So **illnesses and diseases** spread easily.\n> ⭐ INTERESTING FACT: every city had **gates** that were **closed at night**. No one could go in or out → to prevent **crimes** like burglaries or murders."
+  },
+  {
+   "title": "Who led the cities?",
+   "mood": "guinando",
+   "say": "Es un trato: el rey da libertad a la ciudad y la ciudad apoya al rey. ¡Los dos ganan… y los nobles pierden!",
+   "body": "In the **Early Middle Ages** most land was controlled by **feudal lords** or **monasteries**; the **king had little power**.\nIn the **High Middle Ages** kings became **more powerful**. How? They wanted the **support of the towns**, so they gave **special privileges** to citizens:\n- People in towns were **free from the nobles** → they had to be **loyal to the king**.\n- They could **set their own taxes** and **write their own laws**.\n- They had their own government: the **town council**.\n> 🇪🇸 _privileges_ = privilegios · _town council_ = concejo / ayuntamiento · _loyal_ = leal"
+  },
+  {
+   "title": "Summary",
+   "mood": "riendo",
+   "say": "¡Muy bien! A practicar. Hay uno de escribir: ciudad medieval vs. tu ciudad hoy.",
+   "body": "- 12th century: people moved to cities (**4 reasons**: agriculture, trade, protection, freedom).\n- Cities: narrow streets, wooden houses, stone church and town hall, market square, **walls** and **gates**.\n- Dirty: no sewage, rubbish, animals, rats → **diseases**.\n- Kings gave **privileges** to towns → kings became **more powerful**.\n> 📒 Book activity: compare a **medieval city** and a **city nowadays** (it’s in the exercises)."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "c1",
+   "type": "choice",
+   "level": 1,
+   "prompt": "When did many people start to move from the countryside to the cities?",
+   "options": [
+    "Around the 12th century",
+    "In the 5th century",
+    "In the 20th century",
+    "In the 1st century"
+   ],
+   "answer": 0,
+   "hint": "Mira el inicio del apartado 2.",
+   "solution": "Around the **12th century** (siglo XII)."
+  },
+  {
+   "id": "c2",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Which are **reasons** why people moved to the cities? Classify.",
+   "groups": [
+    {
+     "name": "Reasons (TRUE)",
+     "items": [
+      "Not everyone had to work in the fields",
+      "Trade needed more craftsmen",
+      "Cities gave protection and markets",
+      "To escape from serfdom"
+     ]
+    },
+    {
+     "name": "Not a reason (FALSE)",
+     "items": [
+      "Cities were clean and healthy",
+      "Lords lived in the cities",
+      "There were no walls"
+     ]
+    }
+   ],
+   "hint": "Recuerda las 4 razones a, b, c, d.",
+   "solution": "The 4 real reasons: agriculture, trade, protection/markets, freedom from serfdom."
+  },
+  {
+   "id": "c3",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Complete.",
+   "text": "Only important buildings like the church or the town hall were made of ___. The rest were made of ___, so ___ were common.",
+   "answers": [
+    "stone",
+    "wood",
+    [
+     "fires",
+     "fire"
+    ]
+   ],
+   "hint": "Piedra / madera / incendios.",
+   "solution": "**stone** · **wood** · **fires**"
+  },
+  {
+   "id": "c4",
+   "type": "match",
+   "level": 1,
+   "prompt": "Match each building with its role.",
+   "pairs": [
+    [
+     "Church",
+     "Religious centre"
+    ],
+    [
+     "Town hall",
+     "Political power"
+    ],
+    [
+     "Market square",
+     "Most daily activity"
+    ],
+    [
+     "Walls",
+     "Protection of the city"
+    ]
+   ],
+   "hint": "Religión, política, comercio, defensa.",
+   "solution": "Church → religion · Town hall → politics · Market → daily activity · Walls → protection."
+  },
+  {
+   "id": "c5",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Why did diseases spread easily in medieval cities?",
+   "options": [
+    "There was no sewage system, rubbish was in the streets and there were rats",
+    "Because people washed too much",
+    "Because cities had many hospitals",
+    "Because there were no animals"
+   ],
+   "answer": 0,
+   "hint": "Piensa en lo sucias que estaban.",
+   "solution": "No **sewage**, **rubbish** in the streets, animals and **rats** → diseases."
+  },
+  {
+   "id": "c6",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Why were the city **gates closed at night**?",
+   "options": [
+    "To prevent crimes like burglaries or murders",
+    "To keep the pigs inside",
+    "Because of the cold",
+    "To collect taxes"
+   ],
+   "answer": 0,
+   "hint": "Es el INTERESTING FACT.",
+   "solution": "To prevent **crimes** (burglaries, murders)."
+  },
+  {
+   "id": "c7",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Classify the privileges: did kings give them to the **towns** or not?",
+   "groups": [
+    {
+     "name": "Privileges for towns",
+     "items": [
+      "Free from the nobles",
+      "Set their own taxes",
+      "Write their own laws",
+      "Their own town council"
+     ]
+    },
+    {
+     "name": "Not a privilege",
+     "items": [
+      "Obey the feudal lord",
+      "Pay taxes to the monastery",
+      "Work in the lord’s fields"
+     ]
+    }
+   ],
+   "hint": "Los privilegios daban libertad frente a los nobles.",
+   "solution": "Privileges: free from nobles, own taxes, own laws, town council."
+  },
+  {
+   "id": "c8",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Why did kings give privileges to the towns?",
+   "options": [
+    "They wanted the support of the towns",
+    "They wanted to help the nobles",
+    "The Pope ordered it",
+    "The towns paid nothing"
+   ],
+   "answer": 0,
+   "hint": "Los reyes buscaban aliados frente a los nobles.",
+   "solution": "Kings wanted the **support** of the towns → they became more powerful."
+  },
+  {
+   "id": "c9",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Complete.",
+   "text": "In return for their privileges, people in towns had to be ___ to the king. They had their own government: the town ___.",
+   "answers": [
+    "loyal",
+    "council"
+   ],
+   "hint": "leal / concejo",
+   "solution": "**loyal** · **council**"
+  },
+  {
+   "id": "c10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 8,
+   "prompt": "📒 Book activity. Compare a **medieval city** with a **city nowadays** (your city). Write at least 4 differences in English.",
+   "checklist": [
+    "Streets: narrow and dirty vs. wide and clean",
+    "Houses: wood vs. brick/concrete",
+    "Hygiene: no sewage vs. sewage system and rubbish collection",
+    "Walls and gates closed at night vs. open city",
+    "Government: town council vs. city council (ayuntamiento) — something similar!"
+   ],
+   "model": "In a medieval city the streets were narrow and dirty, but nowadays streets are wide and clean.\nMedieval houses were made of wood and fires were common; today houses are made of brick and concrete.\nIn the Middle Ages there was no sewage system and people threw rubbish out of the window; today we have sewers and rubbish collection.\nMedieval cities had walls and gates closed at night; modern cities are open.\nBoth have a market, a church and a town hall (council).",
+   "hint": "Usa la estructura: \"In a medieval city…, but nowadays…\".",
+   "solution": "Compara con el modelo."
+  }
+ ],
+ "test": [
+  {
+   "q": "Around the 12th century many people…",
+   "options": [
+    "moved to the cities",
+    "moved to the mountains",
+    "became knights",
+    "left Europe"
+   ],
+   "answer": 0,
+   "why": "Del campo a la ciudad."
+  },
+  {
+   "q": "One reason to move to the city was…",
+   "options": [
+    "to escape from serfdom",
+    "to pay more taxes to the lord",
+    "to live in a castle",
+    "to become a monk"
+   ],
+   "answer": 0,
+   "why": "En la ciudad no dependían del señor."
+  },
+  {
+   "q": "Most houses in medieval cities were made of…",
+   "options": [
+    "wood",
+    "stone",
+    "glass",
+    "gold"
+   ],
+   "answer": 0,
+   "why": "Por eso había tantos incendios."
+  },
+  {
+   "q": "Political power in the city was in the…",
+   "options": [
+    "town hall",
+    "church",
+    "market",
+    "walls"
+   ],
+   "answer": 0,
+   "why": "Town hall = ayuntamiento."
+  },
+  {
+   "q": "Medieval cities were…",
+   "options": [
+    "dirty and smelly",
+    "clean and quiet",
+    "very modern",
+    "without people"
+   ],
+   "answer": 0,
+   "why": "Sin alcantarillado y con basura."
+  },
+  {
+   "q": "At night the city gates were…",
+   "options": [
+    "closed",
+    "open all night",
+    "painted",
+    "moved"
+   ],
+   "answer": 0,
+   "why": "Para evitar crímenes."
+  },
+  {
+   "q": "Kings gave privileges to towns because…",
+   "options": [
+    "they wanted the towns’ support",
+    "they hated the towns",
+    "the nobles asked them",
+    "they were poor"
+   ],
+   "answer": 0,
+   "why": "Así ganaban poder frente a los nobles."
+  },
+  {
+   "q": "Which was a privilege of the towns?",
+   "options": [
+    "Writing their own laws",
+    "Obeying the lord",
+    "Working for the monastery",
+    "Not having a council"
+   ],
+   "answer": 0,
+   "why": "Leyes, impuestos y concejo propios."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Qué es la servidumbre (serfdom)?",
+   "a": "Era la situación de los **siervos**: campesinos que dependían de un señor feudal, trabajaban sus tierras y no podían irse libremente. En la ciudad eran **más libres**."
+  },
+  {
+   "q": "¿Es lo mismo artisan, craftsman y merchant?",
+   "a": "**Artisan / craftsman** = artesano, el que **fabrica** cosas con las manos (zapatos, pan, telas). **Merchant** = mercader, el que **compra y vende**."
+  },
+  {
+   "q": "¿Por qué los reyes se hacen más poderosos?",
+   "a": "Porque se alían con las **ciudades**: les dan privilegios (libertad, leyes e impuestos propios) y a cambio las ciudades son **leales al rey**, no a los nobles. Así el rey gana dinero y apoyo."
+  }
+ ],
+ "video": {
+  "title": "Medieval cities",
+  "scenes": [
+   {
+    "say": "In the twelfth century, many peasants left the countryside and walked to the cities.",
+    "es": "En el siglo XII muchos campesinos dejaron el campo y se fueron a las ciudades.",
+    "bg": "sky",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "tree",
+      "x": 50,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 0
+     },
+     {
+      "k": "sprite",
+      "id": "wheat",
+      "x": 110,
+      "y": 215,
+      "s": 3,
+      "a": "pop",
+      "d": 0.2
+     },
+     {
+      "k": "sprite",
+      "id": "gate",
+      "x": 400,
+      "y": 215,
+      "s": 7,
+      "a": "pop",
+      "d": 0.4
+     },
+     {
+      "k": "sprite",
+      "id": "peasant",
+      "x": 220,
+      "y": 215,
+      "s": 4,
+      "a": "walk-r",
+      "d": 0.6
+     },
+     {
+      "k": "sprite",
+      "id": "peasantW",
+      "x": 160,
+      "y": 215,
+      "s": 4,
+      "a": "walk-r",
+      "d": 1.0
+     },
+     {
+      "k": "text",
+      "t": "→ CITY",
+      "x": 330,
+      "y": 90,
+      "size": 22,
+      "a": "pop",
+      "d": 2.4,
+      "color": "#8a3b12"
+     }
+    ],
+    "title": "Unit 3 · Medieval cities"
+   },
+   {
+    "say": "Why? There was more work in the city for artisans and merchants, and in the city they were free from the lord!",
+    "es": "¿Por qué? En la ciudad había trabajo para artesanos y mercaderes, ¡y allí eran libres del señor!",
+    "bg": "town",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "master",
+      "x": 120,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 0.3
+     },
+     {
+      "k": "sprite",
+      "id": "hammer",
+      "x": 170,
+      "y": 190,
+      "s": 2,
+      "a": "sway",
+      "d": 0.6
+     },
+     {
+      "k": "sprite",
+      "id": "merchant",
+      "x": 260,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 1.0
+     },
+     {
+      "k": "sprite",
+      "id": "bag",
+      "x": 305,
+      "y": 190,
+      "s": 2,
+      "a": "bob",
+      "d": 1.2
+     },
+     {
+      "k": "sprite",
+      "id": "noble",
+      "x": 400,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 1.6
+     },
+     {
+      "k": "bubble",
+      "t": "Come back!",
+      "x": 400,
+      "y": 110,
+      "w": 110,
+      "a": "pop",
+      "d": 2.0
+     },
+     {
+      "k": "sprite",
+      "id": "peasant",
+      "x": 340,
+      "y": 215,
+      "s": 4,
+      "a": "out-l",
+      "d": 2.6
+     },
+     {
+      "k": "text",
+      "t": "FREEDOM!",
+      "x": 240,
+      "y": 60,
+      "size": 24,
+      "a": "pop",
+      "d": 3.2,
+      "color": "#2e7d32"
+     }
+    ]
+   },
+   {
+    "say": "Medieval cities had thick walls, narrow streets and houses close together, made of wood.",
+    "es": "Las ciudades medievales tenían murallas gruesas, calles estrechas y casas de madera muy pegadas.",
+    "bg": "sky",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"0\" y=\"120\" width=\"480\" height=\"102\" fill=\"#9a8f80\"/><rect x=\"0\" y=\"112\" width=\"480\" height=\"10\" fill=\"#7d7366\"/><rect x=\"0\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"32\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"64\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"96\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"128\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"160\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"192\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"224\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"256\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"288\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"320\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"352\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"384\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"416\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/><rect x=\"448\" y=\"100\" width=\"16\" height=\"14\" fill=\"#9a8f80\"/>",
+      "a": "in-u",
+      "d": 0
+     },
+     {
+      "k": "sprite",
+      "id": "gate",
+      "x": 240,
+      "y": 222,
+      "s": 6,
+      "a": "pop",
+      "d": 0.8
+     },
+     {
+      "k": "sprite",
+      "id": "house",
+      "x": 90,
+      "y": 112,
+      "s": 3,
+      "a": "in-d",
+      "d": 1.6
+     },
+     {
+      "k": "sprite",
+      "id": "house",
+      "x": 130,
+      "y": 112,
+      "s": 3,
+      "a": "in-d",
+      "d": 1.8
+     },
+     {
+      "k": "sprite",
+      "id": "house",
+      "x": 350,
+      "y": 112,
+      "s": 3,
+      "a": "in-d",
+      "d": 2.0
+     },
+     {
+      "k": "sprite",
+      "id": "house",
+      "x": 390,
+      "y": 112,
+      "s": 3,
+      "a": "in-d",
+      "d": 2.2
+     },
+     {
+      "k": "text",
+      "t": "thick walls",
+      "x": 240,
+      "y": 60,
+      "size": 20,
+      "a": "pop",
+      "d": 1.0
+     }
+    ]
+   },
+   {
+    "say": "Only the church and the town hall were made of stone. Wooden houses burned easily: fires were common!",
+    "es": "Solo la iglesia y el ayuntamiento eran de piedra. Las casas de madera ardían con facilidad: ¡había muchos incendios!",
+    "bg": "town",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "church",
+      "x": 90,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 0.2
+     },
+     {
+      "k": "sprite",
+      "id": "stonehouse",
+      "x": 190,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 0.6
+     },
+     {
+      "k": "text",
+      "t": "stone",
+      "x": 140,
+      "y": 90,
+      "size": 16,
+      "a": "pop",
+      "d": 1.0,
+      "color": "#444"
+     },
+     {
+      "k": "sprite",
+      "id": "house",
+      "x": 320,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 1.4
+     },
+     {
+      "k": "sprite",
+      "id": "house",
+      "x": 410,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 1.6
+     },
+     {
+      "k": "sprite",
+      "id": "fire",
+      "x": 320,
+      "y": 150,
+      "s": 3,
+      "a": "pulse",
+      "d": 2.4
+     },
+     {
+      "k": "sprite",
+      "id": "fire",
+      "x": 410,
+      "y": 150,
+      "s": 3,
+      "a": "pulse",
+      "d": 2.8
+     },
+     {
+      "k": "sprite",
+      "id": "commoner",
+      "x": 260,
+      "y": 215,
+      "s": 3,
+      "a": "shake",
+      "d": 2.8
+     },
+     {
+      "k": "text",
+      "t": "FIRE!",
+      "x": 370,
+      "y": 70,
+      "size": 26,
+      "a": "flash",
+      "d": 2.6,
+      "color": "#c0392b"
+     }
+    ]
+   },
+   {
+    "say": "In the middle there was the market square. Most daily activity happened there.",
+    "es": "En el centro estaba la plaza del mercado. Allí pasaba casi toda la vida diaria.",
+    "bg": "town",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "stall",
+      "x": 110,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 0.2
+     },
+     {
+      "k": "sprite",
+      "id": "stall",
+      "x": 370,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 0.4
+     },
+     {
+      "k": "sprite",
+      "id": "merchant",
+      "x": 180,
+      "y": 215,
+      "s": 4,
+      "a": "bob",
+      "d": 0.8
+     },
+     {
+      "k": "sprite",
+      "id": "peasantW",
+      "x": 240,
+      "y": 215,
+      "s": 4,
+      "a": "walk-l",
+      "d": 1.0,
+      "flip": true
+     },
+     {
+      "k": "sprite",
+      "id": "commoner",
+      "x": 300,
+      "y": 215,
+      "s": 4,
+      "a": "bob",
+      "d": 1.2
+     },
+     {
+      "k": "sprite",
+      "id": "chicken",
+      "x": 60,
+      "y": 215,
+      "s": 2,
+      "a": "walk-r",
+      "d": 1.6
+     },
+     {
+      "k": "text",
+      "t": "market square",
+      "x": 240,
+      "y": 60,
+      "size": 20,
+      "a": "in-d",
+      "d": 0
+     }
+    ]
+   },
+   {
+    "say": "But cities were dirty and smelly! No sewage. People threw rubbish out of the windows. Pigs, chickens and rats were in the streets.",
+    "es": "¡Pero eran sucias y olían fatal! Sin alcantarillado. Tiraban la basura por la ventana. Cerdos, gallinas y ratas por la calle.",
+    "bg": "town",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "house",
+      "x": 330,
+      "y": 160,
+      "s": 6,
+      "a": "pop",
+      "d": 0
+     },
+     {
+      "k": "bubble",
+      "t": "Watch out!",
+      "x": 300,
+      "y": 40,
+      "w": 110,
+      "a": "pop",
+      "d": 0.8
+     },
+     {
+      "k": "svg",
+      "svg": "<g><rect x=\"318\" y=\"100\" width=\"10\" height=\"8\" fill=\"#6b5a2e\"/><rect x=\"330\" y=\"110\" width=\"8\" height=\"6\" fill=\"#4b6b2e\"/></g>",
+      "a": "fall",
+      "d": 1.4
+     },
+     {
+      "k": "sprite",
+      "id": "commoner",
+      "x": 330,
+      "y": 215,
+      "s": 4,
+      "a": "shake",
+      "d": 1.8
+     },
+     {
+      "k": "sprite",
+      "id": "pig",
+      "x": 120,
+      "y": 215,
+      "s": 4,
+      "a": "walk-r",
+      "d": 0.8
+     },
+     {
+      "k": "sprite",
+      "id": "chicken",
+      "x": 200,
+      "y": 215,
+      "s": 3,
+      "a": "walk-l",
+      "d": 1.2,
+      "flip": true
+     },
+     {
+      "k": "sprite",
+      "id": "rat",
+      "x": 60,
+      "y": 215,
+      "s": 2,
+      "a": "walk-r",
+      "d": 2.0
+     },
+     {
+      "k": "sprite",
+      "id": "rat",
+      "x": 260,
+      "y": 215,
+      "s": 2,
+      "a": "walk-l",
+      "d": 2.6
+     },
+     {
+      "k": "text",
+      "t": "YUCK!",
+      "x": 120,
+      "y": 80,
+      "size": 28,
+      "a": "pop",
+      "d": 3.0,
+      "color": "#6b8e23"
+     }
+    ],
+    "title": "Dirty and smelly",
+    "min": 7
+   },
+   {
+    "say": "Every night the gates were closed. No one could go in or out, to stop thieves and murderers.",
+    "es": "Cada noche cerraban las puertas. Nadie entraba ni salía: así evitaban ladrones y asesinos.",
+    "bg": "night",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "gate",
+      "x": 240,
+      "y": 222,
+      "s": 7,
+      "a": "pop",
+      "d": 0
+     },
+     {
+      "k": "sprite",
+      "id": "soldierEN",
+      "x": 150,
+      "y": 222,
+      "s": 4,
+      "a": "pop",
+      "d": 0.6
+     },
+     {
+      "k": "bubble",
+      "t": "Gates closed!",
+      "x": 150,
+      "y": 100,
+      "w": 120,
+      "a": "pop",
+      "d": 1.0
+     },
+     {
+      "k": "sprite",
+      "id": "beggar",
+      "x": 400,
+      "y": 222,
+      "s": 4,
+      "a": "walk-l",
+      "d": 1.6,
+      "flip": true
+     },
+     {
+      "k": "text",
+      "t": "✕",
+      "x": 330,
+      "y": 150,
+      "size": 40,
+      "a": "pop",
+      "d": 3.2,
+      "color": "#c0392b"
+     }
+    ],
+    "title": "At night"
+   },
+   {
+    "say": "Kings wanted the support of the towns. So they gave them privileges: freedom from the nobles, their own laws, taxes and town council.",
+    "es": "Los reyes querían el apoyo de las ciudades. Les dieron privilegios: libres de los nobles, sus propias leyes, impuestos y concejo.",
+    "bg": "town",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "king",
+      "x": 110,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 0.2
+     },
+     {
+      "k": "sprite",
+      "id": "scroll",
+      "x": 190,
+      "y": 170,
+      "s": 3,
+      "a": "pulse",
+      "d": 1.0
+     },
+     {
+      "k": "sprite",
+      "id": "bourgeois",
+      "x": 280,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 1.4
+     },
+     {
+      "k": "sprite",
+      "id": "merchant",
+      "x": 330,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 1.6
+     },
+     {
+      "k": "bubble",
+      "t": "Long live the king!",
+      "x": 305,
+      "y": 105,
+      "w": 150,
+      "a": "pop",
+      "d": 2.4
+     },
+     {
+      "k": "sprite",
+      "id": "noble",
+      "x": 430,
+      "y": 215,
+      "s": 4,
+      "a": "out-r",
+      "d": 3.4
+     },
+     {
+      "k": "text",
+      "t": "PRIVILEGES",
+      "x": 240,
+      "y": 50,
+      "size": 22,
+      "a": "in-d",
+      "d": 0.6,
+      "color": "#8a3b12"
+     }
+    ],
+    "title": "Who led the cities?",
+    "min": 8
+   },
+   {
+    "say": "Remember: people moved to the cities, which were walled, crowded and dirty, and kings became more powerful.",
+    "es": "Recuerda: la gente se fue a las ciudades (amuralladas, abarrotadas y sucias) y los reyes ganaron poder.",
+    "bg": "parchment",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"30\" y=\"50\" width=\"420\" height=\"170\" rx=\"6\" fill=\"#fff8e6\" stroke=\"#2b2118\" stroke-width=\"2\"/>",
+      "a": "fade",
+      "d": 0
+     },
+     {
+      "k": "text",
+      "t": "1. people moved to cities",
+      "x": 240,
+      "y": 95,
+      "size": 17,
+      "a": "in-l",
+      "d": 0.3
+     },
+     {
+      "k": "text",
+      "t": "2. walls, wood, market",
+      "x": 240,
+      "y": 130,
+      "size": 17,
+      "a": "in-l",
+      "d": 1.0
+     },
+     {
+      "k": "text",
+      "t": "3. dirty → diseases",
+      "x": 240,
+      "y": 165,
+      "size": 17,
+      "a": "in-l",
+      "d": 1.7
+     },
+     {
+      "k": "text",
+      "t": "4. stronger kings",
+      "x": 240,
+      "y": 200,
+      "size": 19,
+      "a": "in-l",
+      "d": 2.4,
+      "color": "#8a3b12"
+     }
+    ],
+    "title": "Summary"
+   }
+  ]
+ }
+}

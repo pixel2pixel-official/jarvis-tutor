@@ -1,0 +1,881 @@
+{
+ "id": "his-u3-5-culture",
+ "subject": "historia",
+ "unit": "Unit 3 · Middle Ages",
+ "order": 35,
+ "title": "Culture and Art: universities and Gothic",
+ "source": "Libro Y8 B1 · Unit 3 «The High and Late Middle Ages» · 4. Culture and Art (4.1 universities, 4.2 Gothic art)",
+ "intro": "Último apartado y el más bonito: nacen las **universidades** y llega el arte **gótico**: catedrales altísimas llenas de luz y gárgolas. 🏰✨",
+ "steps": [
+  {
+   "title": "Learning before the universities",
+   "mood": "pensativo",
+   "say": "Antes solo estudiaban monjes y nobles. ¡En la Plena Edad Media se abre la puerta a más gente!",
+   "body": "After the **fall of the Western Roman Empire**, Europe had anarchy and crisis: **little need for learning**; many books were **lost**.\nThe only centres of learning were:\n- **Cathedral schools**, run by the **Church** in monasteries.\n- **Palace schools**, for the **sons of the ruling class**.\n\nIn the **High Middle Ages** education opened up to **many more people**, not only nobles and clergy."
+  },
+  {
+   "title": "Why were more schools needed?",
+   "mood": "sorprendido",
+   "say": "Universidad viene de _universitas_: ¡un gremio de estudiantes y profesores!",
+   "body": "- **New contacts → new knowledge**: the **Crusades** (11th c.) opened contact with the **East** and the **Byzantine Empire**; also contact with **Spain** and its **Islamic scholars**.\n- **Trade and administration** needed people who could **read, write and count** (literate and numerate).\n- **Political and economic stability** gave safety.\n- **More population** and more **secular** (non-religious) students → more and bigger schools.\n- More **travelling** → international scholars.\n> ⭐ **Universitas** is a Latin word for a **corporation or guild**: students and teachers organized themselves (like craftsmen) for **protection and rights**."
+  },
+  {
+   "title": "The first universities",
+   "mood": "contento",
+   "say": "¡Salamanca está en la lista! Y ojo: Bolonia **1088**, la más antigua del mundo.",
+   "body": "- **Salerno** (Italy): famous **medical school** in the 9th century.\n- **Bologna** (Italy), since **1088**: the **oldest university in the world**.\n- Then **Paris**, **Oxford**, **Salamanca** and **Cambridge**.\n- By **1500** there were **62** universities in Europe.\n> ⭐ They taught the **seven liberal arts**: **grammar, astronomy, rhetoric (speech), logic, arithmetic, geometry and music**. All classes were in **Latin**. **Girls were not allowed**; some rich girls had tutors at home and some nuns learned in convents."
+  },
+  {
+   "title": "Gothic cathedrals",
+   "mood": "decidido",
+   "say": "Arco apuntado + arbotante = paredes finas, ¡y ventanas enormes de colores!",
+   "body": "Gothic art developed out of **Romanesque** art. Rich cities wanted **bigger, better cathedrals**, but Romanesque churches were **dark, cold and damp** (thick walls, few windows).\nTwo innovations solved the problem of the **weight of the roof**:\n- the **pointed arch**\n- the **flying buttress**\nThey carried the weight **down to the ground** without thick walls → **thinner walls** with **large stained glass windows**.\n> Pointed arches, tall narrow columns and high roofs made people **look up to Heaven**; the coloured light showed the **glory of God**.\n> 🇪🇸 _pointed arch_ = arco apuntado · _flying buttress_ = arbotante · _stained glass_ = vidriera",
+   "svg": "<svg viewBox=\"0 0 540 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><text x=\"135\" y=\"20\" fill=\"#ffd88a\" font-size=\"14\" text-anchor=\"middle\">ROMANESQUE</text><rect x=\"60\" y=\"80\" width=\"30\" height=\"130\" fill=\"#9a8f80\"/><rect x=\"180\" y=\"80\" width=\"30\" height=\"130\" fill=\"#9a8f80\"/><path d=\"M90 120 A45 45 0 0 1 180 120 L180 80 L90 80 Z\" fill=\"#9a8f80\"/><path d=\"M90 210 L90 120 A45 45 0 0 1 180 120 L180 210\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"135\" y=\"200\" fill=\"#fbf7ef\" font-size=\"11\" text-anchor=\"middle\">round arch</text><text x=\"135\" y=\"60\" fill=\"#fbf7ef\" font-size=\"11\" text-anchor=\"middle\">thick walls · dark</text><text x=\"405\" y=\"20\" fill=\"#ffd88a\" font-size=\"14\" text-anchor=\"middle\">GOTHIC</text><rect x=\"360\" y=\"50\" width=\"12\" height=\"160\" fill=\"#c9c0ad\"/><rect x=\"438\" y=\"50\" width=\"12\" height=\"160\" fill=\"#c9c0ad\"/><path d=\"M372 120 Q372 60 405 40 Q438 60 438 120\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><rect x=\"384\" y=\"95\" width=\"42\" height=\"80\" fill=\"#3b78ae\"/><rect x=\"384\" y=\"95\" width=\"21\" height=\"40\" fill=\"#c0392b\"/><rect x=\"405\" y=\"135\" width=\"21\" height=\"40\" fill=\"#f2c230\"/><path d=\"M450 100 L500 150 L500 210\" fill=\"none\" stroke=\"#e0587a\" stroke-width=\"3\"/><text x=\"500\" y=\"95\" fill=\"#e0587a\" font-size=\"11\" text-anchor=\"middle\">flying buttress</text><text x=\"405\" y=\"200\" fill=\"#fbf7ef\" font-size=\"11\" text-anchor=\"middle\">pointed arch · light</text></svg>"
+  },
+  {
+   "title": "Gothic sculpture and gargoyles",
+   "mood": "riendo",
+   "say": "Las gárgolas eran ¡canalones para la lluvia con cara de monstruo! 😱",
+   "body": "- Sculpture decorated mainly the **exteriors** of cathedrals: **saints** and the **Holy Family**.\n- Later (12th–13th c.) the style became more **relaxed and naturalistic**.\n- The **Virgin Mary and the Christ child** show natural poses and **tenderness**.\n> ⭐ **Gargoyles**: **rain spouts** to drain water from the roof, shaped like **frightening monsters**. They also reminded peasants to seek the **safety of the Church**.\n> Examples: **Notre Dame** (Paris), **Reims** cathedral."
+  },
+  {
+   "title": "Gothic painting and Giotto",
+   "mood": "guinando",
+   "say": "Giotto es el puente hacia el Renacimiento. Y \"gótico\" ¡empezó siendo un insulto!",
+   "body": "- **Stained glass windows** replaced **frescos** in cathedrals.\n- **Retables**: decorated panels **behind the altar**.\n- **Illuminated manuscripts**; prayer books called **books of hours** were very popular.\n- Late Gothic: more **realism** – brighter colours, **light and shadow**, **perspective** and proportion.\n\n**Giotto** (Florence, Italy): natural paintings full of **emotion**; the **first to use perspective** to give depth → a **bridge** to the **Renaissance**.\n> ⭐ The name **\"Gothic\"** was an **insult** from the Renaissance, after the **Goths**, a \"barbaric\" tribe. At the time it was called \"the French style\" or \"the modern style\"."
+  },
+  {
+   "title": "Characteristics of Gothic art",
+   "mood": "contento",
+   "say": "Estas 7 características son pregunta de examen seguro. ¡Repásalas con el vídeo!",
+   "body": "- **Cathedrals** were the most important art form.\n- **Pointed arches** and **flying buttresses** → taller buildings.\n- Height and grandeur → eyes and thoughts **up to God**.\n- Large **stained glass** windows → **colour and light**.\n- **Decorative and ornate**.\n- **Religion** = dominant theme.\n- **Realism** grew in the **Late Gothic**, especially in painting.\n> 📒 Book activity: a **Venn diagram** Romanesque vs Gothic (in the exercises)."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Before the universities, where could people study?",
+   "options": [
+    "In cathedral schools and palace schools",
+    "In public high schools",
+    "At the guild houses only",
+    "Nowhere"
+   ],
+   "answer": 0,
+   "hint": "Escuelas de la Iglesia y de palacio.",
+   "solution": "**Cathedral schools** (Church) and **palace schools** (sons of rulers)."
+  },
+  {
+   "id": "a2",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Which are reasons why more schools were needed?",
+   "groups": [
+    {
+     "name": "Reasons",
+     "items": [
+      "Contact with the East through the Crusades",
+      "Islamic scholars in Spain",
+      "Trade needed literate and numerate people",
+      "More population and more travelling"
+     ]
+    },
+    {
+     "name": "Not reasons",
+     "items": [
+      "The Black Death",
+      "Fewer people in the cities",
+      "Kings banned books"
+     ]
+    }
+   ],
+   "hint": "Contactos, comercio, estabilidad, población, viajes.",
+   "solution": "Crusades, Islamic scholars, trade/administration, stability, population, travelling."
+  },
+  {
+   "id": "a3",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Complete.",
+   "text": "Universitas is a Latin word for a corporation or ___. The oldest university in the world is ___ (since 1088). By 1500 there were ___ universities in Europe.",
+   "answers": [
+    [
+     "guild",
+     "corporation"
+    ],
+    [
+     "Bologna",
+     "Bolonia"
+    ],
+    "62"
+   ],
+   "hint": "Gremio, Bolonia, 62.",
+   "solution": "**guild** · **Bologna** · **62**"
+  },
+  {
+   "id": "a4",
+   "type": "match",
+   "level": 1,
+   "prompt": "Match each university with its fact.",
+   "pairs": [
+    [
+     "Salerno",
+     "Famous medical school (9th century)"
+    ],
+    [
+     "Bologna",
+     "The oldest, since 1088"
+    ],
+    [
+     "Salamanca",
+     "A Spanish university of the Middle Ages"
+    ]
+   ],
+   "hint": "Medicina, la más antigua, España.",
+   "solution": "Salerno → medicine · Bologna → 1088 · Salamanca → Spain."
+  },
+  {
+   "id": "a5",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Which subjects were among the **seven liberal arts**?",
+   "groups": [
+    {
+     "name": "Liberal arts",
+     "items": [
+      "Grammar",
+      "Astronomy",
+      "Rhetoric",
+      "Logic",
+      "Arithmetic",
+      "Geometry",
+      "Music"
+     ]
+    },
+    {
+     "name": "Not liberal arts",
+     "items": [
+      "Computer science",
+      "Physical education",
+      "English"
+     ]
+    }
+   ],
+   "hint": "Son 7.",
+   "solution": "Grammar, astronomy, rhetoric, logic, arithmetic, geometry, music. Classes were in **Latin**."
+  },
+  {
+   "id": "a6",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Romanesque or Gothic?",
+   "groups": [
+    {
+     "name": "Romanesque",
+     "items": [
+      "Round arch",
+      "Thick walls",
+      "Few small windows",
+      "Dark, cold and damp"
+     ]
+    },
+    {
+     "name": "Gothic",
+     "items": [
+      "Pointed arch",
+      "Flying buttress",
+      "Large stained glass windows",
+      "Gargoyles"
+     ]
+    }
+   ],
+   "hint": "Gótico = alto, fino y con luz.",
+   "solution": "Romanesque: round arch, thick walls, dark. Gothic: pointed arch, flying buttress, stained glass, gargoyles."
+  },
+  {
+   "id": "a7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "What did the **pointed arch** and the **flying buttress** do?",
+   "options": [
+    "They took the weight of the roof down to the ground",
+    "They made the walls thicker",
+    "They made the church darker",
+    "They drained the rain"
+   ],
+   "answer": 0,
+   "hint": "Redistribuían el peso.",
+   "solution": "They **redistributed the weight** of the roof to the ground → thinner walls, big windows."
+  },
+  {
+   "id": "a8",
+   "type": "choice",
+   "level": 1,
+   "prompt": "What were **gargoyles** for?",
+   "options": [
+    "To drain rain water from the roof (and scare people)",
+    "To hold the bells",
+    "To light the church",
+    "To sit on"
+   ],
+   "answer": 0,
+   "hint": "Tienen que ver con la lluvia.",
+   "solution": "They were **rain spouts** shaped like monsters."
+  },
+  {
+   "id": "a9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Why is **Giotto** important?",
+   "options": [
+    "He was the first to use perspective; a bridge to the Renaissance",
+    "He built Notre Dame",
+    "He founded the University of Bologna",
+    "He invented stained glass"
+   ],
+   "answer": 0,
+   "hint": "Profundidad en la pintura.",
+   "solution": "Giotto (Florence) was the **first to use perspective** → bridge to the **Renaissance**."
+  },
+  {
+   "id": "a10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 10,
+   "prompt": "📒 Book activity: **Venn diagram Romanesque vs Gothic**. Draw two circles. Write the features of each style and, in the middle, what they have in common. Then draw the most important elements (arches, windows…).",
+   "checklist": [
+    "Romanesque: round arch, thick walls, small windows, dark",
+    "Gothic: pointed arch, flying buttress, thin walls, big stained glass, tall, light, gargoyles",
+    "Both: religious art, churches/cathedrals, sculpture of saints",
+    "A drawing of a round arch and a pointed arch"
+   ],
+   "model": "ROMANESQUE: round arches, thick walls, few small windows, dark, cold and damp churches, low and heavy.\nGOTHIC: pointed arches, flying buttresses, thin walls, large stained glass windows, very tall, full of light and colour, gargoyles, more natural sculpture, realism in late painting.\nBOTH: religion is the main theme, churches are the main buildings, sculptures of saints and the Holy Family.",
+   "hint": "En el centro: religión, iglesias y esculturas de santos.",
+   "solution": "Compara con el modelo."
+  }
+ ],
+ "test": [
+  {
+   "q": "Which is the oldest university in the world?",
+   "options": [
+    "Bologna",
+    "Oxford",
+    "Salamanca",
+    "Cambridge"
+   ],
+   "answer": 0,
+   "why": "Bolonia, desde 1088."
+  },
+  {
+   "q": "Universitas means…",
+   "options": [
+    "a corporation or guild",
+    "a library",
+    "a church",
+    "a book"
+   ],
+   "answer": 0,
+   "why": "Un gremio de estudiantes y profesores."
+  },
+  {
+   "q": "University classes were taught in…",
+   "options": [
+    "Latin",
+    "English",
+    "Arabic",
+    "French"
+   ],
+   "answer": 0,
+   "why": "Todo en latín."
+  },
+  {
+   "q": "Which is NOT one of the seven liberal arts?",
+   "options": [
+    "Biology",
+    "Grammar",
+    "Music",
+    "Geometry"
+   ],
+   "answer": 0,
+   "why": "Las 7: grammar, astronomy, rhetoric, logic, arithmetic, geometry, music."
+  },
+  {
+   "q": "Gothic art developed out of…",
+   "options": [
+    "Romanesque art",
+    "Renaissance art",
+    "Roman roads",
+    "Islamic art"
+   ],
+   "answer": 0,
+   "why": "Del románico."
+  },
+  {
+   "q": "Thanks to the flying buttress, Gothic cathedrals had…",
+   "options": [
+    "thinner walls and large windows",
+    "thicker walls",
+    "no windows",
+    "no roof"
+   ],
+   "answer": 0,
+   "why": "El peso baja por los arbotantes."
+  },
+  {
+   "q": "Gargoyles were…",
+   "options": [
+    "rain spouts shaped like monsters",
+    "paintings behind the altar",
+    "prayer books",
+    "stained glass windows"
+   ],
+   "answer": 0,
+   "why": "Desagües con forma de monstruo."
+  },
+  {
+   "q": "The name \"Gothic\" was first…",
+   "options": [
+    "an insult from the Renaissance",
+    "the name of a king",
+    "a city in France",
+    "a guild"
+   ],
+   "answer": 0,
+   "why": "Por los godos, \"bárbaros\"."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Qué diferencia hay entre arco de medio punto y arco apuntado?",
+   "a": "El de **medio punto** (románico) es un semicírculo, redondo. El **apuntado** (gótico) termina en **pico**, como dos curvas que se juntan arriba. El apuntado empuja el peso más hacia abajo y permite edificios más altos."
+  },
+  {
+   "q": "¿Qué es un arbotante (flying buttress)?",
+   "a": "Un **arco exterior** que va desde la pared de la catedral hasta un pilar de fuera. \"Sujeta\" la pared desde fuera y lleva el peso del techo al suelo. Por eso las paredes podían ser finas y tener vidrieras enormes."
+  },
+  {
+   "q": "¿Qué es un retablo (retable)?",
+   "a": "Un gran panel decorado, con pinturas o esculturas, colocado **detrás del altar**. En muchas iglesias españolas los verás enormes y dorados."
+  }
+ ],
+ "video": {
+  "title": "Universities and Gothic art",
+  "scenes": [
+   {
+    "say": "In the High Middle Ages, education opened up to more people. The first universities were born!",
+    "es": "En la Plena Edad Media la educación se abrió a más gente. ¡Nacieron las primeras universidades!",
+    "bg": "sky",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "university",
+      "x": 240,
+      "y": 215,
+      "s": 8,
+      "a": "pop",
+      "d": 0.2
+     },
+     {
+      "k": "sprite",
+      "id": "student",
+      "x": 110,
+      "y": 215,
+      "s": 4,
+      "a": "walk-r",
+      "d": 0.6
+     },
+     {
+      "k": "sprite",
+      "id": "student",
+      "x": 380,
+      "y": 215,
+      "s": 4,
+      "a": "walk-l",
+      "d": 0.8,
+      "flip": true
+     },
+     {
+      "k": "sprite",
+      "id": "book",
+      "x": 240,
+      "y": 60,
+      "s": 2,
+      "a": "float",
+      "d": 1.8
+     }
+    ],
+    "title": "Unit 3 · Culture and Art"
+   },
+   {
+    "say": "New knowledge came from the East, thanks to the Crusades, and from the Islamic scholars in Spain. Trade needed people who could read, write and count.",
+    "es": "Llegó saber nuevo de Oriente gracias a las Cruzadas, y de los sabios musulmanes de Hispania. El comercio necesitaba gente que supiera leer, escribir y contar.",
+    "bg": "map",
+    "layers": [
+     {
+      "k": "map",
+      "a": "fade",
+      "d": 0,
+      "routes": [
+       {
+        "pts": [
+         "Constantinople",
+         "Venice",
+         "Bologna",
+         "Paris"
+        ],
+        "color": "#f2c230",
+        "d": 0.6,
+        "dur": 2.5
+       },
+       {
+        "pts": [
+         "Seville",
+         "Salamanca",
+         "Paris"
+        ],
+        "color": "#25a58a",
+        "d": 2.4,
+        "dur": 2
+       }
+      ],
+      "pins": [
+       {
+        "at": "Constantinople",
+        "d": 0.4,
+        "label": "East"
+       },
+       {
+        "at": "Seville",
+        "d": 2.2,
+        "label": "Islamic Spain"
+       },
+       {
+        "at": "Paris",
+        "d": 4.0,
+        "label": "Paris"
+       }
+      ]
+     }
+    ],
+    "title": "Why more schools?",
+    "min": 8
+   },
+   {
+    "say": "Universitas means guild. Students and teachers joined together, just like craftsmen. All classes were in Latin, and girls were not allowed.",
+    "es": "Universitas significa gremio. Estudiantes y profesores se unieron como los artesanos. Las clases eran en latín y las chicas no podían ir.",
+    "bg": "stone",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "professor",
+      "x": 120,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 0.2
+     },
+     {
+      "k": "bubble",
+      "t": "Lectio prima!",
+      "x": 120,
+      "y": 85,
+      "w": 120,
+      "a": "pop",
+      "d": 0.8
+     },
+     {
+      "k": "sprite",
+      "id": "student",
+      "x": 260,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 1.2
+     },
+     {
+      "k": "sprite",
+      "id": "student",
+      "x": 320,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 1.4
+     },
+     {
+      "k": "sprite",
+      "id": "student",
+      "x": 380,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 1.6
+     },
+     {
+      "k": "text",
+      "t": "universitas = guild",
+      "x": 300,
+      "y": 60,
+      "size": 18,
+      "a": "pop",
+      "d": 2.2,
+      "color": "#8a3b12"
+     }
+    ]
+   },
+   {
+    "say": "The first universities: Salerno, famous for medicine, and Bologna, since ten eighty-eight, the oldest in the world. Then Paris, Oxford, Salamanca and Cambridge.",
+    "es": "Las primeras: Salerno, famosa por la medicina, y Bolonia, desde 1088, la más antigua del mundo. Después París, Oxford, Salamanca y Cambridge.",
+    "bg": "map",
+    "layers": [
+     {
+      "k": "map",
+      "a": "fade",
+      "d": 0,
+      "pins": [
+       {
+        "at": "Salerno",
+        "d": 0.5,
+        "label": "Salerno",
+        "color": "#25a58a"
+       },
+       {
+        "at": "Bologna",
+        "d": 1.6,
+        "label": "Bologna 1088",
+        "color": "#f2c230"
+       },
+       {
+        "at": "Paris",
+        "d": 3.0,
+        "label": "Paris"
+       },
+       {
+        "at": "Oxford",
+        "d": 3.6
+       },
+       {
+        "at": "Salamanca",
+        "d": 4.2,
+        "label": "Salamanca"
+       },
+       {
+        "at": "Cambridge",
+        "d": 4.0,
+        "label": "Oxford · Cambridge"
+       }
+      ]
+     }
+    ],
+    "title": "The first universities",
+    "min": 9
+   },
+   {
+    "say": "Romanesque churches had thick walls and few windows. They were dark, cold and damp.",
+    "es": "Las iglesias románicas tenían muros gruesos y pocas ventanas. Eran oscuras, frías y húmedas.",
+    "bg": "dark",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "romanesque",
+      "x": 240,
+      "y": 222,
+      "s": 8,
+      "a": "pop",
+      "d": 0.2
+     },
+     {
+      "k": "sprite",
+      "id": "monk",
+      "x": 80,
+      "y": 222,
+      "s": 4,
+      "a": "shake",
+      "d": 1.4
+     },
+     {
+      "k": "text",
+      "t": "brrr...",
+      "x": 80,
+      "y": 120,
+      "size": 16,
+      "a": "pop",
+      "d": 1.8
+     },
+     {
+      "k": "text",
+      "t": "dark · cold · damp",
+      "x": 240,
+      "y": 50,
+      "size": 18,
+      "a": "pop",
+      "d": 2.4,
+      "color": "#f4f1ea"
+     }
+    ],
+    "title": "Romanesque"
+   },
+   {
+    "say": "Gothic builders used the pointed arch and the flying buttress. The walls could be thin, with huge stained glass windows full of light!",
+    "es": "Los constructores góticos usaron el arco apuntado y el arbotante. ¡Los muros podían ser finos, con enormes vidrieras llenas de luz!",
+    "bg": "sky",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "gothic",
+      "x": 240,
+      "y": 222,
+      "s": 9,
+      "a": "grow",
+      "d": 0.2,
+      "dur": 1.6
+     },
+     {
+      "k": "svg",
+      "svg": "<g opacity=\".35\"><path d=\"M240 0 L170 222 L310 222 Z\" fill=\"#fff3b0\"/></g>",
+      "a": "pulse",
+      "d": 2.0
+     },
+     {
+      "k": "text",
+      "t": "pointed arch",
+      "x": 90,
+      "y": 90,
+      "size": 15,
+      "a": "pop",
+      "d": 2.4
+     },
+     {
+      "k": "text",
+      "t": "flying buttress",
+      "x": 400,
+      "y": 160,
+      "size": 15,
+      "a": "pop",
+      "d": 3.2,
+      "color": "#c0392b"
+     },
+     {
+      "k": "sprite",
+      "id": "peasantW",
+      "x": 420,
+      "y": 222,
+      "s": 3,
+      "a": "pop",
+      "d": 3.8
+     },
+     {
+      "k": "bubble",
+      "t": "Wow!",
+      "x": 420,
+      "y": 120,
+      "w": 60,
+      "a": "pop",
+      "d": 4.2
+     }
+    ],
+    "title": "Gothic cathedrals",
+    "min": 8
+   },
+   {
+    "say": "Everything pointed up to Heaven. And on the roof: gargoyles! Monster rain spouts that drained the water.",
+    "es": "Todo apuntaba hacia el cielo. Y en el tejado: ¡gárgolas! Desagües con forma de monstruo que echaban el agua.",
+    "bg": "sky",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"0\" y=\"120\" width=\"300\" height=\"150\" fill=\"#b8ad97\"/><rect x=\"0\" y=\"112\" width=\"300\" height=\"10\" fill=\"#9a8f80\"/>",
+      "a": "fade",
+      "d": 0
+     },
+     {
+      "k": "sprite",
+      "id": "gargoyle",
+      "x": 300,
+      "y": 150,
+      "s": 6,
+      "a": "pop",
+      "d": 0.8,
+      "flip": true
+     },
+     {
+      "k": "svg",
+      "svg": "<rect x=\"350\" y=\"140\" width=\"5\" height=\"7\" fill=\"#3b78ae\"/><rect x=\"356\" y=\"149\" width=\"5\" height=\"7\" fill=\"#3b78ae\"/><rect x=\"362\" y=\"158\" width=\"5\" height=\"7\" fill=\"#3b78ae\"/><rect x=\"368\" y=\"167\" width=\"5\" height=\"7\" fill=\"#3b78ae\"/><rect x=\"374\" y=\"176\" width=\"5\" height=\"7\" fill=\"#3b78ae\"/><rect x=\"380\" y=\"185\" width=\"5\" height=\"7\" fill=\"#3b78ae\"/><rect x=\"386\" y=\"194\" width=\"5\" height=\"7\" fill=\"#3b78ae\"/><rect x=\"392\" y=\"203\" width=\"5\" height=\"7\" fill=\"#3b78ae\"/><rect x=\"398\" y=\"212\" width=\"5\" height=\"7\" fill=\"#3b78ae\"/>",
+      "a": "flash",
+      "d": 1.8
+     },
+     {
+      "k": "sprite",
+      "id": "cloud",
+      "x": 150,
+      "y": 105,
+      "s": 4,
+      "a": "float",
+      "d": 0.4
+     },
+     {
+      "k": "text",
+      "t": "GARGOYLE",
+      "x": 380,
+      "y": 60,
+      "size": 20,
+      "a": "pop",
+      "d": 2.4,
+      "color": "#6b1d1d"
+     }
+    ],
+    "title": "Gargoyles",
+    "min": 7
+   },
+   {
+    "say": "Gothic painting became more real. Giotto, from Florence, was the first to use perspective. He was a bridge to the Renaissance.",
+    "es": "La pintura gótica se hizo más realista. Giotto, de Florencia, fue el primero en usar la perspectiva: un puente hacia el Renacimiento.",
+    "bg": "stone",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"150\" y=\"40\" width=\"180\" height=\"160\" rx=\"6\" fill=\"#f6ecd2\" stroke=\"#8a6a3a\" stroke-width=\"2\"/><path d=\"M150 200 L240 110 L330 200\" fill=\"none\" stroke=\"#b0894a\" stroke-width=\"2\"/><path d=\"M190 200 L240 110 L290 200\" fill=\"none\" stroke=\"#b0894a\" stroke-width=\"1\"/><circle cx=\"240\" cy=\"110\" r=\"4\" fill=\"#c0392b\"/>",
+      "a": "pop",
+      "d": 0.3
+     },
+     {
+      "k": "sprite",
+      "id": "master",
+      "x": 80,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 1.0
+     },
+     {
+      "k": "bubble",
+      "t": "Perspective!",
+      "x": 80,
+      "y": 95,
+      "w": 110,
+      "a": "pop",
+      "d": 1.8
+     },
+     {
+      "k": "sprite",
+      "id": "window",
+      "x": 400,
+      "y": 160,
+      "s": 4,
+      "a": "pop",
+      "d": 2.6
+     },
+     {
+      "k": "text",
+      "t": "Giotto · Florence",
+      "x": 240,
+      "y": 235,
+      "size": 16,
+      "a": "pop",
+      "d": 2.2,
+      "color": "#8a3b12"
+     }
+    ],
+    "title": "Gothic painting",
+    "min": 8
+   },
+   {
+    "say": "Fun fact: \"Gothic\" was an insult! Renaissance people named it after the Goths, a barbarian tribe.",
+    "es": "Curiosidad: ¡\"gótico\" era un insulto! En el Renacimiento lo llamaron así por los godos, un pueblo \"bárbaro\".",
+    "bg": "sky",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "gothic",
+      "x": 150,
+      "y": 215,
+      "s": 6,
+      "a": "pop",
+      "d": 0
+     },
+     {
+      "k": "sprite",
+      "id": "professor",
+      "x": 340,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 0.8
+     },
+     {
+      "k": "bubble",
+      "t": "So barbaric! Gothic!",
+      "x": 340,
+      "y": 95,
+      "w": 160,
+      "a": "pop",
+      "d": 1.4
+     },
+     {
+      "k": "text",
+      "t": "Goths = barbarians",
+      "x": 240,
+      "y": 50,
+      "size": 18,
+      "a": "pop",
+      "d": 2.6,
+      "color": "#8a3b12"
+     }
+    ]
+   },
+   {
+    "say": "Remember: universities, Latin and the seven liberal arts. Gothic art: pointed arches, flying buttresses, stained glass and gargoyles.",
+    "es": "Recuerda: universidades, latín y las siete artes liberales. Arte gótico: arcos apuntados, arbotantes, vidrieras y gárgolas.",
+    "bg": "parchment",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"30\" y=\"50\" width=\"420\" height=\"170\" rx=\"6\" fill=\"#fff8e6\" stroke=\"#2b2118\" stroke-width=\"2\"/>",
+      "a": "fade",
+      "d": 0
+     },
+     {
+      "k": "text",
+      "t": "universities · Latin · 7 arts",
+      "x": 240,
+      "y": 90,
+      "size": 16,
+      "a": "in-l",
+      "d": 0.3
+     },
+     {
+      "k": "text",
+      "t": "pointed arch",
+      "x": 240,
+      "y": 125,
+      "size": 17,
+      "a": "in-l",
+      "d": 1.0
+     },
+     {
+      "k": "text",
+      "t": "flying buttress",
+      "x": 240,
+      "y": 160,
+      "size": 17,
+      "a": "in-l",
+      "d": 1.7
+     },
+     {
+      "k": "text",
+      "t": "stained glass · gargoyles",
+      "x": 240,
+      "y": 195,
+      "size": 17,
+      "a": "in-l",
+      "d": 2.4,
+      "color": "#8a3b12"
+     }
+    ],
+    "title": "Summary"
+   }
+  ]
+ }
+}

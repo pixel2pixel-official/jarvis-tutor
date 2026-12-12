@@ -42,6 +42,32 @@ export type Exercise = NumericEx | ChoiceEx | FillEx | MatchEx | OrderEx | Class
 
 export interface TestQ { q: string; options: string[]; answer: number; why: string }
 
+// ── Vídeos animados (escenas con sprites pixel, mapas y narración) ──
+export type Place = string | [number, number];
+export interface VLayer {
+  /** sprite · text · map · svg · bubble */
+  k: 'sprite' | 'text' | 'map' | 'svg' | 'bubble';
+  id?: string;            // nombre del sprite
+  x?: number; y?: number; // posición en el escenario (480×270)
+  s?: number;             // tamaño del píxel (escala del sprite)
+  t?: string;             // texto
+  size?: number; color?: string; anchor?: 'start' | 'middle' | 'end'; w?: number;
+  /** Animación: in-l, in-r, in-u, in-d, pop, fade, bob, walk-l, walk-r, out-r, out-l, shake, pulse, grow, float, sway, fall, flash */
+  a?: string;
+  d?: number;             // retraso (s)
+  dur?: number;           // duración de la animación (s)
+  flip?: boolean;
+  // mapa
+  hl?: Record<string, string>;
+  routes?: { pts: Place[]; color: string; d?: number; dur?: number }[];
+  pins?: { at: Place; label?: string; d?: number; color?: string }[];
+  plague?: { from: Place; d?: number; dur?: number };
+  // svg libre (coordenadas del escenario)
+  svg?: string;
+}
+export interface VScene { say: string; es: string; bg?: string; title?: string; min?: number; layers: VLayer[] }
+export interface Video { title: string; scenes: VScene[] }
+
 export interface Topic {
   id: string;
   subject: string;
@@ -55,4 +81,5 @@ export interface Topic {
   exercises: Exercise[];
   test: TestQ[];
   faq: { q: string; a: string }[];
+  video?: Video;
 }

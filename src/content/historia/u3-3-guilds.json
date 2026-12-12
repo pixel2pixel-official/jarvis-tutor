@@ -1,0 +1,1003 @@
+{
+ "id": "his-u3-3-guilds",
+ "subject": "historia",
+ "unit": "Unit 3 · Middle Ages",
+ "order": 33,
+ "title": "Guilds and city society",
+ "source": "Libro Y8 B1 · Unit 3 «The High and Late Middle Ages» · 2.3 Guilds, 2.4 Social structure, reading «Life in a medieval town»",
+ "intro": "Hoy conocemos a la gente de la ciudad: los **gremios** de artesanos (maestro, oficial, aprendiz) y quién era rico y quién pobre. 🏘️",
+ "steps": [
+  {
+   "title": "Workshops and guilds",
+   "mood": "sorprendido",
+   "say": "¿Te suena la calle Cuchilleros o Plateros? ¡Son calles de gremios medievales!",
+   "body": "The economy grew and towns demanded **more goods**, so the number of **workshops** and **craftsmen** grew a lot.\n- Craftsmen of the **same profession** lived and worked in the **same street**.\n- They lived on the **upper floor**; the **workshop and shop** were on the **lower floor**.\n\n**Guilds** were **associations of craftsmen from the same profession**.\n> ⭐ INTERESTING FACT: streets were named after the guild: **Baker Street**, **Silver Street**, **Dyers Street**… (en España: calle de los Plateros, Cuchilleros…)\n> 🇪🇸 _guild_ = gremio · _workshop_ = taller · _goods_ = productos"
+  },
+  {
+   "title": "What did guilds do?",
+   "mood": "pensativo",
+   "say": "Un gremio era como un club de profesionales: ponía las normas y cuidaba a los suyos.",
+   "body": "Objectives of the guilds:\n- **control the prices**\n- **regulate** the **working hours** and the **holidays**\n- **avoid competition**\n- control the **quality of the raw materials**\n\nThey also **protected** their **sick members**, and the **widows and orphans**.\n> 🇪🇸 _raw materials_ = materias primas · _widows_ = viudas · _orphans_ = huérfanos"
+  },
+  {
+   "title": "Master, journeyman, apprentice",
+   "mood": "decidido",
+   "say": "De abajo arriba: aprendiz → oficial → maestro. ¡Y para subir al final, una **obra maestra**!",
+   "body": "Three categories of workers in the guilds:\n- **a. Master craftsmen**: the **workshop owners**. Experts; they worked **many years** to become masters.\n- **b. Journeymen**: received a **salary**; they worked for the masters.\n- **c. Apprentices**: **kids** learning a profession. **No salary**, but they **lived in the master’s home**.\n> ⭐ To pass from journeyman to master, he had to make a **masterpiece** (obra maestra); the guild decided if he was good enough.\n> 🇪🇸 _master_ = maestro · _journeyman_ = oficial · _apprentice_ = aprendiz",
+   "svg": "<svg viewBox=\"0 0 540 230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#e0587a\"/></marker></defs><rect x=\"170\" y=\"15\" width=\"200\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#ffd88a\" stroke-width=\"2\"/><text x=\"270.0\" y=\"43.0\" fill=\"#ffd88a\" font-size=\"15\" text-anchor=\"middle\">MASTER craftsman</text><text x=\"270.0\" y=\"59.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">owner · expert</text><rect x=\"170\" y=\"90\" width=\"200\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"270.0\" y=\"118.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">JOURNEYMAN</text><text x=\"270.0\" y=\"134.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">gets a salary</text><rect x=\"170\" y=\"165\" width=\"200\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"270.0\" y=\"193.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">APPRENTICE</text><text x=\"270.0\" y=\"209.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">kid · no salary</text><line x1=\"400\" y1=\"190\" x2=\"400\" y2=\"125\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"400\" y1=\"115\" x2=\"400\" y2=\"50\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><text x=\"412\" y=\"160\" fill=\"#e0587a\" font-size=\"12\">learns</text><text x=\"412\" y=\"85\" fill=\"#e0587a\" font-size=\"12\">masterpiece</text></svg>"
+  },
+  {
+   "title": "The social structure of cities",
+   "mood": "guinando",
+   "say": "Ojo a la palabra nueva: **bourgeoisie** (burguesía). Son los ricos de la ciudad que no eran nobles.",
+   "body": "There were **big differences** among the population.\n**a. Upper classes**\n- **Upper nobility**: kept their privileges; some lived in **palaces** in the cities.\n- **Wealthy bourgeoisie** (NEW class!): rich **merchants**, **bankers** and leaders of important **guilds**. They formed the **city government**.\n**b. Lower classes**\n- **Commoners**: the **majority** – small craftsmen, merchants and servants. Lived modestly.\n- **Lower nobility**: didn’t work and had no land → **quite poor**.\n- **Beggars and robbers**: no job; they just tried to **survive**.\n> Most people were **Christian**, but there were other groups like the **Jews**, who lived in separate areas: the **Jewish Quarters** (juderías).",
+   "svg": "<svg viewBox=\"0 0 540 250\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><path d=\"M270 10 L520 240 L20 240 Z\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><line x1=\"160\" y1=\"110\" x2=\"380\" y2=\"110\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"270\" y=\"60\" fill=\"#ffd88a\" font-size=\"14\" text-anchor=\"middle\">UPPER</text><text x=\"270\" y=\"80\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">upper nobility</text><text x=\"270\" y=\"98\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">wealthy bourgeoisie</text><text x=\"270\" y=\"140\" fill=\"#ffd88a\" font-size=\"14\" text-anchor=\"middle\">LOWER</text><text x=\"270\" y=\"165\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">commoners (majority)</text><text x=\"270\" y=\"190\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">lower nobility (poor!)</text><text x=\"270\" y=\"215\" fill=\"#fbf7ef\" font-size=\"12\" text-anchor=\"middle\">beggars and robbers</text></svg>"
+  },
+  {
+   "title": "Life in a medieval town (reading)",
+   "mood": "triste",
+   "say": "Esta lectura tiene 3 preguntas del libro: las tienes en los ejercicios para escribir.",
+   "body": "- Towns were **small, crowded and dirty**; wooden houses sometimes **leaned** and touched across the street!\n- **Poor**: several families in **one room**; they cooked, ate, slept and **worked** there (e.g. a loom for weaving).\n- **Rich merchants**: houses with **3–4 levels**: business on the 1st, family on the 2nd (with a **solar**, a room to eat and talk), servants and apprentices above.\n- Even rich houses were **cold, smoky and dark**: small windows covered with **oiled parchment**, not glass.\n- About **half of all children died** before becoming adults. Preparing for adult life started at **about 7**.\n- Boys usually did **the same work as their fathers**. Most girls **married young (~15)** and learned to manage a home."
+  },
+  {
+   "title": "Summary",
+   "mood": "riendo",
+   "say": "¡Genial! Practica y juega al «Who am I?».",
+   "body": "- **Guilds** = associations of craftsmen of the same profession (prices, hours, quality, help).\n- **Master** (owner) · **journeyman** (salary) · **apprentice** (kid, no salary) · **masterpiece**.\n- Upper: **upper nobility**, **wealthy bourgeoisie**. Lower: **commoners**, **lower nobility**, **beggars/robbers**.\n- **Jewish Quarters** for the Jewish community.\n> 🎭 Book game «Who am I?»: try the mime game in the exercises!"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "g1",
+   "type": "choice",
+   "level": 1,
+   "prompt": "What was a **guild**?",
+   "options": [
+    "An association of craftsmen from the same profession",
+    "A type of castle",
+    "A trade route",
+    "A religious building"
+   ],
+   "answer": 0,
+   "hint": "Gremio.",
+   "solution": "A **guild** = association of craftsmen from the **same profession**."
+  },
+  {
+   "id": "g2",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Which were **objectives of the guilds**?",
+   "groups": [
+    {
+     "name": "Guild objectives",
+     "items": [
+      "Control the prices",
+      "Regulate working hours and holidays",
+      "Avoid competition",
+      "Control the quality of raw materials",
+      "Protect sick members, widows and orphans"
+     ]
+    },
+    {
+     "name": "Not guild objectives",
+     "items": [
+      "Fight in wars",
+      "Collect the king’s taxes",
+      "Build cathedrals"
+     ]
+    }
+   ],
+   "hint": "Precios, horarios, competencia, calidad y ayuda.",
+   "solution": "The 5 objectives in the first group."
+  },
+  {
+   "id": "g3",
+   "type": "match",
+   "level": 1,
+   "prompt": "Match each worker with the description.",
+   "pairs": [
+    [
+     "Master craftsman",
+     "Owner of the workshop, an expert"
+    ],
+    [
+     "Journeyman",
+     "Worked for a master and got a salary"
+    ],
+    [
+     "Apprentice",
+     "A kid learning, no salary, lived in the master’s home"
+    ]
+   ],
+   "hint": "Maestro, oficial, aprendiz.",
+   "solution": "Master → owner · Journeyman → salary · Apprentice → kid, no salary."
+  },
+  {
+   "id": "g4",
+   "type": "order",
+   "level": 1,
+   "prompt": "Order the steps of a craftsman’s career (from the first to the last).",
+   "items": [
+    "Apprentice",
+    "Journeyman",
+    "Makes a masterpiece",
+    "Master craftsman"
+   ],
+   "hint": "Se empieza de niño.",
+   "solution": "Apprentice → journeyman → **masterpiece** → master."
+  },
+  {
+   "id": "g5",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Complete.",
+   "text": "Craftsmen lived on the ___ floor, with the workshop and shop on the ___ one. Streets had the name of the profession, like ___ Street.",
+   "answers": [
+    "upper",
+    "lower",
+    [
+     "Baker",
+     "Silver",
+     "Dyers"
+    ]
+   ],
+   "hint": "Arriba vivían, abajo trabajaban.",
+   "solution": "**upper** · **lower** · **Baker / Silver / Dyers** Street"
+  },
+  {
+   "id": "g6",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Classify the social groups.",
+   "groups": [
+    {
+     "name": "Upper classes",
+     "items": [
+      "Upper nobility",
+      "Wealthy bourgeoisie"
+     ]
+    },
+    {
+     "name": "Lower classes",
+     "items": [
+      "Commoners",
+      "Lower nobility",
+      "Beggars and robbers"
+     ]
+    }
+   ],
+   "hint": "¡Cuidado con la lower nobility!",
+   "solution": "Upper: upper nobility, wealthy bourgeoisie. Lower: commoners, **lower nobility**, beggars and robbers."
+  },
+  {
+   "id": "g7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Who were the **wealthy bourgeoisie**?",
+   "options": [
+    "Rich merchants, bankers and leaders of important guilds",
+    "Poor peasants",
+    "Monks and nuns",
+    "Knights without land"
+   ],
+   "answer": 0,
+   "hint": "Una clase social nueva en las ciudades.",
+   "solution": "Rich **merchants**, **bankers** and leaders of important **guilds**; they governed the city."
+  },
+  {
+   "id": "g8",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Why was the **lower nobility** quite poor?",
+   "options": [
+    "They didn’t work and didn’t have any land",
+    "They gave all their money to the king",
+    "They were apprentices",
+    "They lived in palaces"
+   ],
+   "answer": 0,
+   "hint": "No trabajaban y no tenían tierras.",
+   "solution": "They **didn’t work** and **didn’t possess land**."
+  },
+  {
+   "id": "g9",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 10,
+   "prompt": "📒 Reading «Life in a medieval town». Answer in your notebook: **1.** Explain the differences between the rich and the poor. **2.** When did children become adults? Why? **3.** What was life like for girls?",
+   "checklist": [
+    "1. Poor: several families, one room, worked at home. Rich: 3–4 levels, solar, servants",
+    "1. Even rich houses were cold, smoky and dark (oiled parchment windows)",
+    "2. Preparation started at about 7; many worked as apprentices soon; half of children died",
+    "3. Some learned a craft; most married at about 15 and learned to manage a home"
+   ],
+   "model": "1. The poor lived with several families in one house with only one room, where they cooked, ate, slept and worked. Rich merchants had splendid homes with three or four levels: business on the first, the family on the second (with a solar), and servants and apprentices above. But all houses were cold, smoky and dark.\n2. Children started preparing for adult life at around seven, because many soon began to work as apprentices. Life was hard: about half of all children died before becoming adults.\n3. Some girls learned a craft, but most married young, at around 15. Their education was learning how to manage a home: cooking, making cloth and raising children.",
+   "hint": "Responde con frases completas en inglés y usa datos del texto (7 años, 15 años, la mitad…).",
+   "solution": "Compara con el modelo."
+  },
+  {
+   "id": "g10",
+   "type": "write",
+   "level": 1,
+   "folio": true,
+   "lines": 5,
+   "prompt": "🎭 «Who am I?» game. Choose a medieval character (master, journeyman, apprentice, wealthy merchant, lower noble, beggar…) and write 3 clues in first person so a friend can guess who you are.",
+   "checklist": [
+    "3 clues in first person (\"I…\")",
+    "Use information from the lesson",
+    "Don’t say the name!"
+   ],
+   "model": "Example (apprentice): \"I am a kid. I don’t get a salary. I live in my master’s house and I am learning a profession.\" → Who am I? An apprentice!",
+   "hint": "Empieza cada pista por \"I…\". Luego haz la mímica en casa 😄",
+   "solution": "Comprueba que tus pistas encajan con el personaje."
+  }
+ ],
+ "test": [
+  {
+   "q": "Guilds were…",
+   "options": [
+    "associations of craftsmen of the same profession",
+    "groups of knights",
+    "schools for nobles",
+    "markets"
+   ],
+   "answer": 0,
+   "why": "Gremios."
+  },
+  {
+   "q": "Which was NOT an objective of the guilds?",
+   "options": [
+    "To fight in wars",
+    "To control prices",
+    "To avoid competition",
+    "To control the quality of raw materials"
+   ],
+   "answer": 0,
+   "why": "Los gremios no iban a la guerra."
+  },
+  {
+   "q": "Who owned the workshop?",
+   "options": [
+    "The master craftsman",
+    "The apprentice",
+    "The journeyman",
+    "The beggar"
+   ],
+   "answer": 0,
+   "why": "El maestro."
+  },
+  {
+   "q": "Who received a salary and worked for the master?",
+   "options": [
+    "The journeyman",
+    "The apprentice",
+    "The bishop",
+    "The king"
+   ],
+   "answer": 0,
+   "why": "El oficial (journeyman)."
+  },
+  {
+   "q": "To become a master, a journeyman had to make…",
+   "options": [
+    "a masterpiece",
+    "a castle",
+    "a trip to Rome",
+    "a lot of money"
+   ],
+   "answer": 0,
+   "why": "La obra maestra."
+  },
+  {
+   "q": "The wealthy bourgeoisie was…",
+   "options": [
+    "a new upper class of rich merchants and bankers",
+    "the poorest group",
+    "the clergy",
+    "a guild of bakers"
+   ],
+   "answer": 0,
+   "why": "La burguesía rica gobernaba la ciudad."
+  },
+  {
+   "q": "The lower nobility belonged to…",
+   "options": [
+    "the lower classes",
+    "the upper classes",
+    "the clergy",
+    "the guilds"
+   ],
+   "answer": 0,
+   "why": "No trabajaban ni tenían tierras: eran pobres."
+  },
+  {
+   "q": "In medieval towns, about … of children died before becoming adults.",
+   "options": [
+    "half",
+    "none",
+    "one in a hundred",
+    "all"
+   ],
+   "answer": 0,
+   "why": "La mitad."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Journeyman viene de \"journey\" (viaje)?",
+   "a": "Viene del francés _journée_ (jornada): cobraba **por día de trabajo**. En español se dice **oficial**. Muchos además viajaban de ciudad en ciudad para aprender."
+  },
+  {
+   "q": "¿Qué diferencia hay entre burguesía y nobleza?",
+   "a": "La **nobleza** tenía privilegios por **nacimiento** y vivía de sus tierras. La **burguesía** eran gente de ciudad (mercaderes, banqueros) que se hacía rica **trabajando y comerciando**. Era una clase nueva."
+  },
+  {
+   "q": "¿Qué es el \"solar\" de la casa?",
+   "a": "Una habitación de las casas ricas, en el segundo piso, donde la familia **comía y charlaba**. Tenía más luz (de ahí \"sol\")."
+  }
+ ],
+ "video": {
+  "title": "Guilds and city society",
+  "scenes": [
+   {
+    "say": "In medieval towns, people needed more goods, so workshops grew. Craftsmen of the same job lived in the same street.",
+    "es": "En las ciudades se necesitaban más productos y crecieron los talleres. Los artesanos del mismo oficio vivían en la misma calle.",
+    "bg": "town",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "house",
+      "x": 80,
+      "y": 215,
+      "s": 6,
+      "a": "pop",
+      "d": 0.2
+     },
+     {
+      "k": "sprite",
+      "id": "house",
+      "x": 240,
+      "y": 215,
+      "s": 6,
+      "a": "pop",
+      "d": 0.4
+     },
+     {
+      "k": "sprite",
+      "id": "house",
+      "x": 400,
+      "y": 215,
+      "s": 6,
+      "a": "pop",
+      "d": 0.6
+     },
+     {
+      "k": "sprite",
+      "id": "bread",
+      "x": 80,
+      "y": 120,
+      "s": 2,
+      "a": "bob",
+      "d": 1.2
+     },
+     {
+      "k": "sprite",
+      "id": "bread",
+      "x": 240,
+      "y": 120,
+      "s": 2,
+      "a": "bob",
+      "d": 1.4
+     },
+     {
+      "k": "sprite",
+      "id": "bread",
+      "x": 400,
+      "y": 120,
+      "s": 2,
+      "a": "bob",
+      "d": 1.6
+     },
+     {
+      "k": "svg",
+      "svg": "<rect x=\"140\" y=\"36\" width=\"200\" height=\"30\" fill=\"#2b2118\"/><text x=\"240\" y=\"57\" fill=\"#ffd88a\" font-size=\"16\" text-anchor=\"middle\">BAKER STREET</text>",
+      "a": "in-d",
+      "d": 2.2
+     }
+    ],
+    "title": "Unit 3 · Guilds"
+   },
+   {
+    "say": "They lived upstairs. The workshop and the shop were downstairs. These artisans were organised in guilds.",
+    "es": "Vivían arriba. El taller y la tienda estaban abajo. Estos artesanos se organizaban en gremios.",
+    "bg": "town",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"150\" y=\"40\" width=\"180\" height=\"182\" fill=\"#c89b62\" stroke=\"#5a3d1e\" stroke-width=\"3\"/><path d=\"M140 40 L240 0 L340 40 Z\" fill=\"#a0402a\"/><rect x=\"150\" y=\"128\" width=\"180\" height=\"5\" fill=\"#5a3d1e\"/>",
+      "a": "pop",
+      "d": 0
+     },
+     {
+      "k": "sprite",
+      "id": "peasantW",
+      "x": 200,
+      "y": 126,
+      "s": 3,
+      "a": "pop",
+      "d": 0.6
+     },
+     {
+      "k": "text",
+      "t": "home",
+      "x": 285,
+      "y": 95,
+      "size": 16,
+      "a": "pop",
+      "d": 0.8
+     },
+     {
+      "k": "sprite",
+      "id": "master",
+      "x": 200,
+      "y": 220,
+      "s": 3,
+      "a": "pop",
+      "d": 1.4
+     },
+     {
+      "k": "sprite",
+      "id": "hammer",
+      "x": 250,
+      "y": 215,
+      "s": 2,
+      "a": "sway",
+      "d": 1.6
+     },
+     {
+      "k": "text",
+      "t": "workshop",
+      "x": 285,
+      "y": 175,
+      "size": 14,
+      "a": "pop",
+      "d": 1.8
+     },
+     {
+      "k": "text",
+      "t": "GUILD",
+      "x": 410,
+      "y": 120,
+      "size": 24,
+      "a": "pulse",
+      "d": 2.6,
+      "color": "#8a3b12"
+     }
+    ]
+   },
+   {
+    "say": "Guilds controlled prices, working hours and holidays, and the quality of raw materials. They also helped the sick, widows and orphans.",
+    "es": "Los gremios controlaban precios, horarios y vacaciones, y la calidad de las materias primas. También ayudaban a enfermos, viudas y huérfanos.",
+    "bg": "parchment",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"30\" y=\"40\" width=\"420\" height=\"190\" rx=\"6\" fill=\"#fff8e6\" stroke=\"#2b2118\" stroke-width=\"2\"/>",
+      "a": "fade",
+      "d": 0
+     },
+     {
+      "k": "sprite",
+      "id": "coin",
+      "x": 80,
+      "y": 95,
+      "s": 2,
+      "a": "pop",
+      "d": 0.3
+     },
+     {
+      "k": "text",
+      "t": "prices",
+      "x": 110,
+      "y": 90,
+      "size": 16,
+      "a": "in-l",
+      "d": 0.3,
+      "anchor": "start"
+     },
+     {
+      "k": "sprite",
+      "id": "sun",
+      "x": 80,
+      "y": 135,
+      "s": 2,
+      "a": "pop",
+      "d": 1.0
+     },
+     {
+      "k": "text",
+      "t": "hours & holidays",
+      "x": 110,
+      "y": 130,
+      "size": 16,
+      "a": "in-l",
+      "d": 1.0,
+      "anchor": "start"
+     },
+     {
+      "k": "sprite",
+      "id": "wheat",
+      "x": 80,
+      "y": 175,
+      "s": 2,
+      "a": "pop",
+      "d": 1.7
+     },
+     {
+      "k": "text",
+      "t": "quality",
+      "x": 110,
+      "y": 170,
+      "size": 16,
+      "a": "in-l",
+      "d": 1.7,
+      "anchor": "start"
+     },
+     {
+      "k": "sprite",
+      "id": "sick",
+      "x": 330,
+      "y": 210,
+      "s": 3,
+      "a": "pop",
+      "d": 2.4
+     },
+     {
+      "k": "sprite",
+      "id": "peasantW",
+      "x": 390,
+      "y": 210,
+      "s": 3,
+      "a": "pop",
+      "d": 2.6
+     },
+     {
+      "k": "text",
+      "t": "help ♥",
+      "x": 360,
+      "y": 80,
+      "size": 18,
+      "a": "pop",
+      "d": 2.8,
+      "color": "#c0392b"
+     }
+    ],
+    "title": "What did guilds do?",
+    "min": 7
+   },
+   {
+    "say": "Inside a guild there were three kinds of workers: the apprentice, a kid with no salary; the journeyman, who got a salary; and the master, the owner.",
+    "es": "En un gremio había tres tipos de trabajadores: el aprendiz, un niño sin sueldo; el oficial, que cobraba; y el maestro, el dueño.",
+    "bg": "stone",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"40\" y=\"185\" width=\"120\" height=\"30\" fill=\"#b0894a\"/><rect x=\"180\" y=\"155\" width=\"120\" height=\"60\" fill=\"#b0894a\"/><rect x=\"320\" y=\"125\" width=\"120\" height=\"90\" fill=\"#b0894a\"/>",
+      "a": "in-u",
+      "d": 0
+     },
+     {
+      "k": "sprite",
+      "id": "apprentice",
+      "x": 100,
+      "y": 185,
+      "s": 3,
+      "a": "pop",
+      "d": 0.8
+     },
+     {
+      "k": "text",
+      "t": "apprentice",
+      "x": 100,
+      "y": 238,
+      "size": 14,
+      "a": "pop",
+      "d": 0.8
+     },
+     {
+      "k": "sprite",
+      "id": "journeyman",
+      "x": 240,
+      "y": 155,
+      "s": 4,
+      "a": "pop",
+      "d": 2.4
+     },
+     {
+      "k": "sprite",
+      "id": "coin",
+      "x": 285,
+      "y": 120,
+      "s": 1,
+      "a": "bob",
+      "d": 2.8
+     },
+     {
+      "k": "text",
+      "t": "journeyman",
+      "x": 240,
+      "y": 238,
+      "size": 14,
+      "a": "pop",
+      "d": 2.4
+     },
+     {
+      "k": "sprite",
+      "id": "master",
+      "x": 380,
+      "y": 125,
+      "s": 4,
+      "a": "pop",
+      "d": 4.0
+     },
+     {
+      "k": "sprite",
+      "id": "crown",
+      "x": 380,
+      "y": 50,
+      "s": 1,
+      "a": "pulse",
+      "d": 4.4
+     },
+     {
+      "k": "text",
+      "t": "master",
+      "x": 380,
+      "y": 238,
+      "size": 14,
+      "a": "pop",
+      "d": 4.0
+     }
+    ],
+    "title": "Guild workers",
+    "min": 8
+   },
+   {
+    "say": "To become a master, a journeyman had to make a masterpiece. Then the guild decided if he was good enough.",
+    "es": "Para ser maestro, el oficial debía hacer una obra maestra. El gremio decidía si era lo bastante bueno.",
+    "bg": "town",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "journeyman",
+      "x": 120,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 0.2
+     },
+     {
+      "k": "sprite",
+      "id": "bread",
+      "x": 200,
+      "y": 180,
+      "s": 4,
+      "a": "grow",
+      "d": 1.0
+     },
+     {
+      "k": "text",
+      "t": "masterpiece",
+      "x": 200,
+      "y": 110,
+      "size": 16,
+      "a": "pop",
+      "d": 1.4,
+      "color": "#8a3b12"
+     },
+     {
+      "k": "sprite",
+      "id": "master",
+      "x": 320,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 1.8
+     },
+     {
+      "k": "sprite",
+      "id": "master",
+      "x": 380,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 2.0
+     },
+     {
+      "k": "bubble",
+      "t": "Good enough!",
+      "x": 350,
+      "y": 100,
+      "w": 120,
+      "a": "pop",
+      "d": 3.0
+     },
+     {
+      "k": "text",
+      "t": "★",
+      "x": 200,
+      "y": 80,
+      "size": 30,
+      "a": "pulse",
+      "d": 3.4,
+      "color": "#e0a800"
+     }
+    ]
+   },
+   {
+    "say": "Society had big differences. At the top: the upper nobility and a new class, the wealthy bourgeoisie: rich merchants and bankers.",
+    "es": "Había grandes diferencias. Arriba: la alta nobleza y una clase nueva, la burguesía rica: mercaderes y banqueros.",
+    "bg": "town",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "noble",
+      "x": 160,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 0.4
+     },
+     {
+      "k": "text",
+      "t": "upper nobility",
+      "x": 160,
+      "y": 105,
+      "size": 15,
+      "a": "pop",
+      "d": 0.6
+     },
+     {
+      "k": "sprite",
+      "id": "bourgeois",
+      "x": 320,
+      "y": 215,
+      "s": 5,
+      "a": "pop",
+      "d": 1.8
+     },
+     {
+      "k": "sprite",
+      "id": "bag",
+      "x": 370,
+      "y": 180,
+      "s": 2,
+      "a": "bob",
+      "d": 2.2
+     },
+     {
+      "k": "text",
+      "t": "wealthy bourgeoisie",
+      "x": 320,
+      "y": 105,
+      "size": 15,
+      "a": "pop",
+      "d": 2.0,
+      "color": "#8a3b12"
+     },
+     {
+      "k": "text",
+      "t": "UPPER CLASSES",
+      "x": 240,
+      "y": 50,
+      "size": 22,
+      "a": "in-d",
+      "d": 0
+     }
+    ],
+    "title": "Social structure",
+    "min": 7
+   },
+   {
+    "say": "At the bottom: commoners, the majority; the lower nobility, who were quite poor; and beggars and robbers, who just tried to survive.",
+    "es": "Abajo: el pueblo llano, la mayoría; la baja nobleza, bastante pobre; y mendigos y ladrones, que solo intentaban sobrevivir.",
+    "bg": "town",
+    "layers": [
+     {
+      "k": "sprite",
+      "id": "commoner",
+      "x": 100,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 0.3
+     },
+     {
+      "k": "sprite",
+      "id": "peasantW",
+      "x": 150,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 0.5
+     },
+     {
+      "k": "text",
+      "t": "commoners",
+      "x": 125,
+      "y": 110,
+      "size": 14,
+      "a": "pop",
+      "d": 0.6
+     },
+     {
+      "k": "sprite",
+      "id": "lownoble",
+      "x": 270,
+      "y": 215,
+      "s": 4,
+      "a": "pop",
+      "d": 1.6
+     },
+     {
+      "k": "text",
+      "t": "lower nobility",
+      "x": 270,
+      "y": 110,
+      "size": 14,
+      "a": "pop",
+      "d": 1.8
+     },
+     {
+      "k": "sprite",
+      "id": "beggar",
+      "x": 400,
+      "y": 215,
+      "s": 4,
+      "a": "shake",
+      "d": 2.8
+     },
+     {
+      "k": "text",
+      "t": "beggars",
+      "x": 400,
+      "y": 110,
+      "size": 14,
+      "a": "pop",
+      "d": 3.0
+     },
+     {
+      "k": "text",
+      "t": "LOWER CLASSES",
+      "x": 240,
+      "y": 50,
+      "size": 22,
+      "a": "in-d",
+      "d": 0
+     }
+    ]
+   },
+   {
+    "say": "Life was hard. Poor families lived in one room, and about half of the children died before becoming adults.",
+    "es": "La vida era dura. Las familias pobres vivían en una sola habitación y la mitad de los niños morían antes de ser adultos.",
+    "bg": "dark",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"90\" y=\"70\" width=\"300\" height=\"152\" fill=\"#6b5a44\"/><rect x=\"100\" y=\"80\" width=\"280\" height=\"142\" fill=\"#8a7458\"/>",
+      "a": "fade",
+      "d": 0
+     },
+     {
+      "k": "sprite",
+      "id": "fire",
+      "x": 150,
+      "y": 222,
+      "s": 3,
+      "a": "pulse",
+      "d": 0.6
+     },
+     {
+      "k": "sprite",
+      "id": "peasant",
+      "x": 220,
+      "y": 222,
+      "s": 3,
+      "a": "pop",
+      "d": 0.8
+     },
+     {
+      "k": "sprite",
+      "id": "peasantW",
+      "x": 260,
+      "y": 222,
+      "s": 3,
+      "a": "pop",
+      "d": 1.0
+     },
+     {
+      "k": "sprite",
+      "id": "apprentice",
+      "x": 300,
+      "y": 222,
+      "s": 2,
+      "a": "pop",
+      "d": 1.2
+     },
+     {
+      "k": "sprite",
+      "id": "commoner",
+      "x": 340,
+      "y": 222,
+      "s": 3,
+      "a": "pop",
+      "d": 1.4
+     },
+     {
+      "k": "text",
+      "t": "one room for everything",
+      "x": 240,
+      "y": 50,
+      "size": 18,
+      "a": "pop",
+      "d": 1.8
+     }
+    ],
+    "title": "Life in a medieval town",
+    "min": 7
+   },
+   {
+    "say": "Remember: guilds, master, journeyman, apprentice, and the new wealthy bourgeoisie. Great job!",
+    "es": "Recuerda: gremios, maestro, oficial, aprendiz y la nueva burguesía rica. ¡Buen trabajo!",
+    "bg": "parchment",
+    "layers": [
+     {
+      "k": "svg",
+      "svg": "<rect x=\"30\" y=\"50\" width=\"420\" height=\"170\" rx=\"6\" fill=\"#fff8e6\" stroke=\"#2b2118\" stroke-width=\"2\"/>",
+      "a": "fade",
+      "d": 0
+     },
+     {
+      "k": "text",
+      "t": "guild = gremio",
+      "x": 240,
+      "y": 90,
+      "size": 17,
+      "a": "in-l",
+      "d": 0.3
+     },
+     {
+      "k": "text",
+      "t": "master · journeyman · apprentice",
+      "x": 240,
+      "y": 125,
+      "size": 15,
+      "a": "in-l",
+      "d": 1.0
+     },
+     {
+      "k": "text",
+      "t": "masterpiece",
+      "x": 240,
+      "y": 160,
+      "size": 17,
+      "a": "in-l",
+      "d": 1.7
+     },
+     {
+      "k": "text",
+      "t": "wealthy bourgeoisie",
+      "x": 240,
+      "y": 195,
+      "size": 18,
+      "a": "in-l",
+      "d": 2.4,
+      "color": "#8a3b12"
+     }
+    ],
+    "title": "Summary"
+   }
+  ]
+ }
+}
