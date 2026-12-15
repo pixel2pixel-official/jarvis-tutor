@@ -1,0 +1,378 @@
+{
+ "id": "val-t3-3-vocals-contacte",
+ "subject": "valenciano",
+ "unit": "Tema 3 · Ortografia",
+ "order": 33,
+ "title": "Vocals en contacte i dígrafs",
+ "source": "Llibre de valencià · Unitat 3 · Ortografia, pàg. 74-75",
+ "intro": "Pàgines 74-75 del llibre: **diftong, hiat i triftong**, la llista de **dígrafs** i les normes per a **separar síl·labes** a final de línia. Completa el tema de la separació sil·làbica. ✂️",
+ "steps": [
+  {
+   "title": "Vocals fortes i febles",
+   "mood": "contento",
+   "say": "Primero, memoriza: fuertes **a, e, o**; débiles **i, u**.",
+   "body": "Normalment, les paraules tenen **tantes síl·labes com vocals**. Però quan hi ha **vocals en contacte** cal mirar si formen un **diftong**, un **hiat** o un **triftong**.\n- Vocals **fortes**: **a, e, o**\n- Vocals **febles**: **i, u**",
+   "svg": "<svg viewBox=\"0 0 540 200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#e0587a\"/></marker></defs><rect x=\"10\" y=\"75\" width=\"130\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#ffd88a\" stroke-width=\"2\"/><text x=\"75.0\" y=\"100.0\" fill=\"#ffd88a\" font-size=\"15\" text-anchor=\"middle\">VOCALS EN</text><text x=\"75.0\" y=\"116.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">CONTACTE</text><rect x=\"200\" y=\"10\" width=\"150\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"275.0\" y=\"35.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">DIFTONG</text><text x=\"275.0\" y=\"51.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">1 síl·laba</text><rect x=\"200\" y=\"75\" width=\"150\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"275.0\" y=\"100.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">HIAT</text><text x=\"275.0\" y=\"116.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">2 síl·labes</text><rect x=\"200\" y=\"140\" width=\"150\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#fbf7ef\" stroke-width=\"2\"/><text x=\"275.0\" y=\"165.0\" fill=\"#fbf7ef\" font-size=\"15\" text-anchor=\"middle\">TRIFTONG</text><text x=\"275.0\" y=\"181.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">3 vocals, 1 síl·laba</text><line x1=\"142\" y1=\"90\" x2=\"198\" y2=\"35\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"142\" y1=\"100\" x2=\"198\" y2=\"100\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"142\" y1=\"110\" x2=\"198\" y2=\"165\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><text x=\"365\" y=\"32\" fill=\"#9fd8ff\" font-size=\"13\">ai-re · qua-tre</text><text x=\"365\" y=\"104\" fill=\"#9fd8ff\" font-size=\"13\">po-e-ta · ti-a</text><text x=\"365\" y=\"169\" fill=\"#9fd8ff\" font-size=\"13\">guai-tar · cre-ueu</text></svg>"
+  },
+  {
+   "title": "El diftong",
+   "mood": "sorprendido",
+   "say": "Cuidado: en la página 74 el libro tiene cambiados los nombres. Lo correcto: **decreixent** = ai, ei, au, eu… y **creixent** = gua, qua, güe…",
+   "body": "**Dues vocals** (una forta i una feble) en la **mateixa síl·laba**. N'hi ha de dos tipus:\n**Decreixents** (vocal forta + **i/u**): _**ai**-re, **rei**-na, **boi**-ra, **frui**-ta, **cau**-re, **teu**-la, **ciu**-tat, **cou**-re, **duus**_\n**Creixents** (**i/u** + vocal):\n- després de **g** i **q**: _**gua**-nyar, llen-**gües**, pin-**güí**, ai-**guós**, **qua**-ran-ta, e-lo-**qüent**, o-bli-**qüi**-tat, **quò**-rum_\n- **i, u** + vocal a **principi de paraula** (_**io**-de, **hie**-na, **ua**-di_) o **entre vocals** (_jo-**ier**, es-pa-**iós**, cre-**uar**, vè-**iem**_)\n> ⚠️ En la pàgina 74 del llibre els noms «creixents» i «decreixents» estan **canviats**. Fem servir els noms correctes, que són els dels teus apunts i els de la pàgina d'accentuació (_desmai, fideus_ = diftong **decreixent**)."
+  },
+  {
+   "title": "El hiat i el triftong",
+   "mood": "pensativo",
+   "say": "Hiato = se separan. Triptongo = tres vocales juntas en la misma sílaba, ¡como Pa-ra-**guai**!",
+   "body": "**Hiat**: dues vocals juntes que van en **síl·labes diferents**:\n- quan les dues són **fortes**: _a-e-ri, po-e-ta_\n- quan **i, u** van després de consonant i davant de vocal forta: _ti-a, ci-èn-ci-a, rà-di-o, pèr-du-a, du-a-na_\n**Triftong**: **tres vocals** en una sola síl·laba. La del **mig** no pot ser _i_ ni _u_:\n= guai-tar · cre-ueu · dè-ieu · Pa-ra-guai"
+  },
+  {
+   "title": "Els dígrafs",
+   "mood": "decidido",
+   "say": "Son 14 dígrafos. Truco: dos letras pero **un solo sonido**.",
+   "body": "Un **dígraf** és una combinació de **dues lletres** que representa **un únic so**. En valencià:\n- **gu**: _foguera_ · **qu**: _hoquei_ · **ny**: _bunyol_ · **ss**: _travessar_ · **rr**: _ferro_\n- **tj**: _jutjat_ · **tg**: _formatge_ · **ig**: _faig_ · **tx**: _dutxa_ · **tz**: _setze_\n- **ix**: _caixa_ · **ll**: _colla_ · **l·l**: _til·la_ · **tll**: _bitllet_\n> Si la vocal **es pronuncia**, _gu, qu, ig_ **no** són dígraf: _aigua, quadre, ignorant_."
+  },
+  {
+   "title": "Separació de síl·labes a final de línia",
+   "mood": "guinando",
+   "say": "Esto es para cuando escribes a mano y la palabra no cabe en la línea. ¡Nunca dejes una vocal sola!",
+   "body": "Quan una paraula no cap a final de línia:\n- **No** es pot deixar una vocal **sola**: ~~I-sabel~~ → _Isa-bel_; ~~Mari-a~~ → _Ma-ria_.\n- **No** es pot trencar un **diftong**: ~~ca-iguda~~ → _cai-guda_.\n- **No** es separen **gu, qu, ll, ny, ig**: _se-guir, es-quena, co-lla, copi-nya, re-buig_.\n- La **resta** de dígrafs **sí** es separen: _mas-sa, car-ro_. En la **l·l**, el punt volat es canvia per un guionet: _col-legi_.\n- **No** se separen les parts d'un **compost** o **derivat**: _trans-atlàntic, bes-avi, nos-altres_ (i no ~~tran-satlàntic~~)."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "v1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Classifica (activitat 1): diftong creixent, decreixent o hiat?",
+   "groups": [
+    {
+     "name": "Diftong creixent",
+     "items": [
+      "quota",
+      "iogurt",
+      "hiena",
+      "aquarel·la",
+      "terraqüi"
+     ]
+    },
+    {
+     "name": "Diftong decreixent",
+     "items": [
+      "dijous",
+      "adeu",
+      "reina",
+      "afaitar",
+      "paraula"
+     ]
+    },
+    {
+     "name": "Hiat",
+     "items": [
+      "enraonar",
+      "fluor",
+      "acció",
+      "actual",
+      "diada"
+     ]
+    }
+   ],
+   "hint": "Decreixent: forta + i/u. Creixent: gu/qu + vocal, o i/u a principi. Hiat: vocals separades.",
+   "solution": "Creixent: quo-ta, io-gurt, hie-na, a-qua-rel·la, ter-ra-qüi · Decreixent: di-jous, a-deu, rei-na, a-fai-tar, pa-rau-la · Hiat: en-ra-o-nar, flu-or, ac-ci-ó, ac-tu-al, di-a-da"
+  },
+  {
+   "id": "v2",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Com se separa **piragüista**?",
+   "options": [
+    "pi-ra-güis-ta",
+    "pi-ra-gü-is-ta",
+    "pi-rag-üis-ta",
+    "pi-ra-güist-a"
+   ],
+   "answer": 0,
+   "hint": "güi és diftong creixent.",
+   "solution": "**pi-ra-güis-ta** (diftong creixent _güi_)."
+  },
+  {
+   "id": "v3",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina d'aquestes paraules té un **triftong**?",
+   "options": [
+    "guaita",
+    "bioenergia",
+    "acció",
+    "poeta"
+   ],
+   "answer": 0,
+   "hint": "Tres vocals en una síl·laba.",
+   "solution": "**guai-ta**: _uai_ és un triftong."
+  },
+  {
+   "id": "v4",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa.",
+   "text": "Les vocals fortes són a, e, ___; les febles són i, ___. Un ___ són dues vocals en síl·labes diferents.",
+   "answers": [
+    "o",
+    "u",
+    "hiat"
+   ],
+   "hint": "Forta, feble, hiat.",
+   "solution": "**o** · **u** · **hiat**"
+  },
+  {
+   "id": "v5",
+   "type": "match",
+   "level": 1,
+   "prompt": "Relaciona cada paraula amb el seu dígraf (activitat 3).",
+   "pairs": [
+    [
+     "formatge",
+     "tg"
+    ],
+    [
+     "espardenya",
+     "ny"
+    ],
+    [
+     "caputxa",
+     "tx"
+    ],
+    [
+     "horitzó",
+     "tz"
+    ],
+    [
+     "enutjós",
+     "tj"
+    ],
+    [
+     "safareig",
+     "ig"
+    ]
+   ],
+   "hint": "Busca les dues lletres que sonen com una.",
+   "solution": "formatge tg · espardenya ny · caputxa tx · horitzó tz · enutjós tj · safareig ig"
+  },
+  {
+   "id": "v6",
+   "type": "match",
+   "level": 1,
+   "prompt": "Més dígrafs (activitat 3).",
+   "pairs": [
+    [
+     "ratlla",
+     "tll"
+    ],
+    [
+     "al·lèrgia",
+     "l·l"
+    ],
+    [
+     "sobrassada",
+     "ss"
+    ],
+    [
+     "carretó",
+     "rr"
+    ],
+    [
+     "eixugar",
+     "ix"
+    ],
+    [
+     "forqueta",
+     "qu"
+    ]
+   ],
+   "hint": "Una paraula, un dígraf.",
+   "solution": "ratlla tll · al·lèrgia l·l · sobrassada ss · carretó rr · eixugar ix · forqueta qu"
+  },
+  {
+   "id": "v7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "En quina paraula **gu** NO és un dígraf?",
+   "options": [
+    "aigua",
+    "seguiment",
+    "falguera",
+    "guitarra"
+   ],
+   "answer": 0,
+   "hint": "Es pronuncia la u?",
+   "solution": "En **aigua** la _u_ es pronuncia (diftong), no és dígraf."
+  },
+  {
+   "id": "v8",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Separació a final de línia: correcta o incorrecta?",
+   "groups": [
+    {
+     "name": "Correcta",
+     "items": [
+      "Isa-bel",
+      "cai-guda",
+      "col-legi",
+      "mas-sa",
+      "bes-avi"
+     ]
+    },
+    {
+     "name": "Incorrecta",
+     "items": [
+      "I-sabel",
+      "ca-iguda",
+      "col-la",
+      "tran-satlàntic",
+      "Mari-a"
+     ]
+    }
+   ],
+   "hint": "Ni vocal sola, ni trencar diftong, ni separar ll/ny, ni trencar compostos.",
+   "solution": "Correctes: Isa-bel, cai-guda, col-legi, mas-sa, bes-avi."
+  },
+  {
+   "id": "v9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Com es separa **col·legi** a final de línia?",
+   "options": [
+    "col-legi",
+    "co-l·legi",
+    "col·le-gi amb punt",
+    "c-ol·legi"
+   ],
+   "answer": 0,
+   "hint": "El punt volat es canvia per un guionet.",
+   "solution": "**col-legi**."
+  },
+  {
+   "id": "v10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 7,
+   "prompt": "✍️ Activitat 3 (2a part). Escriu **dues paraules més** per a cada un d'aquests dígrafs: **ny, ll, ix, tx, tg, ss**. Separa-les en síl·labes.",
+   "checklist": [
+    "2 paraules amb ny (ca-nya, mun-ta-nya)",
+    "2 amb ll (ca-lla, ga-lli-na)",
+    "2 amb ix (cai-xa, pei-xet)",
+    "2 amb tx, tg i ss",
+    "Síl·labes ben separades (ss, tx, tg se separen; ny i ll no)"
+   ],
+   "model": "ny: ca-nya, mun-ta-nya · ll: ca-lla, ga-lli-na · ix: cai-xa, pei-xet · tx: cot-xe, dut-xa · tg: met-ge, fet-ge · ss: pas-sar, gros-sa",
+   "hint": "Recorda: ny i ll no es separen; ss, rr, tx, tg sí.",
+   "solution": "Comprova que cada paraula té el dígraf i que les síl·labes estan ben fetes."
+  }
+ ],
+ "test": [
+  {
+   "q": "Les vocals febles són…",
+   "options": [
+    "i, u",
+    "a, e",
+    "a, o",
+    "e, o"
+   ],
+   "answer": 0,
+   "why": "Fortes: a, e, o."
+  },
+  {
+   "q": "**rei-na** té un…",
+   "options": [
+    "diftong decreixent",
+    "diftong creixent",
+    "hiat",
+    "triftong"
+   ],
+   "answer": 0,
+   "why": "Forta + i."
+  },
+  {
+   "q": "**qua-tre** té un…",
+   "options": [
+    "diftong creixent",
+    "diftong decreixent",
+    "hiat",
+    "triftong"
+   ],
+   "answer": 0,
+   "why": "qu + a."
+  },
+  {
+   "q": "**po-e-ta** té un…",
+   "options": [
+    "hiat",
+    "diftong creixent",
+    "diftong decreixent",
+    "triftong"
+   ],
+   "answer": 0,
+   "why": "Dues fortes es separen."
+  },
+  {
+   "q": "**Pa-ra-guai** té un…",
+   "options": [
+    "triftong",
+    "hiat",
+    "dígraf",
+    "diftong creixent"
+   ],
+   "answer": 0,
+   "why": "uai en una síl·laba."
+  },
+  {
+   "q": "Un dígraf és…",
+   "options": [
+    "dues lletres amb un únic so",
+    "dues vocals juntes",
+    "tres vocals",
+    "una lletra amb accent"
+   ],
+   "answer": 0,
+   "why": "ny, ll, ss…"
+  },
+  {
+   "q": "Quins dígrafs **no** se separen?",
+   "options": [
+    "gu, qu, ll, ny, ig",
+    "ss, rr, tx",
+    "tg, tj, tz",
+    "l·l, tll"
+   ],
+   "answer": 0,
+   "why": "La resta sí."
+  },
+  {
+   "q": "Quina separació és correcta?",
+   "options": [
+    "Ma-ria",
+    "Mari-a",
+    "M-aria",
+    "Mar-ia"
+   ],
+   "answer": 0,
+   "why": "Mai una vocal sola."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Por qué el libro dice al revés creixent y decreixent?",
+   "a": "En la página 74 los dos nombres están intercambiados (es una errata). La norma: **decreixent** = la fuerte va primero (_ai, eu, ou_) y **creixent** = la i/u va primero (_gua, qua, io-_). Así lo tienes en tus apuntes y así lo usa el libro en la página de acentuación."
+  },
+  {
+   "q": "¿El hiat se separa siempre?",
+   "a": "Sí: por definición las dos vocales van en sílabas distintas (_po-e-ta_). Pero al partir una palabra a final de línea tampoco puedes dejar una vocal sola: _poe-ta_ está bien, _po-eta_ no."
+  },
+  {
+   "q": "¿Por qué _nos-altres_ y no _no-saltres_?",
+   "a": "Porque es una palabra compuesta (_nos_ + _altres_): sus partes no se rompen al final de línea."
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "id": "val-t4-2-accentuacio",
+ "subject": "valenciano",
+ "unit": "Tema 4 · Ortografia",
+ "order": 42,
+ "title": "L'accentuació",
+ "source": "Llibre de valencià · Unitat 4 · Ortografia, pàg. 102 + apunts de classe «Normes d'accentuació»",
+ "intro": "Quan porta **accent gràfic** una paraula en valencià? Agudes, planes i esdrúixoles, l'accent **obert** (`) i **tancat** (´), i els casos dels diftongs i hiats. ✍️",
+ "steps": [
+  {
+   "title": "La síl·laba tònica",
+   "mood": "contento",
+   "say": "Primero busca dónde suena más fuerte. Igual que en castellano: aguda, llana, esdrújula.",
+   "body": "- **Monosíl·labs**: una síl·laba (_pa, tren, sal_). **Polisíl·labs**: més d'una (_llapis, cadira_).\n- La síl·laba que pronunciem **amb més força** és la **tònica**; les altres són **àtones**: _**tò**-ni-ca, hos-**til**_.\nSegons on està la tònica:\n- **Agudes**: l'última → _ca**mí**, can**tant**_\n- **Planes**: la penúltima → _**ter**ra, **à**rab_\n- **Esdrúixoles**: l'antepenúltima → _**pà**gina, **à**rea, **ciè**ncia_\n> Totes tenen síl·laba tònica, però **no totes** porten accent gràfic.",
+   "svg": "<svg viewBox=\"0 0 540 190\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DotGothic16, monospace\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#e0587a\"/></marker></defs><rect x=\"10\" y=\"10\" width=\"160\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#ffd88a\" stroke-width=\"2\"/><text x=\"90.0\" y=\"38.0\" fill=\"#ffd88a\" font-size=\"15\" text-anchor=\"middle\">AGUDES</text><text x=\"90.0\" y=\"54.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">tònica: última</text><rect x=\"190\" y=\"10\" width=\"160\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#ffd88a\" stroke-width=\"2\"/><text x=\"270.0\" y=\"38.0\" fill=\"#ffd88a\" font-size=\"15\" text-anchor=\"middle\">PLANES</text><text x=\"270.0\" y=\"54.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">tònica: penúltima</text><rect x=\"370\" y=\"10\" width=\"160\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#ffd88a\" stroke-width=\"2\"/><text x=\"450.0\" y=\"38.0\" fill=\"#ffd88a\" font-size=\"15\" text-anchor=\"middle\">ESDRÚIXOLES</text><text x=\"450.0\" y=\"54.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">antepenúltima</text><rect x=\"10\" y=\"90\" width=\"160\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"#9fd8ff\" stroke-width=\"2\"/><text x=\"90.0\" y=\"130.0\" fill=\"#9fd8ff\" font-size=\"13\" text-anchor=\"middle\">accent si acaben</text><text x=\"90.0\" y=\"146.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">vocal, vocal+s, en, in</text><rect x=\"190\" y=\"90\" width=\"160\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"#9fd8ff\" stroke-width=\"2\"/><text x=\"270.0\" y=\"130.0\" fill=\"#9fd8ff\" font-size=\"13\" text-anchor=\"middle\">accent si NO acaben</text><text x=\"270.0\" y=\"146.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">vocal, vocal+s, en, in</text><rect x=\"370\" y=\"90\" width=\"160\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"#9fd8ff\" stroke-width=\"2\"/><text x=\"450.0\" y=\"130.0\" fill=\"#9fd8ff\" font-size=\"15\" text-anchor=\"middle\">SEMPRE</text><text x=\"450.0\" y=\"146.0\" fill=\"#ffd88a\" font-size=\"11\" text-anchor=\"middle\">porten accent</text><line x1=\"90\" y1=\"68\" x2=\"90\" y2=\"88\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"270\" y1=\"68\" x2=\"270\" y2=\"88\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"450\" y1=\"68\" x2=\"450\" y2=\"88\" stroke=\"#e0587a\" stroke-width=\"2\" marker-end=\"url(#ar)\"/></svg>"
+  },
+  {
+   "title": "Accent obert (`) o tancat (´)",
+   "mood": "pensativo",
+   "say": "Regla rápida: **à** siempre así; **í, ú** siempre así; e y o, depende de cómo suenen.",
+   "body": "En valencià l'accent pot ser **obert** ( ` ) o **tancat** ( ´ ):\n- La **a** sempre **oberta**: _matalàs, demà_\n- La **i** i la **u** sempre **tancades**: _bisturí, comú_\n- La **e** i la **o**: **tancat** si sonen tancades (_camió, després_) i **obert** si sonen obertes (_arròs, mèrit_)."
+  },
+  {
+   "title": "Agudes",
+   "mood": "sorprendido",
+   "say": "Ojo: _fideus_ acaba en vocal+s pero NO lleva tilde porque termina en diptongo decreciente.",
+   "body": "Porten accent les **agudes** que acaben en **vocal**, **vocal + s**, **-en**, **-in**:\n= demà · camí · esbós · autobús · comprén · Berlín\n- Les agudes que acaben en **diftong decreixent** **no** porten accent: _eixiu, penseu, desmai, fideus_.\n- Les que acaben en **dues vocals** amb la **última tònica** **sí** que s'accentuen, perquè formen **hiat**: _genuí, ocasió, algerià, agraí, alié_."
+  },
+  {
+   "title": "Planes i esdrúixoles",
+   "mood": "decidido",
+   "say": "Las esdrújulas: **siempre**. Las llanas: justo al revés que las agudas.",
+   "body": "**Planes**: porten accent les que **no** acaben en vocal, vocal + s, -en, -in (el contrari de les agudes):\n= semàfor · òrgan · dèbil · vèiem · àlbum — però _examen, misogin_ **no**.\n- Les **planes** que acaben en **diftong decreixent** **sí** porten accent: _cantàveu, prenguéreu, eixíreu, dormíeu_.\n\n**Esdrúixoles**: porten accent **totes**: _llàgrima, pèrdua, piràmide, àrbitra_."
+  },
+  {
+   "title": "Resum",
+   "mood": "guinando",
+   "say": "¡Listo! Practica mucho con los ejercicios: es lo que más cae.",
+   "body": "- Agudes: accent si acaben en **vocal, vocal+s, -en, -in** (no si acaben en diftong decreixent; sí si és hiat).\n- Planes: accent si **no** acaben així (i sí si acaben en diftong decreixent).\n- Esdrúixoles: **sempre**.\n- **à** oberta; **í, ú** tancades; **e, o** segons el so."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Agudes, planes o esdrúixoles?",
+   "groups": [
+    {
+     "name": "Agudes",
+     "items": [
+      "camí",
+      "cantant",
+      "autobús",
+      "ocasió"
+     ]
+    },
+    {
+     "name": "Planes",
+     "items": [
+      "terra",
+      "àrab",
+      "semàfor",
+      "examen"
+     ]
+    },
+    {
+     "name": "Esdrúixoles",
+     "items": [
+      "pàgina",
+      "llàgrima",
+      "piràmide",
+      "ciència"
+     ]
+    }
+   ],
+   "hint": "On sona més fort?",
+   "solution": "Agudes: ca-MÍ, can-TANT, au-to-BÚS, o-ca-si-Ó · Planes: TER-ra, À-rab, se-MÀ-for, e-XA-men · Esdrúixoles: PÀ-gi-na, LLÀ-gri-ma, pi-RÀ-mi-de, ci-ÈN-ci-a"
+  },
+  {
+   "id": "a2",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina paraula està **ben accentuada**?",
+   "options": [
+    "demà",
+    "demá",
+    "dèma",
+    "dema"
+   ],
+   "answer": 0,
+   "hint": "La a sempre oberta.",
+   "solution": "**demà** (aguda acabada en vocal; a = obert)."
+  },
+  {
+   "id": "a3",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina paraula **no** porta accent?",
+   "options": [
+    "fideus",
+    "autobús",
+    "camió",
+    "comprén"
+   ],
+   "answer": 0,
+   "hint": "Acaba en diftong decreixent.",
+   "solution": "**fideus** (aguda acabada en diftong decreixent)."
+  },
+  {
+   "id": "a4",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Porta accent gràfic o no?",
+   "groups": [
+    {
+     "name": "Amb accent",
+     "items": [
+      "camí",
+      "semàfor",
+      "cantàveu",
+      "genuí",
+      "àrbitra"
+     ]
+    },
+    {
+     "name": "Sense accent",
+     "items": [
+      "cantant",
+      "penseu",
+      "examen",
+      "terra",
+      "desmai"
+     ]
+    }
+   ],
+   "hint": "Aplica les normes una a una.",
+   "solution": "Amb accent: camí, semàfor, cantàveu, genuí, àrbitra · Sense: cantant, penseu, examen, terra, desmai"
+  },
+  {
+   "id": "a5",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quin accent porta la **i**?",
+   "options": [
+    "Sempre tancat (í)",
+    "Sempre obert (ì)",
+    "Depén del so",
+    "Mai no porta accent"
+   ],
+   "answer": 0,
+   "hint": "",
+   "solution": "La **i** i la **u**, sempre **tancat**: _camí, autobús_."
+  },
+  {
+   "id": "a6",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina és correcta?",
+   "options": [
+    "arròs",
+    "arrós",
+    "àrros",
+    "arros"
+   ],
+   "answer": 0,
+   "hint": "La o d'arròs sona oberta.",
+   "solution": "**arròs** (o oberta)."
+  },
+  {
+   "id": "a7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina és correcta?",
+   "options": [
+    "camió",
+    "camiò",
+    "càmio",
+    "camio"
+   ],
+   "answer": 0,
+   "hint": "La o sona tancada.",
+   "solution": "**camió** (o tancada)."
+  },
+  {
+   "id": "a8",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Posa l'accent on calga (escriu la paraula).",
+   "text": "Ahir vaig veure un ___ (arbitre) al costat d'un ___ (semafor) i d'un ___ (autobus).",
+   "answers": [
+    [
+     "àrbitre",
+     "arbitre"
+    ],
+    "semàfor",
+    "autobús"
+   ],
+   "hint": "Esdrúixola, plana acabada en r, aguda acabada en vocal+s.",
+   "solution": "**àrbitre** · **semàfor** · **autobús**"
+  },
+  {
+   "id": "a9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Per què **ocasió** porta accent si acaba en dues vocals?",
+   "options": [
+    "Perquè la última vocal és tònica i formen hiat",
+    "Perquè és plana",
+    "Perquè és esdrúixola",
+    "Perquè acaba en diftong decreixent"
+   ],
+   "answer": 0,
+   "hint": "o-ca-si-Ó.",
+   "solution": "Formen **hiat** i l'última és tònica."
+  },
+  {
+   "id": "a10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 8,
+   "prompt": "✍️ Escriu 2 exemples de cada cas i explica per què porten o no porten accent: aguda amb accent, aguda sense accent, plana amb accent, plana sense accent, esdrúixola.",
+   "checklist": [
+    "2 agudes amb accent (demà, camí)",
+    "2 agudes sense (cantant, fideus)",
+    "2 planes amb accent (dèbil, àlbum)",
+    "2 planes sense (terra, examen)",
+    "2 esdrúixoles (pàgina, música)",
+    "Una explicació per a cada cas"
+   ],
+   "model": "Agudes amb accent: demà, camí (acaben en vocal). Agudes sense: cantant (acaba en -nt), fideus (diftong decreixent). Planes amb accent: dèbil, àlbum (no acaben en vocal, vocal+s, en, in). Planes sense: terra (acaba en vocal), examen (acaba en -en). Esdrúixoles: pàgina, música (sempre porten accent).",
+   "hint": "Usa les normes de la pizarra.",
+   "solution": "Comprova cada exemple amb les normes."
+  }
+ ],
+ "test": [
+  {
+   "q": "Una paraula **aguda** té la tònica en…",
+   "options": [
+    "l'última síl·laba",
+    "la penúltima",
+    "l'antepenúltima",
+    "la primera"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "Les **esdrúixoles**…",
+   "options": [
+    "porten accent sempre",
+    "no porten accent mai",
+    "només si acaben en s",
+    "només si acaben en vocal"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "La **a** tònica amb accent porta…",
+   "options": [
+    "accent obert (à)",
+    "accent tancat (á)",
+    "dièresi",
+    "depén"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "**Examen** no porta accent perquè…",
+   "options": [
+    "és plana acabada en -en",
+    "és aguda",
+    "és esdrúixola",
+    "té un hiat"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "**Penseu** no porta accent perquè…",
+   "options": [
+    "és aguda acabada en diftong decreixent",
+    "és plana",
+    "és esdrúixola",
+    "és monosíl·laba"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "**Cantàveu** porta accent perquè…",
+   "options": [
+    "és plana acabada en diftong decreixent",
+    "és aguda",
+    "acaba en -en",
+    "és monosíl·laba"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "Quina és correcta?",
+   "options": [
+    "Berlín",
+    "Berlìn",
+    "Bèrlin",
+    "Berlin"
+   ],
+   "answer": 0,
+   "why": "Aguda en -in, i tancada."
+  },
+  {
+   "q": "Quina és correcta?",
+   "options": [
+    "mèrit",
+    "mérit",
+    "merít",
+    "merit"
+   ],
+   "answer": 0,
+   "why": "Plana, e oberta."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Cómo sé si una e es abierta o cerrada?",
+   "a": "Por cómo suena en valenciano: la **è** abierta suena más abierta (_cafè, mèrit_) y la **é** cerrada como la e castellana (_després, comprén_). Si dudas, consulta el diccionario; con la práctica se aprende."
+  },
+  {
+   "q": "¿Por qué es diferente al castellano?",
+   "a": "Las reglas se parecen, pero en valenciano las agudas también llevan tilde en **-en, -in** y hay dos tipos de tilde (abierta y cerrada)."
+  },
+  {
+   "q": "¿Qué es un diptongo decreciente?",
+   "a": "Una vocal fuerte + **i/u** en la misma sílaba: _ai, ei, eu, au, ou…_ (_desmai, fideus_). Lo tienes en el tema de vocals en contacte."
+  }
+ ]
+}

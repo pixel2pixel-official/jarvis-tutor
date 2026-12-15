@@ -1,0 +1,353 @@
+{
+ "id": "val-t4-1-cuina",
+ "subject": "valenciano",
+ "unit": "Tema 4 · Vocabulari",
+ "order": 41,
+ "title": "Vocabulari: la cuina i els menjars",
+ "source": "Llibre de valencià · Unitat 4 · Comunica't · Vocabulari «La cuina i els menjars», pàg. 90-91",
+ "intro": "Vocabulari de la **cuina**: maneres de cuinar, estris, parar taula i **barbarismes** (paraules castellanes que no s'han de dir en valencià). 🍳",
+ "steps": [
+  {
+   "title": "Maneres de cuinar",
+   "mood": "contento",
+   "say": "**Farcir** es rellenar y **bullir** es hervir. ¡Te las van a preguntar!",
+   "body": "Accions de l'activitat 4:\n- **batre** = batir (ous, nata muntada, puré)\n- **adobar** = aliñar, adobar (olives, carn)\n- **sofregir** = sofreír (ceba, tomaca)\n- **torrar** = tostar (pa, ametles)\n- **assaonar** = sazonar, aliñar (amanida)\n- **bullir** = hervir (aigua, pasta, ous)\n- **escabetxar** = escabechar (sardines, perdiu)\n- **farcir** = rellenar (pebrots, panades)\n- **fregir** = freír (creïlles, ous)"
+  },
+  {
+   "title": "Estris de cuina",
+   "mood": "riendo",
+   "say": "**Paella** en valenciano es la sartén. ¡Y el plato toma el nombre de la sartén!",
+   "body": "Activitat 7:\n- **el cassó** = cazo · **la paella** = sartén (i el plat!) · **la cassola** = cazuela de fang\n- **el corró** = rodillo · **la setrillera** = vinagrera (oli i vinagre) · **el llibrell** = lebrillo, gibrell\n- **el cullerot** = cucharón · **l'escumadora** = espumadera (amb foradets) · **l'espremedora** = exprimidor\nAltres: **el morter** = mortero · **el colador** · **el ratllador** = rallador · **la batedora** = batidora"
+  },
+  {
+   "title": "Parar taula",
+   "mood": "pensativo",
+   "say": "Ojo: en valenciano se dice **parar** taula, no \"posar\" taula.",
+   "body": "Per a **parar taula** (_poner la mesa_) traiem:\n- **les estovalles** = mantel · **els torcaboques** = servilletas\n- **la vaixella** = vajilla · **les forquetes** = tenedores · **les copes**\n- **el pitxer** = jarra · **la panera** = panera (per al pa) · **la sopera**\nNo són de taula: el morter, el raspall, el colador, el ratllador, la batedora, la palangana."
+  },
+  {
+   "title": "Barbarismes",
+   "mood": "enojado",
+   "say": "Estos castellanismos se cuelan mucho al hablar. ¡En el examen, la palabra genuina!",
+   "body": "Un **barbarisme** és una paraula d'una altra llengua usada incorrectament. Activitat 5:\n- ~~batidora~~ → **batedora** · ~~posar~~ taula → **parar** taula\n- ~~fiambres~~ → **embotits** · ~~albòndigues~~ → **mandonguilles**\n- ~~mantequilla~~ → **mantega** · ~~mermelada~~ → **melmelada** (confitura)\n- ~~rellenen~~ → **farcixen** · ~~bandeja~~ → **safata** · ~~parrilla~~ → **graella**"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "k1",
+   "type": "match",
+   "level": 1,
+   "prompt": "Relaciona cada acció amb el seu significat.",
+   "pairs": [
+    [
+     "bullir",
+     "hervir"
+    ],
+    [
+     "farcir",
+     "rellenar"
+    ],
+    [
+     "torrar",
+     "tostar"
+    ],
+    [
+     "sofregir",
+     "sofreír"
+    ],
+    [
+     "batre",
+     "batir"
+    ]
+   ],
+   "hint": "Pensa en el castellà.",
+   "solution": "bullir hervir · farcir rellenar · torrar tostar · sofregir sofreír · batre batir"
+  },
+  {
+   "id": "k2",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Què es fa amb **ous, puré i nata muntada**?",
+   "options": [
+    "batre",
+    "escabetxar",
+    "torrar",
+    "adobar"
+   ],
+   "answer": 0,
+   "hint": "L'exemple del llibre.",
+   "solution": "**Batre**."
+  },
+  {
+   "id": "k3",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Substituïx el barbarisme per la paraula genuïna (activitat 5).",
+   "text": "Passa les verdures per la ___ abans de ___ taula. Ens van servir una picada d'embotits i de ___.",
+   "answers": [
+    "batedora",
+    "parar",
+    "mandonguilles"
+   ],
+   "hint": "batidora, poner, albóndigas.",
+   "solution": "**batedora** · **parar** · **mandonguilles**"
+  },
+  {
+   "id": "k4",
+   "type": "match",
+   "level": 1,
+   "prompt": "Barbarisme → paraula genuïna.",
+   "pairs": [
+    [
+     "mantequilla",
+     "mantega"
+    ],
+    [
+     "mermelada",
+     "melmelada"
+    ],
+    [
+     "bandeja",
+     "safata"
+    ],
+    [
+     "parrilla",
+     "graella"
+    ],
+    [
+     "fiambres",
+     "embotits"
+    ]
+   ],
+   "hint": "Totes estan en l'activitat 5.",
+   "solution": "mantega · melmelada · safata · graella · embotits"
+  },
+  {
+   "id": "k5",
+   "type": "match",
+   "level": 1,
+   "prompt": "Relaciona cada estri amb la seua descripció (activitat 7).",
+   "pairs": [
+    [
+     "corró",
+     "Rodet de fusta per a estendre la massa"
+    ],
+    [
+     "escumadora",
+     "Cullera plana amb foradets"
+    ],
+    [
+     "espremedora",
+     "Per a traure el suc de la taronja"
+    ],
+    [
+     "setrillera",
+     "Recipient per a l'oli i el vinagre"
+    ],
+    [
+     "cullerot",
+     "Cullera gran i fonda per a servir sopa"
+    ]
+   ],
+   "hint": "Corró = rodillo; escumadora = espumadera.",
+   "solution": "corró rodet · escumadora foradets · espremedora suc · setrillera oli i vinagre · cullerot sopa"
+  },
+  {
+   "id": "k6",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Has de **parar taula**: què trauràs? (activitat 6)",
+   "groups": [
+    {
+     "name": "Per a parar taula",
+     "items": [
+      "estovalles",
+      "torcaboques",
+      "forquetes",
+      "copes",
+      "pitxer",
+      "vaixella"
+     ]
+    },
+    {
+     "name": "No és per a la taula",
+     "items": [
+      "morter",
+      "raspall",
+      "ratllador",
+      "palangana"
+     ]
+    }
+   ],
+   "hint": "Estovalles = mantel; torcaboques = servilletas.",
+   "solution": "Taula: estovalles, torcaboques, forquetes, copes, pitxer, vaixella (i panera, sopera)."
+  },
+  {
+   "id": "k7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Què són els **torcaboques**?",
+   "options": [
+    "Les servietes",
+    "Els gots",
+    "Les culleres",
+    "Les estovalles"
+   ],
+   "answer": 0,
+   "hint": "Per a torcar-se la boca.",
+   "solution": "Servilletas."
+  },
+  {
+   "id": "k8",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina frase és **correcta** en valencià?",
+   "options": [
+    "Primer es farcixen les empanades i després es posen en una safata.",
+    "Primer es rellenen les empanades i després es posen en una bandeja.",
+    "Primer es rellenen les empanades i després es posen en una safata.",
+    "Primer es farcixen les empanades i després es posen en una bandeja."
+   ],
+   "answer": 0,
+   "hint": "Dos barbarismes.",
+   "solution": "**farcixen** i **safata**."
+  },
+  {
+   "id": "k9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "La carn assada a la… (sense barbarisme)",
+   "options": [
+    "graella",
+    "parrilla",
+    "plantxa de ferro",
+    "paella"
+   ],
+   "answer": 0,
+   "hint": "Barbarisme: parrilla.",
+   "solution": "A la **graella**."
+  },
+  {
+   "id": "k10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 8,
+   "prompt": "✍️ Activitat 2 i 8. Explica en què consistix un menjar que es prepara en una celebració a ta casa (ingredients, accions de cuina i sabor). Usa almenys **4 verbs de cuina** i **3 estris**.",
+   "checklist": [
+    "Nom del plat i la celebració",
+    "Ingredients",
+    "4 verbs: sofregir, bullir, farcir, torrar…",
+    "3 estris: paella, cassola, morter…",
+    "Cap barbarisme"
+   ],
+   "model": "En Nadal a casa fem pebrots farcits. Primer torrem els pebrots i els buidem. Sofregim la ceba en una paella i la mesclem amb arròs i carn picada. Després farcim els pebrots i els posem en una cassola al forn. Per a servir-los, parem taula amb les estovalles, els torcaboques i la vaixella bona.",
+   "hint": "Escriu en valencià; repassa els barbarismes.",
+   "solution": "Comprova els verbs, els estris i que no hi ha barbarismes."
+  }
+ ],
+ "test": [
+  {
+   "q": "**Bullir** vol dir…",
+   "options": [
+    "hervir",
+    "freír",
+    "batir",
+    "tostar"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "**Farcir** vol dir…",
+   "options": [
+    "rellenar",
+    "hervir",
+    "aliñar",
+    "tostar"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "El **corró** és…",
+   "options": [
+    "un rodet per a la massa",
+    "una cassola",
+    "un ganivet",
+    "una setrillera"
+   ],
+   "answer": 0,
+   "why": "Rodillo."
+  },
+  {
+   "q": "En lloc de «mantequilla» diem…",
+   "options": [
+    "mantega",
+    "mantequella",
+    "margarina",
+    "mantell"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "En lloc de «bandeja» diem…",
+   "options": [
+    "safata",
+    "bandeta",
+    "plata",
+    "cassola"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "En valencià es diu…",
+   "options": [
+    "parar taula",
+    "posar taula",
+    "ficar taula",
+    "fer taula"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "Les **estovalles** són…",
+   "options": [
+    "el mantel",
+    "les servietes",
+    "els plats",
+    "els gots"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "Les **mandonguilles** són…",
+   "options": [
+    "albóndigas",
+    "empanadillas",
+    "embutidos",
+    "buñuelos"
+   ],
+   "answer": 0,
+   "why": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Qué es un barbarismo?",
+   "a": "Una palabra de otra lengua (casi siempre del castellano) que se usa en valenciano en lugar de la palabra propia: _bandeja_ en vez de **safata**."
+  },
+  {
+   "q": "¿Paella es la sartén o el arroz?",
+   "a": "Las dos cosas: **la paella** es el recipiente (sartén) y el plato se llama así porque se cocina en ella."
+  },
+  {
+   "q": "¿Llibrell?",
+   "a": "Es un recipiente grande de barro, ancho y bajo (lebrillo), para lavar o amasar."
+  }
+ ]
+}

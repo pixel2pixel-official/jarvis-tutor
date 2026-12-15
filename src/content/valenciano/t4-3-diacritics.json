@@ -1,0 +1,306 @@
+{
+ "id": "val-t4-3-diacritics",
+ "subject": "valenciano",
+ "unit": "Tema 4 · Ortografia",
+ "order": 43,
+ "title": "L'accent diacrític",
+ "source": "Llibre de valencià · Unitat 4 · Ortografia, pàg. 102-103",
+ "intro": "Les **15 paraules** amb **accent diacrític**: porten accent per a distingir-les d'una altra paraula igual amb un altre significat. 🎯",
+ "steps": [
+  {
+   "title": "Què és l'accent diacrític?",
+   "mood": "pensativo",
+   "say": "Son palabras de una sílaba o casi, que llevan tilde solo para no confundirse con su \"gemela\".",
+   "body": "Aquestes **15 paraules** **no** seguixen les normes d'accentuació. L'accent serveix per a **diferenciar dos mots iguals** que tenen **significats diferents**.\n= _Ell **té** fam_ (verb tindre) · _Vols un **te**?_ (infusió)"
+  },
+  {
+   "title": "Les 15 parelles (1)",
+   "mood": "decidido",
+   "say": "Truco: **mà** de la mano, **ma** de \"mi\". **Món** el planeta, **mon** \"mi\".",
+   "body": "- **bé, béns** (possessions) · **be, bens** (ovella)\n- **déu, déus** (divinitat) · **deu** (numeral; verb deure)\n- **és** (verb ser) · **es** (pronom feble)\n- **mà** (extrem del braç) · **ma** (la meua)\n- **més** (quantitatiu) · **mes** (les meues; part de l'any)\n- **món** (planeta) · **mon** (el meu)\n- **pèl, pèls** (cabells) · **pel, pels** (per + el)\n- **què** (interrogatiu i relatiu) · **que** (conjunció)"
+  },
+  {
+   "title": "Les 15 parelles (2)",
+   "mood": "contento",
+   "say": "**Sí** de afirmar, **si** de condición. ¡Igual que en castellano!",
+   "body": "- **sé** (verb saber) · **se** (pronom feble)\n- **sí** (afirmació) · **si** (condició)\n- **sòl** (terra) · **sol** (estrela)\n- **són** (verb ser) · **son** (el seu; ganes de dormir)\n- **té** (verb tindre) · **te** (pronom feble; infusió; lletra)\n- **ús** (utilització) · **us** (pronom feble)\n- **vós** (tractament) · **vos** (pronom feble)"
+  },
+  {
+   "title": "Truc per a recordar-les",
+   "mood": "guinando",
+   "say": "Repite la lista en voz alta tres veces. ¡Son solo 15!",
+   "body": "- **Verbs** amb accent: **és, són** (ser), **sé** (saber), **té** (tindre).\n- **Coses**: **bé**, **déu**, **mà**, **món**, **pèl**, **sòl**, **ús**.\n- **Altres**: **més**, **què**, **sí**, **vós**.\n> Quan dubtes: si és el **verb** o el **substantiu «important»**, sol portar accent."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "d1",
+   "type": "match",
+   "level": 1,
+   "prompt": "Relaciona cada paraula amb el seu significat.",
+   "pairs": [
+    [
+     "mà",
+     "extrem del braç"
+    ],
+    [
+     "ma",
+     "la meua"
+    ],
+    [
+     "món",
+     "planeta"
+    ],
+    [
+     "mon",
+     "el meu"
+    ],
+    [
+     "sòl",
+     "terra"
+    ],
+    [
+     "sol",
+     "estrela"
+    ]
+   ],
+   "hint": "Amb accent = el sentit «principal».",
+   "solution": "mà braç · ma la meua · món planeta · mon el meu · sòl terra · sol estrela"
+  },
+  {
+   "id": "d2",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Tria: «La pilota ___ de Joan.»",
+   "options": [
+    "és",
+    "es"
+   ],
+   "answer": 0,
+   "hint": "Verb ser.",
+   "solution": "**és** (verb ser)."
+  },
+  {
+   "id": "d3",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Tria: «Ella ___ dos germans.»",
+   "options": [
+    "té",
+    "te"
+   ],
+   "answer": 0,
+   "hint": "Verb tindre.",
+   "solution": "**té** (verb tindre)."
+  },
+  {
+   "id": "d4",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Tria: «Vols un ___ calent?»",
+   "options": [
+    "te",
+    "té"
+   ],
+   "answer": 0,
+   "hint": "Infusió.",
+   "solution": "**te** (infusió)."
+  },
+  {
+   "id": "d5",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Tria: «___ vens, anirem al cine.»",
+   "options": [
+    "Si",
+    "Sí"
+   ],
+   "answer": 0,
+   "hint": "Condició.",
+   "solution": "**Si** (condició)."
+  },
+  {
+   "id": "d6",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Tria: «No ___ on està la clau.»",
+   "options": [
+    "sé",
+    "se"
+   ],
+   "answer": 0,
+   "hint": "Verb saber.",
+   "solution": "**sé** (verb saber)."
+  },
+  {
+   "id": "d7",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Posa accent si cal.",
+   "text": "Ells ___ (son/són) bons amics. Tinc ___ (son/són), me'n vaig a dormir. ___ (Que/Què) vols?",
+   "answers": [
+    "són",
+    "son",
+    "Què"
+   ],
+   "hint": "Verb ser / ganes de dormir / interrogatiu.",
+   "solution": "**són** · **son** · **Què**"
+  },
+  {
+   "id": "d8",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Amb accent o sense?",
+   "groups": [
+    {
+     "name": "Amb accent",
+     "items": [
+      "més (quantitat)",
+      "bé (possessions)",
+      "pèl (cabell)",
+      "ús (utilització)"
+     ]
+    },
+    {
+     "name": "Sense accent",
+     "items": [
+      "mes (de l'any)",
+      "be (ovella)",
+      "pel (per + el)",
+      "us (pronom)"
+     ]
+    }
+   ],
+   "hint": "Mira la taula.",
+   "solution": "Amb accent: més, bé, pèl, ús · Sense: mes, be, pel, us"
+  },
+  {
+   "id": "d9",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa.",
+   "text": "Vull ___ (mes/més) pa. El ___ (mes/més) de desembre. Passem ___ (pel/pèl) parc.",
+   "answers": [
+    "més",
+    "mes",
+    "pel"
+   ],
+   "hint": "",
+   "solution": "**més** · **mes** · **pel**"
+  },
+  {
+   "id": "d10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 8,
+   "prompt": "✍️ Escriu **6 parelles d'oracions** amb diacrítics (una amb accent i una sense). Ex.: _Tinc mal a la mà / Ma mare cuina._",
+   "checklist": [
+    "6 parelles",
+    "Cada oració ben accentuada",
+    "Inclou almenys un verb (és, són, sé, té)"
+   ],
+   "model": "Tinc mal a la mà. / Ma mare cuina molt bé.\nEl món és gran. / Mon pare treballa.\nSí, vull venir. / Si plou, no eixim.\nEll té un gos. / Vols un te?\nSón les cinc. / Tinc son.\nNo sé res. / Se'n va anar.",
+   "hint": "Usa la taula de les 15.",
+   "solution": "Comprova amb la taula."
+  }
+ ],
+ "test": [
+  {
+   "q": "Quantes paraules amb accent diacrític estudiem?",
+   "options": [
+    "15",
+    "5",
+    "10",
+    "30"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "**mà** vol dir…",
+   "options": [
+    "extrem del braç",
+    "la meua",
+    "mare",
+    "més"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "**sòl** vol dir…",
+   "options": [
+    "terra (suelo)",
+    "estrela",
+    "sol",
+    "únic"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "«Hui ___ dilluns.»",
+   "options": [
+    "és",
+    "es"
+   ],
+   "answer": 0,
+   "why": "Verb ser."
+  },
+  {
+   "q": "«Ma mare diu que ___ portes bé.»",
+   "options": [
+    "te",
+    "té"
+   ],
+   "answer": 0,
+   "why": "Pronom feble."
+  },
+  {
+   "q": "**pel** (sense accent) és…",
+   "options": [
+    "per + el",
+    "cabell",
+    "pell",
+    "pal"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "**vós** amb accent és…",
+   "options": [
+    "tractament de respecte",
+    "pronom feble",
+    "veu",
+    "vosaltres"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "«___ que vindré!» (afirmació)",
+   "options": [
+    "Sí",
+    "Si"
+   ],
+   "answer": 0,
+   "why": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Y las demás palabras de una sílaba?",
+   "a": "Los monosílabos normalmente **no** llevan tilde (_pa, sal, tren_). Solo los 15 diacríticos de la lista."
+  },
+  {
+   "q": "¿Déu con mayúscula?",
+   "a": "Se escribe **Déu** (con mayúscula) cuando es el Dios cristiano; con minúscula para divinidades en general. Las dos llevan tilde."
+  },
+  {
+   "q": "¿Por qué pèl y no pél?",
+   "a": "Porque la e suena abierta. En los diacríticos también se respeta abierto/cerrado."
+  }
+ ]
+}

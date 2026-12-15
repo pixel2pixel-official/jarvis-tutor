@@ -1,0 +1,311 @@
+{
+ "id": "val-t4-4-dieresi",
+ "subject": "valenciano",
+ "unit": "Tema 4 · Ortografia",
+ "order": 44,
+ "title": "La dièresi",
+ "source": "Llibre de valencià · Unitat 4 · Ortografia, pàg. 104 + apunts de classe «Dièresi»",
+ "intro": "La **dièresi** ( ¨ ): quan es posa damunt de la **u** i de la **i**, i les **excepcions** en què no es posa. 🔍",
+ "steps": [
+  {
+   "title": "1. Per a pronunciar la u",
+   "mood": "contento",
+   "say": "Igual que en castellano _pingüino_: la diéresis hace que suene la u.",
+   "body": "La dièresi s'escriu damunt de la **u** per a indicar que s'ha de **pronunciar** en els grups **güe, güi, qüe, qüi**:\n= seqüència · pingüí · aigües · qüestió\n> Sense dièresi, la u no sona: _guerra, guitarra, quinze_."
+  },
+  {
+   "title": "2. Per a marcar un hiat",
+   "mood": "pensativo",
+   "say": "La diéresis \"rompe\" el diptongo: ve-**ï**-na, ra-**ï**m.",
+   "body": "També s'escriu damunt de la **i** o la **u** per a indicar que **no forma diftong** amb la vocal anterior: és a dir, que hi ha un **hiat** (el colp de veu està en la 2a vocal).\n= peüc · diürn · raïm · veïna\n> _veïna_ = ve-ï-na (3 síl·labes), no «vei-na»."
+  },
+  {
+   "title": "Excepcions: quan NO es posa",
+   "mood": "sorprendido",
+   "say": "Estas excepciones son lo más difícil. Memoriza los ejemplos: **país, conduir, egoisme, antiaeri**.",
+   "body": "- **Si es pot posar accent**, posem accent i no dièresi: _país, suís_.\n- Verbs de la **3a conjugació** acabats en **vocal + ir**: en l'**infinitiu**, el **gerundi**, el **futur** i el **condicional**: _conduir, conduint, conduiré, conduiria_ (també _traduir, traduint, traduiré, traduiria_).\n- Paraules amb els sufixos **-isme, -ista**: _egoisme, europeista_. (Però **proïsme**, perquè ahí no és sufix.)\n- Paraules **compostes** o amb **prefixos** acabats en vocal (_anti-, auto-, co-, contra-, re-, intra-…_) + paraula que comença per vocal: _antiaeri, reunificació, contraindicació_. Però escrivim **reüll**."
+  },
+  {
+   "title": "Resum",
+   "mood": "guinando",
+   "say": "¡Genial! Ahora a practicar.",
+   "body": "- **Sí** dièresi: **güe, güi, qüe, qüi** (_pingüí_) i per a marcar **hiat** (_raïm, veïna_).\n- **No** dièresi: si hi pot anar **accent** (_país_), **infinitiu/gerundi/futur/condicional** de verbs en -ir (_conduir_), **-isme/-ista** (_egoisme_), **prefixos** (_antiaeri_).\n- Excepcions de les excepcions: **proïsme**, **reüll**."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina està ben escrita?",
+   "options": [
+    "pingüí",
+    "pinguí",
+    "pingüi",
+    "pingui"
+   ],
+   "answer": 0,
+   "hint": "güi + aguda acabada en vocal.",
+   "solution": "**pingüí**."
+  },
+  {
+   "id": "e2",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina està ben escrita?",
+   "options": [
+    "raïm",
+    "raim",
+    "raím",
+    "ràim"
+   ],
+   "answer": 0,
+   "hint": "Hiat ra-ïm.",
+   "solution": "**raïm**."
+  },
+  {
+   "id": "e3",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina està ben escrita?",
+   "options": [
+    "país",
+    "paìs",
+    "païs",
+    "pais"
+   ],
+   "answer": 0,
+   "hint": "Si es pot posar accent, accent.",
+   "solution": "**país** (accent, no dièresi)."
+  },
+  {
+   "id": "e4",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina està ben escrita?",
+   "options": [
+    "conduir",
+    "conduïr",
+    "condüir",
+    "conduír"
+   ],
+   "answer": 0,
+   "hint": "Infinitiu de 3a conjugació.",
+   "solution": "**conduir** (excepció dels verbs)."
+  },
+  {
+   "id": "e5",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina està ben escrita?",
+   "options": [
+    "egoisme",
+    "egoïsme",
+    "egoísme",
+    "egöisme"
+   ],
+   "answer": 0,
+   "hint": "Sufix -isme.",
+   "solution": "**egoisme**."
+  },
+  {
+   "id": "e6",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Amb dièresi o sense?",
+   "groups": [
+    {
+     "name": "Amb dièresi",
+     "items": [
+      "seqüència",
+      "veïna",
+      "aigües",
+      "diürn",
+      "proïsme",
+      "reüll"
+     ]
+    },
+    {
+     "name": "Sense dièresi",
+     "items": [
+      "país",
+      "conduiré",
+      "europeista",
+      "antiaeri",
+      "traduint",
+      "reunificació"
+     ]
+    }
+   ],
+   "hint": "Aplica les excepcions.",
+   "solution": "Amb: seqüència, veïna, aigües, diürn, proïsme, reüll · Sense: país, conduiré, europeista, antiaeri, traduint, reunificació"
+  },
+  {
+   "id": "e7",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Escriu la paraula correctament.",
+   "text": "La meua ___ (veina) m'ha donat ___ (raim) i una ___ (sequencia) de fotos.",
+   "answers": [
+    "veïna",
+    "raïm",
+    "seqüència"
+   ],
+   "hint": "Hiats i qüe.",
+   "solution": "**veïna** · **raïm** · **seqüència**"
+  },
+  {
+   "id": "e8",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Per què **traduiria** no porta dièresi?",
+   "options": [
+    "És el condicional d'un verb de la 3a conjugació en -ir",
+    "Perquè porta accent",
+    "Perquè té el sufix -isme",
+    "Perquè és un compost"
+   ],
+   "answer": 0,
+   "hint": "Infinitiu, gerundi, futur, condicional.",
+   "solution": "Condicional de **traduir**: excepció."
+  },
+  {
+   "id": "e9",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Quina té dièresi per a indicar que **sona la u**?",
+   "options": [
+    "qüestió",
+    "veïna",
+    "raïm",
+    "diürn"
+   ],
+   "answer": 0,
+   "hint": "güe, güi, qüe, qüi.",
+   "solution": "**qüestió**; les altres marquen hiat."
+  },
+  {
+   "id": "e10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 8,
+   "prompt": "✍️ Explica amb les teues paraules quan es posa la dièresi i les 4 excepcions, amb un exemple de cada cas.",
+   "checklist": [
+    "Dièresi per a pronunciar la u (güe, güi, qüe, qüi): pingüí",
+    "Dièresi per a marcar hiat: raïm",
+    "Excepció 1: accent (país)",
+    "Excepció 2: verbs -ir (conduir, conduint, conduiré, conduiria)",
+    "Excepció 3: -isme, -ista (egoisme)",
+    "Excepció 4: prefixos (antiaeri)"
+   ],
+   "model": "La dièresi es posa damunt de la u en güe, güi, qüe, qüi perquè es pronuncie (pingüí, seqüència) i damunt de la i o la u per a marcar un hiat (raïm, veïna). No es posa si la paraula pot portar accent (país), en l'infinitiu, gerundi, futur i condicional dels verbs de la 3a conjugació acabats en vocal + ir (conduir, conduint, conduiré, conduiria), amb els sufixos -isme i -ista (egoisme, europeista) i amb prefixos com anti-, re- o contra- (antiaeri, reunificació).",
+   "hint": "Usa els exemples de la pizarra.",
+   "solution": "Compara amb el model."
+  }
+ ],
+ "test": [
+  {
+   "q": "La dièresi en **güe, güi, qüe, qüi** indica que…",
+   "options": [
+    "la u es pronuncia",
+    "hi ha accent",
+    "la u no sona",
+    "és plana"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "En **veïna**, la dièresi indica…",
+   "options": [
+    "un hiat",
+    "un diftong",
+    "que sona la u",
+    "un triftong"
+   ],
+   "answer": 0,
+   "why": "Ve-ï-na."
+  },
+  {
+   "q": "**País** porta accent i no dièresi perquè…",
+   "options": [
+    "si es pot posar accent, es posa accent",
+    "és esdrúixola",
+    "és un verb",
+    "té sufix"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "Quina és correcta?",
+   "options": [
+    "conduint",
+    "conduïnt",
+    "condüint",
+    "conduínt"
+   ],
+   "answer": 0,
+   "why": "Gerundi."
+  },
+  {
+   "q": "Quina és correcta?",
+   "options": [
+    "europeista",
+    "europeïsta",
+    "europeísta",
+    "europëista"
+   ],
+   "answer": 0,
+   "why": "Sufix -ista."
+  },
+  {
+   "q": "Quina és correcta?",
+   "options": [
+    "antiaeri",
+    "antiaëri",
+    "antiäeri",
+    "antiaerí"
+   ],
+   "answer": 0,
+   "why": "Prefix anti-."
+  },
+  {
+   "q": "Quina d'aquestes **sí** porta dièresi?",
+   "options": [
+    "proïsme",
+    "egoisme",
+    "conduir",
+    "reunificació"
+   ],
+   "answer": 0,
+   "why": "Excepció de l'excepció."
+  },
+  {
+   "q": "Quina és correcta?",
+   "options": [
+    "reüll",
+    "reull",
+    "reúll",
+    "rèull"
+   ],
+   "answer": 0,
+   "why": "Excepció."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Por qué proïsme sí lleva diéresis?",
+   "a": "Porque **proïsme** (prójimo) no tiene el sufijo _-isme_: la palabra es así entera. La regla de _-isme_ solo vale cuando es sufijo (_egoisme_ = ego + isme)."
+  },
+  {
+   "q": "¿Y conduïa o conduïm?",
+   "a": "Esas formas **sí** llevan diéresis (presente, imperfecto…): la excepción es solo para **infinitivo, gerundio, futuro y condicional** (_conduir, conduint, conduiré, conduiria_)."
+  },
+  {
+   "q": "¿Por qué reüll lleva diéresis si re- es prefijo?",
+   "a": "Es una excepción que hay que aprender de memoria: _re + ull_ → **reüll**."
+  }
+ ]
+}

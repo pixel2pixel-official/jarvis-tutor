@@ -1,0 +1,349 @@
+{
+ "id": "val-t3-2-bosc",
+ "subject": "valenciano",
+ "unit": "Tema 3 · Vocabulari",
+ "order": 32,
+ "title": "Vocabulari: el bosc i els arbres",
+ "source": "Llibre de valencià · Unitat 3 · Comunica't · Vocabulari «El bosc» (act. 1, 5, 8 i 10)",
+ "intro": "Vocabulari del **bosc**: parts de les plantes, noms d'arbres i els seus fruits, i plantes aromàtiques. 🌳 Muchas palabras se parecen al castellano… ¡pero no todas!",
+ "steps": [
+  {
+   "title": "Al bosc",
+   "mood": "contento",
+   "say": "Brot, baia, soca… ¡palabras del bosque! Fíjate que **la** baia y **la** soca son femeninas.",
+   "body": "Paraules de la lectura del cabirol (_corzo_):\n- **l'arbust** = arbusto (planta baixa amb moltes branques)\n- **el brot** = brote (la part tendra que naix)\n- **la baia** = baya (fruit xicotet i carnós, com el nabiu)\n- **la soca** = tocón, la base del tronc\n- **la branca** = rama · **la fulla** = hoja · **l'arrel** = raíz · **el tronc** = tronco\n> 🦌 _el cabirol_ = corzo · _xicotet_ = pequeño"
+  },
+  {
+   "title": "Endevina l'arbre",
+   "mood": "pensativo",
+   "say": "Truco: el **desmai** \"se desmaya\" con las ramas caídas, y el **xiprer** es el ciprés de los cementerios.",
+   "body": "Arbres de l'activitat 5 (amb el seu nom científic en **llatí**):\n- **la morera** (_Morus alba_): les seues fulles alimenten els **cucs de seda**.\n- **la llimera** o **el llimoner** (_Citrus limon_): el suc del fruit (la llima) s'usa molt en la cuina.\n- **el xiprer** (_Cupressus sempervirens_): està en tots els **cementeris**.\n- **la noguera** (_Juglans regia_): l'interior del fruit (la **nou**) té forma de **cervell**.\n- **el desmai** (_Salix babylonica_): les branques pengen **com si ploraren** (sauce llorón).\n- **l'alzina** o **la carrasca** (_Quercus ilex_): el seu fruit, l'**aglà**, agrada molt als **porcs**.\n> 🔬 El **nom científic** s'escriu en **llatí**: la 1a paraula és el **gènere** i la 2a l'**espècie**. Així tot el món l'entén igual."
+  },
+  {
+   "title": "De quin arbre ve?",
+   "mood": "decidido",
+   "say": "Casi siempre: fruto + **-er** o **-era**. ¡Olivera, figuera, garrofer!",
+   "body": "Molts arbres prenen el nom del seu fruit + **-er / -era**:\n- olives → **l'olivera** · figues → **la figuera** · garrofes → **el garrofer**\n- nespres → **el nesprer** · caquis → **el caquier** · dàtils → **la palmera** (datilera)\n- ametles → **l'ametler** · magranes → **el magraner** · bresquilles → **la bresquillera** · nous → **la noguera**\n> 🇪🇸 _garrofa_ = algarroba · _nespra_ = níspero · _magrana_ = granada · _bresquilla_ = melocotón"
+  },
+  {
+   "title": "Arbres, arbustos, aromàtiques i flors",
+   "mood": "guinando",
+   "say": "Ojo a las trampas: **rosella** no es \"rosa\", es la **amapola**; y **farigola** es el tomillo.",
+   "body": "Les paraules de l'activitat 10, classificades:\n- 🌳 **Arbres**: ametler, acàcia, magraner, xop (_chopo_), nesprer, alzina, faig (_haya_), bresquillera\n- 🌿 **Arbustos**: baladre (_adelfa_), murtra (_mirto_), llorer, ginebre (_enebro_), grèvol (_acebo_)\n- 🍃 **Plantes aromàtiques i medicinals**: poliol (_poleo_), alfàbrega (_albahaca_), farigola (_tomillo_), camamil·la, orenga, herba-sana (_hierbabuena_), marialluïsa (_hierbaluisa_), til·la (_tila_)\n- 🌸 **Flors**: clavell (_clavel_), rosella (_amapola_), lliri (_lirio_), gessamí (_jazmín_)"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1",
+   "type": "match",
+   "level": 1,
+   "prompt": "Relaciona cada paraula amb el seu significat.",
+   "pairs": [
+    [
+     "arbust",
+     "arbusto"
+    ],
+    [
+     "brot",
+     "brote"
+    ],
+    [
+     "baia",
+     "baya"
+    ],
+    [
+     "soca",
+     "tocón, base del tronc"
+    ]
+   ],
+   "hint": "Pensa en el castellà, s'assemblen.",
+   "solution": "arbust → arbusto · brot → brote · baia → baya · soca → tocón"
+  },
+  {
+   "id": "b2",
+   "type": "match",
+   "level": 1,
+   "prompt": "Descobrix l'arbre (activitat 5).",
+   "pairs": [
+    [
+     "Les fulles alimenten els cucs de seda",
+     "morera"
+    ],
+    [
+     "El suc del fruit s'usa en la cuina",
+     "llimera"
+    ],
+    [
+     "És present en tots els cementeris",
+     "xiprer"
+    ],
+    [
+     "L'interior del fruit té forma de cervell",
+     "noguera"
+    ],
+    [
+     "Les branques pengen com si ploraren",
+     "desmai"
+    ],
+    [
+     "El fruit, l'aglà, agrada als porcs",
+     "alzina"
+    ]
+   ],
+   "hint": "Les inicials eren M, L, X, N, D, A.",
+   "solution": "morera · llimera · xiprer · noguera · desmai · alzina (o carrasca)"
+  },
+  {
+   "id": "b3",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Escriu l'arbre del qual obtenim cada aliment (activitat 8).",
+   "text": "olives → ___ · figues → ___ · garrofes → ___ · nespres → ___",
+   "answers": [
+    [
+     "olivera",
+     "oliver"
+    ],
+    "figuera",
+    "garrofer",
+    "nesprer"
+   ],
+   "hint": "Fruit + -er/-era.",
+   "solution": "**olivera** · **figuera** · **garrofer** · **nesprer**"
+  },
+  {
+   "id": "b4",
+   "type": "choice",
+   "level": 1,
+   "prompt": "De quin arbre obtenim els **dàtils**?",
+   "options": [
+    "La palmera",
+    "La figuera",
+    "El garrofer",
+    "El xop"
+   ],
+   "answer": 0,
+   "hint": "És un arbre típic d'Elx.",
+   "solution": "Els dàtils són de la **palmera** (datilera)."
+  },
+  {
+   "id": "b5",
+   "type": "classify",
+   "level": 1,
+   "prompt": "Classifica (activitat 10).",
+   "groups": [
+    {
+     "name": "Arbres",
+     "items": [
+      "ametler",
+      "magraner",
+      "xop",
+      "faig"
+     ]
+    },
+    {
+     "name": "Plantes aromàtiques",
+     "items": [
+      "farigola",
+      "alfàbrega",
+      "poliol",
+      "camamil·la"
+     ]
+    },
+    {
+     "name": "Flors",
+     "items": [
+      "clavell",
+      "rosella",
+      "lliri",
+      "gessamí"
+     ]
+    }
+   ],
+   "hint": "Rosella = amapola; farigola = tomillo.",
+   "solution": "Arbres: ametler, magraner, xop, faig · Aromàtiques: farigola, alfàbrega, poliol, camamil·la · Flors: clavell, rosella, lliri, gessamí"
+  },
+  {
+   "id": "b6",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Què és la **rosella**?",
+   "options": [
+    "Una flor roja: l'amapola",
+    "Una rosa xicoteta",
+    "Un arbre",
+    "Una planta aromàtica"
+   ],
+   "answer": 0,
+   "hint": "Trampa! No és una rosa.",
+   "solution": "La **rosella** és l'**amapola**."
+  },
+  {
+   "id": "b7",
+   "type": "choice",
+   "level": 1,
+   "prompt": "Com es diu l'arbre que fa **ametles**?",
+   "options": [
+    "ametler",
+    "ametlador",
+    "almendrer",
+    "ametlo"
+   ],
+   "answer": 0,
+   "hint": "Fruit + -er.",
+   "solution": "**L'ametler**."
+  },
+  {
+   "id": "b8",
+   "type": "choice",
+   "level": 1,
+   "prompt": "En quina llengua s'escriu el **nom científic** d'una planta?",
+   "options": [
+    "En llatí",
+    "En anglés",
+    "En grec modern",
+    "En valencià"
+   ],
+   "answer": 0,
+   "hint": "Morus alba, Quercus ilex…",
+   "solution": "En **llatí**: gènere + espècie (_Quercus ilex_)."
+  },
+  {
+   "id": "b9",
+   "type": "fill",
+   "level": 1,
+   "prompt": "Completa amb el nom de l'arbre.",
+   "text": "El ___ té les branques que pengen com si plorara. L'___ fa aglans.",
+   "answers": [
+    "desmai",
+    [
+     "alzina",
+     "carrasca"
+    ]
+   ],
+   "hint": "Sauce llorón / encina.",
+   "solution": "**desmai** · **alzina**"
+  },
+  {
+   "id": "b10",
+   "type": "write",
+   "level": 2,
+   "folio": true,
+   "lines": 7,
+   "prompt": "✍️ Pense, m'interessa, investigue (activitat 7). Explica en el quadern **què és el nom científic**, en quina llengua s'escriu i què representa cada paraula. Després escriu 3 arbres amb el seu nom popular i científic.",
+   "checklist": [
+    "Nom científic = nom internacional de la planta",
+    "S'escriu en llatí (en cursiva)",
+    "1a paraula = gènere; 2a = espècie",
+    "3 exemples: morera (Morus alba), noguera (Juglans regia), alzina (Quercus ilex)"
+   ],
+   "model": "El nom científic és el nom que usen els científics de tot el món per a identificar una planta o un animal sense confusions. S'escriu en llatí i en cursiva. La primera paraula és el gènere (amb majúscula) i la segona, l'espècie. Per exemple: la morera és Morus alba, la noguera és Juglans regia i l'alzina és Quercus ilex.",
+   "hint": "Escriu en valencià, frases completes.",
+   "solution": "Compara amb el model."
+  }
+ ],
+ "test": [
+  {
+   "q": "Una **baia** és…",
+   "options": [
+    "un fruit xicotet i carnós",
+    "una branca",
+    "un arbre gran",
+    "una flor"
+   ],
+   "answer": 0,
+   "why": "Baia = baya (com el nabiu)."
+  },
+  {
+   "q": "La **soca** és…",
+   "options": [
+    "la base del tronc d'un arbre",
+    "la fulla",
+    "el fruit",
+    "la flor"
+   ],
+   "answer": 0,
+   "why": "Soca = tocón."
+  },
+  {
+   "q": "Les fulles de la **morera** alimenten…",
+   "options": [
+    "els cucs de seda",
+    "els porcs",
+    "els cabirols",
+    "les abelles"
+   ],
+   "answer": 0,
+   "why": "Morus alba."
+  },
+  {
+   "q": "L'arbre dels cementeris és…",
+   "options": [
+    "el xiprer",
+    "el desmai",
+    "la figuera",
+    "l'ametler"
+   ],
+   "answer": 0,
+   "why": "Ciprés."
+  },
+  {
+   "q": "Les garrofes són del…",
+   "options": [
+    "garrofer",
+    "figuer",
+    "nesprer",
+    "xop"
+   ],
+   "answer": 0,
+   "why": "Algarrobo."
+  },
+  {
+   "q": "La **farigola** és…",
+   "options": [
+    "una planta aromàtica (tomillo)",
+    "una flor roja",
+    "un arbre",
+    "un fruit"
+   ],
+   "answer": 0,
+   "why": "Tomillo."
+  },
+  {
+   "q": "El fruit de l'alzina és…",
+   "options": [
+    "l'aglà",
+    "la nou",
+    "la baia",
+    "el dàtil"
+   ],
+   "answer": 0,
+   "why": "Bellota."
+  },
+  {
+   "q": "Quin d'aquests és un **arbre**?",
+   "options": [
+    "faig",
+    "clavell",
+    "poliol",
+    "rosella"
+   ],
+   "answer": 0,
+   "why": "Faig = haya."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Llimera o llimoner?",
+   "a": "Las dos son correctas para el limonero. En valenciano también se dice **llima** o **llimó** para el limón."
+  },
+  {
+   "q": "¿Alzina y carrasca son lo mismo?",
+   "a": "Sí: los dos nombres sirven para la **encina** (_Quercus ilex_). Por eso el libro pone \"A… o C…\"."
+  },
+  {
+   "q": "¿Por qué -er y -era?",
+   "a": "Es un sufijo para formar árboles a partir del fruto: figa → figu**era**, garrofa → garrof**er**. Hay que aprender cuál lleva cada uno."
+  }
+ ]
+}
