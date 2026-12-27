@@ -1,12 +1,13 @@
 # Mantiene despierto el proyecto gratuito de Supabase (se pausa tras ~7 días sin actividad).
-# Cada 2 días hace una consulta de solo lectura (los días estudiados) a la base de datos.
+# Dos veces al día hace unas consultas de solo lectura (los días estudiados) a la base de datos.
+# (Supabase pide "unas pocas consultas cada día"; con una cada 2 días no bastó.)
 # No escribe nada, así que no altera las estadísticas del panel.
 # La clave es la "publishable" (pública): es la misma que ya lleva la web.
 name: Supabase keep-alive
 
 on:
   schedule:
-    - cron: "17 9 */2 * *"   # cada 2 días, 09:17 UTC
+    - cron: "17 9,21 * * *"   # todos los días, 09:17 y 21:17 UTC
   workflow_dispatch: {}        # botón "Run workflow" en la pestaña Actions
 
 jobs:
@@ -18,8 +19,11 @@ jobs:
     steps:
       - name: Consulta ligera a la base de datos
         run: |
-          code=$(curl -s -o resp.json -w "%{http_code}" -X POST "$SUPABASE_URL/rest/v1/rpc/study_days" \
-            -H "apikey: $SUPABASE_KEY" -H "Authorization: Bearer $SUPABASE_KEY" \
-            -H "Content-Type: application/json" -d '{}')
-          echo "HTTP $code"; head -c 200 resp.json; echo
-          test "$code" = "200"
+          for i in 1 2 3; do
+            code=$(curl -s --retry 3 --retry-delay 20 -o resp.json -w "%{http_code}" -X POST "$SUPABASE_URL/rest/v1/rpc/study_days" \
+              -H "apikey: $SUPABASE_KEY" -H "Authorization: Bearer $SUPABASE_KEY" \
+              -H "Content-Type: application/json" -d '{}') || { echo "No se puede conectar con Supabase: ¿proyecto pausado?"; exit 1; }
+            echo "Consulta $i: HTTP $code"; head -c 120 resp.json; echo
+            test "$code" = "200" || exit 1
+            sleep 5
+          done
